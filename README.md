@@ -8,6 +8,10 @@ My focus is on useful systems: clear workflows, traceable evidence, reliable API
 
 [LinkedIn](https://www.linkedin.com/in/dattadhebe/) | [GitHub projects](https://github.com/DattaDhebe?tab=repositories)
 
+## Start here
+
+For the clearest view of my current work, begin with [RecallOps](https://github.com/DattaDhebe/recallops), an evidence-focused incident memory assistant, or [Local-First Coding Assistant](https://github.com/DattaDhebe/codeme), a workspace-aware coding tool with approval-gated actions.
+
 ## Featured work
 
 ### [RecallOps - Incident Memory Assistant](https://github.com/DattaDhebe/recallops)
@@ -56,4 +60,4 @@ I value reproducible results and clear limitations over inflated claims. Each re
 
 ---
 
-Interested in collaborating on practical AI tools, backend systems, or reproducible ML projects? Reach me on [LinkedIn](https://www.linkedin.com/in/dattadhebe/).
+Interested in collaborating on practical AI tools, backend systems, or reproducible ML projects? [Explore all repositories](https://github.com/DattaDhebe?tab=repositories) or reach me on [LinkedIn](https://www.linkedin.com/in/dattadhebe/).
