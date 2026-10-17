@@ -1,63 +1,81 @@
-# Hi, I'm Datta Dhebe
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Datta Dhebe — Backend Engineering and Applied AI. Building reliable systems. Turning AI into useful products." width="100%">
+</p>
 
-**Backend Engineering | Applied AI | Enterprise Applications**
+<p align="center">
+  <a href="https://www.linkedin.com/in/dattadhebe/"><strong>LinkedIn</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://dhebe.com/"><strong>Website</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/DattaDhebe?tab=repositories"><strong>Explore my projects ↗</strong></a>
+</p>
 
-I'm an Information Technology Analyst with 6+ years of software-development experience. I work on enterprise backends and build practical AI tools, combining Python, .NET, Java, and Azure with hands-on experiments in language models and machine learning.
+### Enterprise experience. A builder's curiosity.
 
-My focus is on useful systems: clear workflows, traceable evidence, reliable APIs, and human control where it matters.
+I'm **Datta Dhebe**, an Information Technology Analyst at **NTT DATA** with **6+ years of software development experience**. I build enterprise backends and practical AI applications, connecting reliable APIs, cloud services, and machine learning with useful product workflows.
 
-[LinkedIn](https://www.linkedin.com/in/dattadhebe/) | [GitHub projects](https://github.com/DattaDhebe?tab=repositories)
+My work spans **Python, C#/.NET, Java, and Azure**. Here, you'll find AI developer tools, incident-memory systems, mobile applications, and reproducible ML experiments.
 
-## Start here
+## Selected projects
 
-For the clearest view of my current work, begin with [RecallOps](https://github.com/DattaDhebe/recallops), an evidence-focused incident memory assistant, or [Local-First Coding Assistant](https://github.com/DattaDhebe/codeme), a workspace-aware coding tool with approval-gated actions.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DattaDhebe/recallops">01 / RecallOps</a></h3>
+<p><strong>Evidence-backed incident memory</strong></p>
+<p>Recalls relevant resolved incidents with provenance and supporting evidence for operator review.</p>
+<p><code>FastAPI</code> <code>Vector search</code> <code>Agent memory</code></p>
+<p><sub>Local workflow implemented; cloud integrations await live validation.</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DattaDhebe/codeme">02 / Local Coding Assistant</a></h3>
+<p><strong>AI tools with workspace context</strong></p>
+<p>Streaming chat, repository search, Git context, and approval-gated edits and commands with local models.</p>
+<p><code>Python</code> <code>Angular</code> <code>Ollama</code> <code>SQLite</code></p>
+<p><sub>Includes a VS Code extension and a local development workflow.</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DattaDhebe/student-health-risk-analytics">03 / Student Health Risk Analytics</a></h3>
+<p><strong>Reproducible tabular ML research</strong></p>
+<p>CatBoost experiments with stratified validation, per-class diagnostics, and auditable model comparisons.</p>
+<p><code>CatBoost</code> <code>Python</code> <code>Cross-validation</code></p>
+<p><sub>Reference OOF balanced accuracy: <strong>0.94909</strong>. Synthetic benchmark; research prototype.</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DattaDhebe/dhebe-ai-lead-agent">04 / Dhebe AI Lead Agent</a></h3>
+<p><strong>AI-assisted business follow-up</strong></p>
+<p>Lead management, reminders, and Gemini-powered reply drafts, with user review before sending.</p>
+<p><code>Flutter</code> <code>PHP</code> <code>MySQL</code> <code>Gemini</code></p>
+<p><sub>MVP focused on a practical small-business workflow.</sub></p>
+</td>
+</tr>
+</table>
 
-## Featured work
+**Also building in speech:** [Personal Voice TTS](https://github.com/DattaDhebe/personal-voice-tts) — Coqui/VITS audio preparation, training, and inference · [DhebeVoice](https://github.com/DattaDhebe/dhebevoice-app) — a Flutter reader for text, EPUB, PDF, and web pages.
 
-### [RecallOps - Incident Memory Assistant](https://github.com/DattaDhebe/recallops)
-An incident-response assistant that retrieves relevant resolved incidents and presents the supporting evidence for an operator to review. Built around FastAPI, durable memory, provenance, and human approval rather than automatic remediation.
+## Engineering toolkit
 
-**Status:** Local workflow implemented; cloud integrations and hosting still need live validation.
+| Focus | Technologies |
+| :--- | :--- |
+| **Backend & APIs** | Python · FastAPI · C# · ASP.NET Core · Java · Spring Boot |
+| **Cloud & data** | Azure · Azure Functions · Queues · SQL · MongoDB · SQLite |
+| **Applied AI & ML** | LLM applications · RAG · Ollama · PyTorch · CatBoost · Speech synthesis |
+| **Web & mobile** | Angular · TypeScript · Flutter · REST APIs · Authentication · Role-based access |
 
-### [Local-First Coding Assistant](https://github.com/DattaDhebe/codeme)
-A coding-assistant project using FastAPI, Angular, SQLite, and Ollama. It includes streaming conversations, repository exploration, local search, and Git context, with approval-gated file writes and terminal commands.
+## How I build
 
-**Focus:** Local models, workspace-aware tools, and explicit control over actions.
+- **Start with the workflow.** Define the problem and make a useful baseline.
+- **Design for reliability.** Make failure cases, permissions, and operator control explicit.
+- **Measure before improving.** Use reproducible experiments and document results and limitations.
 
-### [Dhebe AI Lead Agent](https://github.com/DattaDhebe/dhebe-ai-lead-agent)
-An MVP for small-business lead follow-up using Flutter, PHP, MySQL, and Gemini. It combines lead management, reminders, and AI-drafted replies in a workflow where the user reviews and sends each message.
-
-**Focus:** Practical business automation without automatic outbound messaging.
-
-### [Predicting Student Health Risk](https://github.com/DattaDhebe/predicting-student-health-risk)
-A Kaggle multiclass-classification project with reproducible experiments, stratified validation, and explicit acceptance criteria for model changes.
-
-**Documented CatBoost baseline:** `0.94909` out-of-fold balanced accuracy and `0.94979` public leaderboard score. These are separate evaluation results, not interchangeable accuracy figures.
-
-### [Personal Voice TTS](https://github.com/DattaDhebe/personal-voice-tts)
-A personal speech-synthesis project using Coqui TTS and VITS, covering audio preparation, dataset quality checks, GPU training, checkpointing, and inference.
-
-**Focus:** Hands-on model-training and inference workflows.
-
-## Technologies I work with
-
-| Area | Technologies |
-| --- | --- |
-| Backend engineering | Python, FastAPI, C#, ASP.NET Core, Java, Spring Boot |
-| Data and infrastructure | SQL, MongoDB, SQLite, Azure, Azure Functions, queues |
-| Applied AI and ML | LLM applications, RAG, Ollama, PyTorch, CatBoost, speech synthesis |
-| Application development | Angular, REST APIs, authentication, role-based access control |
-
-## What I'm exploring
-
-Grounded AI assistants, agent memory, local-model workflows, and reproducible evaluation - bringing backend-engineering discipline to AI applications.
-
-## How I approach the work
-
-Understand the problem -> build a useful baseline -> test the failure cases -> document the evidence -> improve deliberately.
-
-I value reproducible results and clear limitations over inflated claims. Each repository is the source of truth for its setup, scope, and implementation status.
+Currently exploring **grounded AI assistants, agent memory, and local-model tooling**.
 
 ---
 
-Interested in collaborating on practical AI tools, backend systems, or reproducible ML projects? [Explore all repositories](https://github.com/DattaDhebe?tab=repositories) or reach me on [LinkedIn](https://www.linkedin.com/in/dattadhebe/).
+<p align="center">
+  <strong>Let's build something useful.</strong><br>
+  Open to collaboration on backend systems, practical AI tools, and applied ML.<br><br>
+  <a href="https://www.linkedin.com/in/dattadhebe/">Connect on LinkedIn ↗</a>
+</p>
