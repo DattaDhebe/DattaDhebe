@@ -51,9 +51,25 @@ My work spans **Python, C#/.NET, Java, and Azure**. Here, you'll find AI develop
 <p><sub>MVP focused on a practical small-business workflow.</sub></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DattaDhebe/dhebevoice-app">05 / DhebeVoice</a></h3>
+<p><strong>Long-form reading, aloud</strong></p>
+<p>An Android reader for text, EPUB, PDF and web content, with saved books, chapter controls and background playback.</p>
+<p><code>Flutter</code> <code>Dart</code> <code>Android TTS</code></p>
+<p><sub>App screenshots, import limits and setup are documented in the repository.</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DattaDhebe/pdf-tools-hub">06 / Dhebe Studios</a></h3>
+<p><strong>Document and developer utilities</strong></p>
+<p>A web tools hub covering PDF workflows, Base64 conversions, image tools, calculators and email templates.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>React</code></p>
+<p><sub>Feature coverage and static-hosting instructions are documented in the repository.</sub></p>
+</td>
+</tr>
 </table>
 
-**Also building in speech:** [Personal Voice TTS](https://github.com/DattaDhebe/personal-voice-tts) — Coqui/VITS audio preparation, training, and inference · [DhebeVoice](https://github.com/DattaDhebe/dhebevoice-app) — a Flutter reader for text, EPUB, PDF, and web pages.
+**Speech model experiments:** [TTS Humanize](https://github.com/DattaDhebe/tts_humanize) · [Personal Voice TTS](https://github.com/DattaDhebe/personal-voice-tts) — dataset preparation, Coqui/VITS training, and checkpoint inference.
 
 ## Engineering toolkit
 
