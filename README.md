@@ -18,6 +18,10 @@ My work spans **Python, C#/.NET, Java, and Azure**. Here, you'll find AI develop
 
 ## Selected projects
 
+**[Agent Prompt Engineer](https://github.com/DattaDhebe/agent-prompt-engineer)** · [Try the browser editor ↗](https://dattadhebe.github.io/agent-prompt-engineer/)
+
+Give Codex, Claude Code or Gemini CLI a rough request. Shared project instructions help the agent refine it and deliver the result. The browser editor lets you shorten prompts and compare token costs without uploading your text.
+
 <table>
 <tr>
 <td width="50%" valign="top">
