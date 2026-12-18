@@ -18,9 +18,9 @@ My work spans **Python, C#/.NET, Java, and Azure**. Here, you'll find AI develop
 
 ## Selected projects
 
-**[Agent Prompt Engineer](https://github.com/DattaDhebe/agent-prompt-engineer)** · [Try the browser editor ↗](https://dattadhebe.github.io/agent-prompt-engineer/)
+**[APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)** · [Get started ↗](https://dattadhebe.github.io/ape/#setup)
 
-Give Codex, Claude Code or Gemini CLI a rough request. Shared project instructions help the agent refine it and deliver the result. The browser editor lets you shorten prompts and compare token costs without uploading your text.
+Set up your coding agent once, then describe the change in plain language. APE guides the agent to read relevant code and check its work. Try the Save button exercise and compare token use on the same task.
 
 <table>
 <tr>
