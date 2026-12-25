@@ -18,9 +18,9 @@ My work spans **Python, C#/.NET, Java, and Azure**. Here, you'll find AI develop
 
 ## Selected projects
 
-**[APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)** · [Get started ↗](https://dattadhebe.github.io/ape/#setup)
+**[APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)** · [Try the demo](https://dattadhebe.github.io/ape/#start) · [Compare 144 local sessions](https://dattadhebe.github.io/ape/reporter/two-checks.html)
 
-Set up your coding agent once, then describe the change in plain language. APE guides the agent to read relevant code and check its work. Try the Save button exercise and compare token use on the same task.
+My free, MIT-licensed project for coding agents. Set up a short rule once, then ask for changes in plain language. Try the same double-click bug in two sample projects and compare the cost of a correct fix.
 
 <table>
 <tr>
