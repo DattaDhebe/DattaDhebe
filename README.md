@@ -10,8 +10,8 @@
 
 <div align="center">
 
-I’m **Datta Dhebe**, an Information Technology Analyst at **NTT DATA** with **6+ years in software development**.<br>
-I build backend services and AI tools that help developers test changes and investigate incidents.
+Information Technology Analyst at **NTT DATA** · **6+ years in software development**<br>
+I build backend services and AI tools for testing code and investigating incidents.
 
 **[APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)**<br>
 The community-run [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer) published my [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill.
