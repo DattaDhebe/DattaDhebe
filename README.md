@@ -5,8 +5,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/dattadhebe/"><strong>LinkedIn</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://dhebe.com/"><strong>Website</strong></a>
-  &nbsp; · &nbsp;
   <a href="https://github.com/DattaDhebe?tab=repositories"><strong>Explore my projects ↗</strong></a>
 </p>
 
