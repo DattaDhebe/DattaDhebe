@@ -1,107 +1,150 @@
-<p align="center">
-  <img src="assets/profile-banner.svg" alt="Datta Dhebe — Backend Engineering and Applied AI. Building reliable systems. Turning AI into useful products." width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-dark.svg" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of APE, Agent Prompt Engineer">
+</picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dattadhebe/"><strong>LinkedIn</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/DattaDhebe/ape"><strong>Featured project · APE</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/DattaDhebe?tab=repositories"><strong>Explore my projects ↗</strong></a>
+  <img src="./assets/toolkit.svg" width="510" alt="Python · .NET · Java · Azure · Flutter">
 </p>
 
-I'm **Datta Dhebe**, an Information Technology Analyst at **NTT DATA** with **6+ years in software development**. I build enterprise backends and applied AI tools with Python, C#/.NET, Java, and Azure.
+<div align="center">
 
-## 🚀 [APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)
+I’m **Datta Dhebe**, an Information Technology Analyst at **NTT DATA** with **6+ years in software development**.<br>
+I build backend services and AI tools that help developers test changes and investigate incidents.
 
-**My [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill is published in the [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer).** [Read the community maintainer’s confirmation ↗](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047)
+**[APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)**<br>
+The community-run [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer) published my [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill.
 
-I built APE to turn rough requests into reusable prompts. The skill gives each input a name, preserves exceptions, and checks the rewrite against a typical case and an edge case.
+[**Try APE**](https://dattadhebe.github.io/ape/#start) · [Publication confirmation](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047) · [LinkedIn](https://www.linkedin.com/in/dattadhebe/) · [All repositories](https://github.com/DattaDhebe?tab=repositories)
 
-> “Fix the Save button so a double-click sends just one request. Let me retry if saving fails.”
-
-**[Try the same bug with and without APE →](https://dattadhebe.github.io/ape/#start)** Can your coding agent prevent the duplicate request and still allow a retry?
-
-I also ran **[216 local sessions](https://dattadhebe.github.io/ape/grounded/)** with Codex and Claude Code to compare how three sets of project instructions affected first-pass accuracy and estimated cost per correct result.
-
-[Source code](https://github.com/DattaDhebe/ape) · [144-session study](https://dattadhebe.github.io/ape/reporter/two-checks.html) · [Experiment with shorter guides](https://dattadhebe.github.io/ape/defer/) · [MIT license](https://github.com/DattaDhebe/ape/blob/main/LICENSE)
-
-## More projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/DattaDhebe/recallops">01 / RecallOps</a></h3>
-<p><strong>Evidence-backed incident memory</strong></p>
-<p>Recalls relevant resolved incidents with provenance and supporting evidence for operator review.</p>
-<p><code>FastAPI</code> <code>Vector search</code> <code>Agent memory</code></p>
-<p><sub>Local workflow implemented; cloud integrations await live validation.</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/DattaDhebe/codeme">02 / Local Coding Assistant</a></h3>
-<p><strong>AI tools with workspace context</strong></p>
-<p>Streaming chat, repository search, Git context, and approval-gated edits and commands with local models.</p>
-<p><code>Python</code> <code>Angular</code> <code>Ollama</code> <code>SQLite</code></p>
-<p><sub>Includes a VS Code extension and a local development workflow.</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/DattaDhebe/student-health-risk-analytics">03 / Student Health Risk Analytics</a></h3>
-<p><strong>Reproducible tabular ML research</strong></p>
-<p>CatBoost experiments with stratified validation, per-class diagnostics, and auditable model comparisons.</p>
-<p><code>CatBoost</code> <code>Python</code> <code>Cross-validation</code></p>
-<p><sub>Reference OOF balanced accuracy: <strong>0.94909</strong>. Synthetic benchmark; research prototype.</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/DattaDhebe/dhebe-ai-lead-agent">04 / Dhebe AI Lead Agent</a></h3>
-<p><strong>AI-assisted business follow-up</strong></p>
-<p>Lead management, reminders, and Gemini-powered reply drafts, with user review before sending.</p>
-<p><code>Flutter</code> <code>PHP</code> <code>MySQL</code> <code>Gemini</code></p>
-<p><sub>MVP focused on a practical small-business workflow.</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/DattaDhebe/dhebevoice-app">05 / DhebeVoice</a></h3>
-<p><strong>Long-form reading, aloud</strong></p>
-<p>An Android reader for text, EPUB, PDF and web content, with saved books, chapter controls and background playback.</p>
-<p><code>Flutter</code> <code>Dart</code> <code>Android TTS</code></p>
-<p><sub>App screenshots, import limits and setup are documented in the repository.</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/DattaDhebe/pdf-tools-hub">06 / Dhebe Studios</a></h3>
-<p><strong>Document and developer utilities</strong></p>
-<p>A web tools hub covering PDF workflows, Base64 conversions, image tools, calculators and email templates.</p>
-<p><code>Next.js</code> <code>TypeScript</code> <code>React</code></p>
-<p><sub>Feature coverage and static-hosting instructions are documented in the repository.</sub></p>
-</td>
-</tr>
-</table>
-
-**Speech model experiments:** [TTS Humanize](https://github.com/DattaDhebe/tts_humanize) · [Personal Voice TTS](https://github.com/DattaDhebe/personal-voice-tts) — dataset preparation, Coqui/VITS training, and checkpoint inference.
-
-## Engineering toolkit
-
-| Focus | Technologies |
-| :--- | :--- |
-| **Backend & APIs** | Python · FastAPI · C# · ASP.NET Core · Java · Spring Boot |
-| **Cloud & data** | Azure · Azure Functions · Queues · SQL · MongoDB · SQLite |
-| **Applied AI & ML** | LLM applications · RAG · Ollama · PyTorch · CatBoost · Speech synthesis |
-| **Web & mobile** | Angular · TypeScript · Flutter · REST APIs · Authentication · Role-based access |
-
-## How I build
-
-- **Start with the workflow.** Define the problem and make a useful baseline.
-- **Design for reliability.** Make failure cases, permissions, and operator control explicit.
-- **Measure before improving.** Use reproducible experiments and document results and limitations.
-
-Currently exploring **grounded AI assistants, agent memory, and local-model tooling**.
+</div>
 
 ---
 
-<p align="center">
-  <strong>Let's build something useful.</strong><br>
-  Open to collaboration on backend systems, practical AI tools, and applied ML.<br><br>
-  <a href="https://www.linkedin.com/in/dattadhebe/">Connect on LinkedIn ↗</a>
-</p>
+### `// START_HERE`
+
+| What would you like to try? | Start here | What you need |
+| :--- | :--- | :--- |
+| Test a coding agent on a double-click bug | [APE challenge](https://dattadhebe.github.io/ape/#start) | Coding agent and Node.js 22 or 24 |
+| Compare cost per successful task | [Cost calculator](https://dattadhebe.github.io/ape/compare/) | Browser and usage data from both runs |
+| Find a past incident that matches a new one | [RecallOps local setup](https://github.com/DattaDhebe/recallops#local-quick-start) | Python 3.11+ and SQLite, no cloud account |
+| Check a model’s prediction export | [Synthetic example](https://github.com/DattaDhebe/student-health-risk-analytics#try-it-without-data-or-credentials) | Python 3.11, sample data included |
+| Turn résumé text into a printable PDF | [Résumé Builder setup](https://github.com/DattaDhebe/resume_builder#quick-start) | Flutter and Dart |
+
+---
+
+### `// INSIDE_APE`
+
+**Can an agent prevent a duplicate save and still let you retry?** Give it this request in two identical sample projects, one with APE’s coding rule and one without.
+
+> Fix the Save button so a double-click sends just one request. Let me retry if saving fails.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/save-test-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/save-test-light.svg">
+  <img src="./assets/save-test-dark.svg" width="100%" alt="A click starts one save request. A second click while saving must send no extra request. A failed save must enable another attempt.">
+</picture>
+
+[**Run the exercise →**](https://dattadhebe.github.io/ape/#start) · [Inspect the sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [MIT license](https://github.com/DattaDhebe/ape/blob/main/LICENSE)
+
+I also compared three instruction sets across **[216 local sessions](https://dattadhebe.github.io/ape/grounded/)** with Codex and Claude Code. The study tracks first-attempt accuracy and counts failed attempts when estimating the cost of a correct result.
+
+<details>
+<summary><strong>APE findings</strong> · Cost, test feedback and shorter project guides</summary>
+
+- In the [216-session comparison](https://github.com/DattaDhebe/ape/blob/main/eval/agent/grounded/README.md), the current rule increased estimated cost per success for both agents on the local task mix.
+- [144 local sessions](https://dattadhebe.github.io/ape/reporter/two-checks.html) explored how automatic checks affected verified repairs.
+- [64 local sessions](https://dattadhebe.github.io/ape/defer/) tested what happened when examples moved out of the main guide. Both agents got fewer tasks right on the first attempt.
+
+</details>
+
+---
+
+### `// SELECTED_PROJECTS`
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <code>01 / AGENTS</code>
+      <h3><a href="https://github.com/DattaDhebe/ape">APE</a></h3>
+      <p>Turn a rough request into a reusable prompt. Check that a rewrite keeps the exceptions that matter.</p>
+      <a href="https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer"><strong>Read the skill →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <code>02 / BACKEND</code>
+      <h3><a href="https://github.com/DattaDhebe/recallops">RecallOps</a></h3>
+      <p>Find resolved incidents for the same service and review the evidence behind each match. Cloud validation is pending.</p>
+      <a href="https://github.com/DattaDhebe/recallops#exact-local-api-demo"><strong>Run the API demo →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <code>03 / ML</code>
+      <h3><a href="https://github.com/DattaDhebe/student-health-risk-analytics">Student Health ML</a></h3>
+      <p>Compare class recall across folds. The CatBoost baseline reached 94.91% balanced accuracy on synthetic data.</p>
+      <a href="https://github.com/DattaDhebe/student-health-risk-analytics#verified-reference-result"><strong>Inspect the result →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <code>04 / MOBILE</code>
+      <h3><a href="https://github.com/DattaDhebe/dhebe-ai-lead-agent">AI Lead Agent</a></h3>
+      <p>Track leads and follow-ups in Flutter. Gemini drafts a WhatsApp reply for you to review and send manually.</p>
+      <a href="https://github.com/DattaDhebe/dhebe-ai-lead-agent#features"><strong>Explore the MVP →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <code>05 / SPEECH</code>
+      <h3><a href="https://github.com/DattaDhebe/tts_humanize">TTS Humanize</a></h3>
+      <p>Prepare transcribed audio, check the dataset and train a VITS speech model with Coqui TTS and PyTorch.</p>
+      <a href="https://github.com/DattaDhebe/tts_humanize#workflow"><strong>See the workflow →</strong></a>
+    </td>
+    <td width="33%" valign="top">
+      <code>06 / PRODUCTIVITY</code>
+      <h3><a href="https://github.com/DattaDhebe/resume_builder">Résumé Builder</a></h3>
+      <p>Import career details, edit them locally and preview a PDF in three layouts. Built with Flutter and Hive.</p>
+      <a href="https://github.com/DattaDhebe/resume_builder#a-guided-code-tour"><strong>Tour the prototype →</strong></a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>More projects</strong> · Speech, Android, NLP and developer tools</summary>
+
+| Project | What to explore |
+| :--- | :--- |
+| [Personal Voice TTS](https://github.com/DattaDhebe/personal-voice-tts#train-and-generate-speech) | Choose a checkpoint and generate speech with a trained VITS model. |
+| [Samsung Smart TV Remote](https://github.com/DattaDhebe/samsung_remote#code-tour) | Trace a button press to an infrared command on a compatible Android phone. |
+| [Rumor Detection](https://github.com/DattaDhebe/Rumor-Detection-Project#explore-the-project) | Explore a historical Django and LSTM research prototype for social conversations. |
+
+**Other work with private source code**
+
+- **CodeMe** is a local coding assistant with repository search, Git context and approval controls for edits and commands.
+- **DhebeVoice** reads text, EPUB, PDF and web content aloud on Android.
+- **Dhebe Studios** brings together PDF, image, encoding and developer utilities.
+
+</details>
+
+<details>
+<summary><strong>Engineering toolkit</strong> · Backend, cloud, AI and mobile</summary>
+
+| Focus | Technologies |
+| :--- | :--- |
+| Backend | Python · FastAPI · C# · ASP.NET Core · Java · Spring Boot |
+| Cloud and data | Azure Functions · Storage Queues · SQL · MongoDB · SQLite |
+| Applied AI | RAG · Ollama · PyTorch · CatBoost · Speech synthesis |
+| Web and mobile | Angular · TypeScript · Flutter · REST APIs · Role-based access |
+
+I start with a baseline, test failure cases and document what I can reproduce. In RecallOps, that means showing operators the evidence for a match. In APE, it means counting failures and retries when comparing costs.
+
+</details>
+
+---
+
+### `// CONNECT`
+
+<div align="center">
+
+Open to collaboration on **backend engineering**, **AI developer tools** and **applied ML**.
+
+[**Connect on LinkedIn ↗**](https://www.linkedin.com/in/dattadhebe/) &nbsp; · &nbsp; [Explore my repositories](https://github.com/DattaDhebe?tab=repositories)
+
+</div>

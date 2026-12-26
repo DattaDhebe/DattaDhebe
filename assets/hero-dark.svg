@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="366" viewBox="0 0 1200 366" role="img" aria-labelledby="title desc">
+<title id="title">Datta Dhebe | Backend engineering and applied AI</title>
+<desc id="desc">Creator of APE, Agent Prompt Engineer. A terminal prompt sits on three connected software layers.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#050c17"/><stop offset="1" stop-color="#0b192c"/></linearGradient>
+  <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="20" x2="1180" y1="0" y2="0"><stop stop-color="#53eced"/><stop offset=".55" stop-color="#94a6ff"/><stop offset="1" stop-color="#ffad67"/></linearGradient>
+  <radialGradient id="haze"><stop stop-color="#53eced" stop-opacity=".20"/><stop offset="1" stop-color="#53eced" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.3" fill="#304865" opacity=".35"/></pattern>
+  <clipPath id="bounds"><rect x="2" y="2" width="1196" height="362" rx="20"/></clipPath>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif}
+    .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes flow{to{stroke-dashoffset:-224}}
+    @keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+    @keyframes blink{0%,58%,100%{opacity:1}70%,88%{opacity:.18}}
+    @media (prefers-reduced-motion:no-preference){
+      .flow{animation:flow 6s linear infinite}
+      .pulse{animation:pulse 3.6s ease-in-out infinite}
+      .cursor{animation:blink 2.8s ease-in-out infinite}
+    }
+  </style>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1200" height="366" fill="url(#bg)"/>
+<rect width="1200" height="366" fill="url(#grid)"/>
+<ellipse cx="935" cy="180" rx="355" ry="260" fill="url(#haze)"/>
+<path d="M0 55H1200" stroke="#304865" stroke-width="1.5"/>
+<g fill="#92abc8" font-size="18" font-weight="bold" letter-spacing="1.75">
+  <circle cx="34" cy="29" r="6" fill="#ffad67"/><circle cx="57" cy="29" r="6" fill="#94a6ff"/><circle cx="80" cy="29" r="6" fill="#53eced"/>
+  <text x="109" y="35" class="mono">~/DattaDhebe</text>
+  <circle cx="1003" cy="29" r="11" fill="#63f6ce" opacity=".15"/><circle cx="1003" cy="29" r="5.5" fill="#63f6ce" class="pulse"/>
+  <text x="1162" y="35" text-anchor="end" class="mono">OPEN SOURCE</text>
+</g>
+<g fill="none" stroke="#304865" stroke-width="1.8">
+  <path d="M792 125H740L690 75H606"/><path class="flow" d="M792 125H740L690 75H606" stroke="#53eced" stroke-dasharray="22 202" stroke-width="3.5" style="animation-delay:-0s" opacity=".72"/>
+  <path d="M792 182H734L687 135H631"/><path class="flow" d="M792 182H734L687 135H631" stroke="#94a6ff" stroke-dasharray="22 202" stroke-width="3.5" style="animation-delay:-0.71s" opacity=".72"/>
+  <path d="M792 239H740L675 304H634"/><path class="flow" d="M792 239H740L675 304H634" stroke="#ffad67" stroke-dasharray="22 202" stroke-width="3.5" style="animation-delay:-1.42s" opacity=".72"/>
+  <path d="M1080 125H1110L1168 67H1220"/><path class="flow" d="M1080 125H1110L1168 67H1220" stroke="#53eced" stroke-dasharray="22 202" stroke-width="3.5" style="animation-delay:-2.13s" opacity=".72"/>
+  <path d="M1080 182H1121L1160 221H1220"/><path class="flow" d="M1080 182H1121L1160 221H1220" stroke="#94a6ff" stroke-dasharray="22 202" stroke-width="3.5" style="animation-delay:-2.84s" opacity=".72"/>
+  <path d="M1080 239H1112L1180 307H1220"/><path class="flow" d="M1080 239H1112L1180 307H1220" stroke="#ffad67" stroke-dasharray="22 202" stroke-width="3.5" style="animation-delay:-3.55s" opacity=".72"/>
+  <path d="M936 312V392"/><path class="flow" d="M936 312V392" stroke="#53eced" stroke-dasharray="22 202" stroke-width="3.5" style="animation-delay:-4.26s" opacity=".72"/>
+  <circle cx="606" cy="75" r="4" fill="#53eced"/><circle cx="631" cy="135" r="4" fill="#94a6ff"/><circle cx="634" cy="304" r="4" fill="#ffad67"/>
+</g>
+<g transform="translate(936 241)" stroke-linejoin="round">
+  <path d="M-144 0 V18 L0 91 L144 18 V0 L0 73Z" fill="#472f2b" stroke="#ffad67" stroke-width="2"/>
+  <path d="M0 73V91L144 18V0Z" fill="#07101f" opacity=".38"/>
+  <path d="M0 -73 144 0 0 73 -144 0Z" fill="#472f2b" stroke="#ffad67" stroke-width="2.5"/>
+  <path d="M0 -61 122 0 0 61 -122 0Z" fill="none" stroke="#ffad67" stroke-width="1.4" opacity=".45"/>
+  <path d="M-133 15L-90 37 M-83 40L-68 48 M-61 51L-50 57" stroke="#ffad67" fill="none" stroke-width="3"/>
+  <g fill="#ffad67"><circle cx="116" cy="23" r="3.5"/><circle cx="103" cy="29.5" r="3.5"/><circle class="pulse" cx="90" cy="36" r="3.5" style="animation-delay:-2s"/></g>
+</g>
+<g transform="translate(936 187)" stroke-linejoin="round">
+  <path d="M-144 0 V18 L0 91 L144 18 V0 L0 73Z" fill="#212f65" stroke="#94a6ff" stroke-width="2"/>
+  <path d="M0 73V91L144 18V0Z" fill="#07101f" opacity=".38"/>
+  <path d="M0 -73 144 0 0 73 -144 0Z" fill="#212f65" stroke="#94a6ff" stroke-width="2.5"/>
+  <path d="M0 -61 122 0 0 61 -122 0Z" fill="none" stroke="#94a6ff" stroke-width="1.4" opacity=".45"/>
+  <path d="M-133 15L-90 37 M-83 40L-68 48 M-61 51L-50 57" stroke="#94a6ff" fill="none" stroke-width="3"/>
+  <g fill="#94a6ff"><circle cx="116" cy="23" r="3.5"/><circle cx="103" cy="29.5" r="3.5"/><circle class="pulse" cx="90" cy="36" r="3.5" style="animation-delay:-1s"/></g>
+</g>
+<g transform="translate(936 133)" stroke-linejoin="round">
+  <path d="M-144 0 V18 L0 91 L144 18 V0 L0 73Z" fill="#095268" stroke="#53eced" stroke-width="2"/>
+  <path d="M0 73V91L144 18V0Z" fill="#07101f" opacity=".38"/>
+  <path d="M0 -73 144 0 0 73 -144 0Z" fill="#0b374c" stroke="#53eced" stroke-width="2.5"/>
+  <path d="M0 -61 122 0 0 61 -122 0Z" fill="none" stroke="#53eced" stroke-width="1.4" opacity=".45"/>
+  <path d="M-133 15L-90 37 M-83 40L-68 48 M-61 51L-50 57" stroke="#53eced" fill="none" stroke-width="3"/>
+  <g fill="#53eced"><circle cx="116" cy="23" r="3.5"/><circle cx="103" cy="29.5" r="3.5"/><circle class="pulse" cx="90" cy="36" r="3.5" style="animation-delay:-0s"/></g>
+</g>
+<g transform="matrix(1 .5 -1 .5 936 133)" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="#53eced">
+  <path d="M-39 -23 -14 2 -39 27 M-1 26H39" stroke-width="19" opacity=".14" class="pulse"/>
+  <path d="M-39 -23 -14 2 -39 27 M-1 26H39" stroke-width="10"/>
+</g>
+<text x="52" y="111" class="mono" fill="#53eced" font-size="20" font-weight="bold" letter-spacing="3.4">// ENGINEERING PORTFOLIO</text>
+<text x="47" y="200" fill="#f3f8ff" font-size="92" font-weight="bold" letter-spacing="-3.8">Datta Dhebe<tspan class="cursor" fill="#ffad67" dx="7" dy="-8" font-size="79">_</tspan></text>
+<text x="52" y="251" fill="#c2d9ee" font-size="34" letter-spacing="-.45">Backend engineering &amp; applied AI</text>
+<rect x="52" y="291" width="5" height="29" rx="2" fill="#ffad67"/>
+<text x="74" y="314" font-size="25" fill="#c2d9ee">Creator of <tspan font-weight="bold" fill="#ffad67">APE</tspan>  ·  Agent Prompt Engineer</text>
+</g>
+<rect x="2" y="2" width="1196" height="362" rx="20" fill="none" stroke="#304865" stroke-width="2"/>
+<path d="M22 2H1178" fill="none" stroke="url(#edge)" stroke-width="3" opacity=".84"/>
+</svg>
