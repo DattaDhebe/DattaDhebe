@@ -5,20 +5,28 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/dattadhebe/"><strong>LinkedIn</strong></a>
   &nbsp; · &nbsp;
+  <a href="https://github.com/DattaDhebe/ape"><strong>Featured project · APE</strong></a>
+  &nbsp; · &nbsp;
   <a href="https://github.com/DattaDhebe?tab=repositories"><strong>Explore my projects ↗</strong></a>
 </p>
 
-### Enterprise experience. A builder's curiosity.
+I'm **Datta Dhebe**, an Information Technology Analyst at **NTT DATA** with **6+ years in software development**. I build enterprise backends and applied AI tools with Python, C#/.NET, Java, and Azure.
 
-I'm **Datta Dhebe**, an Information Technology Analyst at **NTT DATA** with **6+ years of software development experience**. I build enterprise backends and practical AI applications, connecting reliable APIs, cloud services, and machine learning with useful product workflows.
+## 🚀 [APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)
 
-My work spans **Python, C#/.NET, Java, and Azure**. Here, you'll find AI developer tools, incident-memory systems, mobile applications, and reproducible ML experiments.
+**My [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill is published in the [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer).** [Read the community maintainer’s confirmation ↗](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047)
 
-## Selected projects
+I built APE to turn rough requests into reusable prompts. The skill gives each input a name, preserves exceptions, and checks the rewrite against a typical case and an edge case.
 
-**[APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)** · [Try the demo](https://dattadhebe.github.io/ape/#start) · [Compare 144 local sessions](https://dattadhebe.github.io/ape/reporter/two-checks.html)
+> “Fix the Save button so a double-click sends just one request. Let me retry if saving fails.”
 
-My free, MIT-licensed project for coding agents. Set up a short rule once, then ask for changes in plain language. Try the same double-click bug in two sample projects and compare the cost of a correct fix. For a long project guide, [preview which examples to move and see how it affected accuracy in 64 local sessions](https://dattadhebe.github.io/ape/defer/).
+**[Try the same bug with and without APE →](https://dattadhebe.github.io/ape/#start)** Can your coding agent prevent the duplicate request and still allow a retry?
+
+I also ran **[216 local sessions](https://dattadhebe.github.io/ape/grounded/)** with Codex and Claude Code to compare how three sets of project instructions affected first-pass accuracy and estimated cost per correct result.
+
+[Source code](https://github.com/DattaDhebe/ape) · [144-session study](https://dattadhebe.github.io/ape/reporter/two-checks.html) · [Experiment with shorter guides](https://dattadhebe.github.io/ape/defer/) · [MIT license](https://github.com/DattaDhebe/ape/blob/main/LICENSE)
+
+## More projects
 
 <table>
 <tr>
