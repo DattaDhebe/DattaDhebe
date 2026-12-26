@@ -20,7 +20,7 @@ My work spans **Python, C#/.NET, Java, and Azure**. Here, you'll find AI develop
 
 **[APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)** · [Try the demo](https://dattadhebe.github.io/ape/#start) · [Compare 144 local sessions](https://dattadhebe.github.io/ape/reporter/two-checks.html)
 
-My free, MIT-licensed project for coding agents. Set up a short rule once, then ask for changes in plain language. Try the same double-click bug in two sample projects and compare the cost of a correct fix.
+My free, MIT-licensed project for coding agents. Set up a short rule once, then ask for changes in plain language. Try the same double-click bug in two sample projects and compare the cost of a correct fix. For a long project guide, [preview which examples to move and see how it affected accuracy in 64 local sessions](https://dattadhebe.github.io/ape/defer/).
 
 <table>
 <tr>
