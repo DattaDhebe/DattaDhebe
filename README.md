@@ -16,7 +16,7 @@ I build backend services and AI tools for testing code and investigating inciden
 **[APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)**<br>
 The community-run [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer) published my [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill.
 
-[**Try APE**](https://dattadhebe.github.io/ape/#start) · [Publication confirmation](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047) · [LinkedIn](https://www.linkedin.com/in/dattadhebe/) · [All repositories](https://github.com/DattaDhebe?tab=repositories)
+[**Try APE**](https://dattadhebe.github.io/ape/#start) · [Publication confirmation](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047) · [**♡ Sponsor APE**](https://github.com/sponsors/DattaDhebe) · [LinkedIn](https://www.linkedin.com/in/dattadhebe/) · [All repositories](https://github.com/DattaDhebe?tab=repositories)
 
 </div>
 
