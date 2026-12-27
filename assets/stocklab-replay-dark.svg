@@ -1,0 +1,183 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+<title id="title">StockLab — The effect of doubling trading costs</title>
+<desc id="desc">Fictional US prices, January to December 2025. Cumulative net return on the same top-three strategy across 50 five-session windows was +13.97% at 0.20% per round trip and +6.93% at 0.40%.</desc>
+<style>
+  text{font-family:Arial,"Liberation Sans",sans-serif}
+  .number{font-variant-numeric:tabular-nums}
+  /* 50 equal replay intervals occupy 70% of the loop. Leave the end result on screen. */
+  @keyframes advance {
+    0%{transform:translateX(88px)}
+    70%,100%{transform:translateX(713px)}
+  }
+  @keyframes focus {0%,70%{opacity:.35}74%,96%{opacity:1}100%{opacity:.35}}
+  @keyframes reveal {0%,74%{opacity:1}78%,100%{opacity:0}}
+  @keyframes pointer {0%,74%,100%{opacity:0}3%,70%{opacity:1}}
+  @keyframes price0 {
+    0.0%{transform:translateY(235.00px)}
+    1.4%{transform:translateY(232.48px)}
+    2.8%{transform:translateY(252.39px)}
+    4.2%{transform:translateY(251.97px)}
+    5.6%{transform:translateY(262.96px)}
+    7.0%{transform:translateY(270.42px)}
+    8.4%{transform:translateY(270.42px)}
+    9.8%{transform:translateY(270.42px)}
+    11.2%{transform:translateY(271.99px)}
+    12.6%{transform:translateY(273.76px)}
+    14.0%{transform:translateY(274.31px)}
+    15.4%{transform:translateY(274.36px)}
+    16.8%{transform:translateY(281.82px)}
+    18.2%{transform:translateY(286.92px)}
+    19.6%{transform:translateY(286.92px)}
+    21.0%{transform:translateY(281.47px)}
+    22.4%{transform:translateY(286.72px)}
+    23.8%{transform:translateY(267.60px)}
+    25.2%{transform:translateY(267.09px)}
+    26.6%{transform:translateY(251.85px)}
+    28.0%{transform:translateY(234.27px)}
+    29.4%{transform:translateY(224.85px)}
+    30.8%{transform:translateY(207.55px)}
+    32.2%{transform:translateY(194.86px)}
+    33.6%{transform:translateY(192.66px)}
+    35.0%{transform:translateY(179.12px)}
+    36.4%{transform:translateY(164.47px)}
+    37.8%{transform:translateY(146.30px)}
+    39.2%{transform:translateY(139.85px)}
+    40.6%{transform:translateY(126.85px)}
+    42.0%{transform:translateY(126.69px)}
+    43.4%{transform:translateY(133.33px)}
+    44.8%{transform:translateY(131.35px)}
+    46.2%{transform:translateY(133.13px)}
+    47.6%{transform:translateY(146.81px)}
+    49.0%{transform:translateY(153.72px)}
+    50.4%{transform:translateY(153.72px)}
+    51.8%{transform:translateY(153.72px)}
+    53.2%{transform:translateY(149.79px)}
+    54.6%{transform:translateY(135.97px)}
+    56.0%{transform:translateY(139.07px)}
+    57.4%{transform:translateY(138.71px)}
+    58.8%{transform:translateY(151.88px)}
+    60.2%{transform:translateY(146.32px)}
+    61.6%{transform:translateY(160.01px)}
+    63.0%{transform:translateY(160.01px)}
+    64.4%{transform:translateY(153.48px)}
+    65.8%{transform:translateY(144.95px)}
+    67.2%{transform:translateY(135.48px)}
+    68.6%{transform:translateY(111.24px)}
+    70.0%,100%{transform:translateY(88.33px)}
+  }
+  @keyframes price1 {
+    0.0%{transform:translateY(235.00px)}
+    1.4%{transform:translateY(234.58px)}
+    2.8%{transform:translateY(256.55px)}
+    4.2%{transform:translateY(258.19px)}
+    5.6%{transform:translateY(271.17px)}
+    7.0%{transform:translateY(279.24px)}
+    8.4%{transform:translateY(279.24px)}
+    9.8%{transform:translateY(279.24px)}
+    11.2%{transform:translateY(281.47px)}
+    12.6%{transform:translateY(283.89px)}
+    14.0%{transform:translateY(285.10px)}
+    15.4%{transform:translateY(285.82px)}
+    16.8%{transform:translateY(293.86px)}
+    18.2%{transform:translateY(299.56px)}
+    19.6%{transform:translateY(299.56px)}
+    21.0%{transform:translateY(294.83px)}
+    22.4%{transform:translateY(301.34px)}
+    23.8%{transform:translateY(284.47px)}
+    25.2%{transform:translateY(285.96px)}
+    26.6%{transform:translateY(273.00px)}
+    28.0%{transform:translateY(257.81px)}
+    29.4%{transform:translateY(250.66px)}
+    30.8%{transform:translateY(235.85px)}
+    32.2%{transform:translateY(225.59px)}
+    33.6%{transform:translateY(225.57px)}
+    35.0%{transform:translateY(214.55px)}
+    36.4%{transform:translateY(202.52px)}
+    37.8%{transform:translateY(187.12px)}
+    39.2%{transform:translateY(183.10px)}
+    40.6%{transform:translateY(172.80px)}
+    42.0%{transform:translateY(174.87px)}
+    43.4%{transform:translateY(183.45px)}
+    44.8%{transform:translateY(183.76px)}
+    46.2%{transform:translateY(187.66px)}
+    47.6%{transform:translateY(202.16px)}
+    49.0%{transform:translateY(209.45px)}
+    50.4%{transform:translateY(209.45px)}
+    51.8%{transform:translateY(209.45px)}
+    53.2%{transform:translateY(206.44px)}
+    54.6%{transform:translateY(194.02px)}
+    56.0%{transform:translateY(197.70px)}
+    57.4%{transform:translateY(198.08px)}
+    58.8%{transform:translateY(211.29px)}
+    60.2%{transform:translateY(206.74px)}
+    61.6%{transform:translateY(220.42px)}
+    63.0%{transform:translateY(220.42px)}
+    64.4%{transform:translateY(214.95px)}
+    65.8%{transform:translateY(209.02px)}
+    67.2%{transform:translateY(202.24px)}
+    68.6%{transform:translateY(181.57px)}
+    70.0%,100%{transform:translateY(162.24px)}
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    .plot{animation:focus 9s linear infinite}
+    .history{animation:reveal 9s linear infinite}
+    .sweep{animation:advance 9s linear infinite}
+    .guide{animation:advance 9s linear infinite,pointer 9s linear infinite}
+    .low{animation:price0 9s linear infinite}
+    .high{animation:price1 9s linear infinite}
+  }
+</style>
+<defs>
+  <clipPath id="progress" clipPathUnits="userSpaceOnUse">
+    <rect class="sweep" x="-650" y="73" width="650" height="242"/>
+  </clipPath>
+</defs>
+<rect x="1" y="1" width="958" height="358" rx="20" stroke="#27433d" stroke-width="2" fill="#112625"/>
+<text x="33" y="45" font-size="28" font-weight="700" fill="#effff9" letter-spacing="-.6">Cumulative net return</text>
+<text x="925" text-anchor="end" y="44" font-size="22" fill="#b1cfc8">Fictional US market · 2025</text>
+<g class="number" font-size="20" fill="#b1cfc8">
+  <path d="M88 130.0H713" stroke="#304c47" stroke-width="1.5"/>
+  <text x="73" y="137.0" text-anchor="end">10%</text>
+  <path d="M88 182.5H713" stroke="#304c47" stroke-width="1.5"/>
+  <text x="73" y="189.5" text-anchor="end">5%</text>
+  <path d="M88 235.0H713" stroke="#5e8278" stroke-width="2"/>
+  <text x="73" y="242.0" text-anchor="end">0%</text>
+  <path d="M88 287.5H713" stroke="#304c47" stroke-width="1.5"/>
+  <text x="73" y="294.5" text-anchor="end">−5%</text>
+  <path d="M88.0 82V306" stroke="#304c47" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <text x="88.0" y="334" text-anchor="middle">15 Jan</text>
+  <path d="M213.0 82V306" stroke="#304c47" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <text x="213.0" y="334" text-anchor="middle">26 Mar</text>
+  <path d="M338.0 82V306" stroke="#304c47" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <text x="338.0" y="334" text-anchor="middle">4 Jun</text>
+  <path d="M463.0 82V306" stroke="#304c47" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <text x="463.0" y="334" text-anchor="middle">13 Aug</text>
+  <path d="M588.0 82V306" stroke="#304c47" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <text x="588.0" y="334" text-anchor="middle">22 Oct</text>
+  <path d="M713.0 82V306" stroke="#304c47" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <text x="713.0" y="334" text-anchor="middle">31 Dec</text>
+</g>
+<g fill="#7ae4b7" class="number">
+  <g class="plot"><polyline id="series0" points="88,235.00 100.5,232.48 113,252.39 125.5,251.97 138,262.96 150.5,270.42 163,270.42 175.5,270.42 188,271.99 200.5,273.76 213,274.31 225.5,274.36 238,281.82 250.5,286.92 263,286.92 275.5,281.47 288,286.72 300.5,267.60 313,267.09 325.5,251.85 338,234.27 350.5,224.85 363,207.55 375.5,194.86 388,192.66 400.5,179.12 413,164.47 425.5,146.30 438,139.85 450.5,126.85 463,126.69 475.5,133.33 488,131.35 500.5,133.13 513,146.81 525.5,153.72 538,153.72 550.5,153.72 563,149.79 575.5,135.97 588,139.07 600.5,138.71 613,151.88 625.5,146.32 638,160.01 650.5,160.01 663,153.48 675.5,144.95 688,135.48 700.5,111.24 713,88.33" stroke="#7ae4b7" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <circle cx="713" cy="88.33" r="6.3"/>
+  <text x="740" y="98.3" font-size="30" font-weight="bold">+13.97%</text>
+  <text x="741" y="123.3" font-size="20" fill="#b1cfc8">0.20% cost</text>
+</g>
+<g fill="#dfbbff" class="number">
+  <g class="plot"><polyline id="series1" points="88,235.00 100.5,234.58 113,256.55 125.5,258.19 138,271.17 150.5,279.24 163,279.24 175.5,279.24 188,281.47 200.5,283.89 213,285.10 225.5,285.82 238,293.86 250.5,299.56 263,299.56 275.5,294.83 288,301.34 300.5,284.47 313,285.96 325.5,273.00 338,257.81 350.5,250.66 363,235.85 375.5,225.59 388,225.57 400.5,214.55 413,202.52 425.5,187.12 438,183.10 450.5,172.80 463,174.87 475.5,183.45 488,183.76 500.5,187.66 513,202.16 525.5,209.45 538,209.45 550.5,209.45 563,206.44 575.5,194.02 588,197.70 600.5,198.08 613,211.29 625.5,206.74 638,220.42 650.5,220.42 663,214.95 675.5,209.02 688,202.24 700.5,181.57 713,162.24" stroke="#dfbbff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="9 8"/></g>
+  <circle cx="713" cy="162.24" r="6.3"/>
+  <text x="740" y="172.2" font-size="30" font-weight="bold">+6.93%</text>
+  <text x="741" y="197.2" font-size="20" fill="#b1cfc8">0.40% cost</text>
+</g>
+<g aria-hidden="true">
+  <g class="history" opacity="0" clip-path="url(#progress)">
+    <use xlink:href="#series0"/>
+    <use xlink:href="#series1"/>
+  </g>
+  <g class="guide" opacity="0">
+    <path d="M0 80V307" stroke="#c1eadb" stroke-width="2" opacity=".6"/>
+    <circle class="low" r="7.5" fill="#7ae4b7" stroke="#112625" stroke-width="2.5"/>
+    <circle class="high" r="7.5" fill="#dfbbff" stroke="#112625" stroke-width="2.5"/>
+  </g>
+</g>
+</svg>

@@ -48,9 +48,9 @@ Across [216 local sessions](https://dattadhebe.github.io/ape/grounded/) with Cod
 
 <a href="https://dattadhebe.github.io/stocklab/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stocklab-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stocklab-light.svg">
-  <img src="./assets/stocklab-light.svg" width="100%" alt="StockLab simulation with fictional prices in 2025. Cumulative net return fell from 13.97% at 0.20% cost to 6.93% at 0.40% cost.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stocklab-replay-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stocklab-replay-light.svg">
+  <img src="./assets/stocklab-replay-light.svg" width="100%" alt="StockLab simulation with fictional prices in 2025. Cumulative net return fell from 13.97% at 0.20% cost to 6.93% at 0.40% cost.">
 </picture>
 </a>
 
