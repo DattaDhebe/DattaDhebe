@@ -6,20 +6,19 @@
 
 <div align="center">
 
-Information Technology Analyst at **NTT DATA** · **6+ years in software development**<br>
-I build backend services and tools that developers and AI agents can run locally.
+I build backend services and tools that developers and AI agents can run locally.<br>
+**Information Technology Analyst at NTT DATA** · 6+ years in software development<br>
+Python · FastAPI · C# · .NET · Azure · SQL · PyTorch · Flutter
 
-[**APE challenge**](https://dattadhebe.github.io/ape/#start) &nbsp; · &nbsp; [**StockLab challenge**](https://dattadhebe.github.io/stocklab/) &nbsp; · &nbsp; [**RelDoc challenge**](https://dattadhebe.github.io/reldoc/challenge/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dattadhebe/) &nbsp; · &nbsp; [**♡ Sponsor**](https://github.com/sponsors/DattaDhebe) &nbsp; · &nbsp; [Brave Rewards](#brave-rewards)
+[**Fix a double-click**](https://dattadhebe.github.io/ape/#practice) · [**Replay a strategy**](https://dattadhebe.github.io/stocklab/) · [**Check a release**](https://dattadhebe.github.io/reldoc/challenge/) · [Contribute](#contribute) · [Roadmap](https://github.com/DattaDhebe/DattaDhebe/blob/main/ROADMAP.md)
 
 </div>
 
 ## [APE](https://github.com/DattaDhebe/ape) · Agent Prompt Engineer
 
-**Can a coding agent prevent a duplicate save and still let you retry?** APE turns rough requests into reusable prompts. Try the same task in two copies of the sample project, with APE’s rule in just one.
+Can your coding agent stop a double-click from saving twice and still let you retry after a failure? Give two copies of the same app different instructions and run the same tests.
 
-> Fix the Save button so a double-click sends just one request. Let me retry if saving fails.
-
-<a href="https://dattadhebe.github.io/ape/#start">
+<a href="https://dattadhebe.github.io/ape/#practice">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ape-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/ape-light.svg">
@@ -27,24 +26,11 @@ I build backend services and tools that developers and AI agents can run locally
 </picture>
 </a>
 
-[**Run the challenge →**](https://dattadhebe.github.io/ape/#start) · [Inspect the sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [Compare costs](https://dattadhebe.github.io/ape/compare/) · [MIT license](https://github.com/DattaDhebe/ape/blob/main/LICENSE) · [♡ Sponsor APE](https://github.com/sponsors/DattaDhebe)
+[**Try the Save button →**](https://dattadhebe.github.io/ape/#practice) · [Español](https://dattadhebe.github.io/ape/#practice/es) · [Sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [Compare costs](https://dattadhebe.github.io/ape/compare/)
 
-The community-run [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer) [published](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047) my [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill.
+## [StockLab](https://github.com/DattaDhebe/stocklab) · Stock research with Python
 
-Across [216 local sessions](https://dattadhebe.github.io/ape/grounded/) with Codex and Claude Code, I compared three instruction sets and counted failed attempts in the cost of each correct result.
-
-<details>
-<summary><strong>APE findings</strong> · Cost, test feedback and shorter project guides</summary>
-
-- In the [216-session comparison](https://github.com/DattaDhebe/ape/blob/main/eval/agent/grounded/README.md), the current rule increased estimated cost per success for both agents on the local task mix.
-- [144 local sessions](https://dattadhebe.github.io/ape/reporter/two-checks.html) explored how automatic checks affected verified repairs.
-- [64 local sessions](https://dattadhebe.github.io/ape/defer/) tested what happened when examples moved out of the main guide. Both agents got fewer tasks right on the first attempt.
-
-</details>
-
-## [StockLab](https://github.com/DattaDhebe/stocklab) · Stock research for people and AI agents
-
-**Do the top three still beat the full group when costs double?** Compare two strategies in a fictional US market. Change the trading costs and see whether the strategy with the higher win rate also earns the higher net return.
+Do the top three stocks still beat the full group when trading costs double? Change one setting in a fictional market and compare win rates with net returns.
 
 <a href="https://dattadhebe.github.io/stocklab/">
 <picture>
@@ -54,26 +40,11 @@ Across [216 local sessions](https://dattadhebe.github.io/ape/grounded/) with Cod
 </picture>
 </a>
 
-[**Run the challenge →**](https://dattadhebe.github.io/stocklab/) · [How the replay works](https://github.com/DattaDhebe/stocklab/blob/main/docs/replay.md) · [Connect an agent](https://github.com/DattaDhebe/stocklab/blob/main/docs/agents.md) · [♡ Sponsor StockLab](https://github.com/sponsors/DattaDhebe)
-
-<details>
-<summary><strong>Reproduce both simulations</strong> · Python 3.11+ and fictional data</summary>
-
-From the root of [the StockLab version used for this chart](https://github.com/DattaDhebe/stocklab/tree/a33b18981ad07492838cb81d616fbb9a84ffcbec), generate the sample prices once. Both runs select up to three stocks per window and cover 50 windows of five sessions each.
-
-```sh
-python -m stock_pick_lab demo --market us --output demo.csv
-python -m stock_pick_lab backtest --data demo.csv --as-of 2025-12-31 --benchmark INDEX:DEMO_US --limit 3 --horizon 5 --cost-bps 20
-python -m stock_pick_lab backtest --data demo.csv --as-of 2025-12-31 --benchmark INDEX:DEMO_US --limit 3 --horizon 5 --cost-bps 40
-```
-
-Doubling round-trip costs from 0.20% to 0.40% reduced profitable trades from **57 to 52 out of 96** for the top-three strategy. Compare `picks.wins`, `picks.resolved_trades` and `picks.total_return_pct`. These simulated results illustrate the effect of costs on fictional prices.
-
-</details>
+[**Replay the market →**](https://dattadhebe.github.io/stocklab/) · [Español](https://dattadhebe.github.io/stocklab/es/) · [Method](https://github.com/DattaDhebe/stocklab/blob/main/docs/replay.md) · [Connect an agent](https://github.com/DattaDhebe/stocklab/blob/main/docs/agents.md)
 
 ## [RelDoc](https://github.com/DattaDhebe/reldoc) · Android and Flutter release checks
 
-**Would you ship a build that got 446 bytes smaller?** Find the device that lost a native library, decide what the rebuilt APKs prove, then set the smallest download growth limit that passes a separate size check.
+Would you ship a build that got 446 bytes smaller? Find the device that lost a library, then check whether the rebuild fixed it. The demo uses recorded builds and needs no uploads.
 
 <a href="https://dattadhebe.github.io/reldoc/challenge/">
 <picture>
@@ -83,28 +54,45 @@ Doubling round-trip costs from 0.20% to 0.40% reduced profitable trades from **5
 </picture>
 </a>
 
-[**Run the challenge →**](https://dattadhebe.github.io/reldoc/challenge/) · [Live demo](https://dattadhebe.github.io/reldoc/) · [View the build log](https://github.com/DattaDhebe/reldoc/blob/main/docs/evidence/windows-2026-12-27.txt) · [Benchmarks](https://github.com/DattaDhebe/reldoc#benchmarks) · [♡ Sponsor RelDoc](https://github.com/sponsors/DattaDhebe)
+[**Review the release →**](https://dattadhebe.github.io/reldoc/challenge/) · [Español](https://dattadhebe.github.io/reldoc/challenge/?lang=es) · [Live demo](https://dattadhebe.github.io/reldoc/) · [Build log](https://github.com/DattaDhebe/reldoc/blob/main/docs/evidence/windows-2026-12-27.txt)
 
-The challenge and live demo use recorded Android build results. No installation or uploads needed.
+## Project activity
+
+| Project | Community | Releases and downloads |
+| :--- | :--- | :--- |
+| **[APE](https://github.com/DattaDhebe/ape)** | [![APE stars](https://img.shields.io/github/stars/DattaDhebe/ape?style=flat&color=8657cc&label=stars)](https://github.com/DattaDhebe/ape/stargazers) [![APE contributors](https://img.shields.io/github/contributors/DattaDhebe/ape?style=flat&color=8657cc&label=contributors)](https://github.com/DattaDhebe/ape/graphs/contributors) | [![APE release](https://img.shields.io/github/v/release/DattaDhebe/ape?style=flat&color=8657cc&label=release)](https://github.com/DattaDhebe/ape/releases) [![APE downloads](https://img.shields.io/github/downloads/DattaDhebe/ape/total?style=flat&color=8657cc&label=downloads)](https://github.com/DattaDhebe/ape/releases) |
+| **[StockLab](https://github.com/DattaDhebe/stocklab)** | [![StockLab stars](https://img.shields.io/github/stars/DattaDhebe/stocklab?style=flat&color=087f65&label=stars)](https://github.com/DattaDhebe/stocklab/stargazers) [![StockLab contributors](https://img.shields.io/github/contributors/DattaDhebe/stocklab?style=flat&color=087f65&label=contributors)](https://github.com/DattaDhebe/stocklab/graphs/contributors) | [Source](https://github.com/DattaDhebe/stocklab/tree/main) · [Releases](https://github.com/DattaDhebe/stocklab/releases) |
+| **[RelDoc](https://github.com/DattaDhebe/reldoc)** | [![RelDoc stars](https://img.shields.io/github/stars/DattaDhebe/reldoc?style=flat&color=bc4574&label=stars)](https://github.com/DattaDhebe/reldoc/stargazers) [![RelDoc contributors](https://img.shields.io/github/contributors/DattaDhebe/reldoc?style=flat&color=bc4574&label=contributors)](https://github.com/DattaDhebe/reldoc/graphs/contributors) | [Source](https://github.com/DattaDhebe/reldoc/tree/main) · [Releases](https://github.com/DattaDhebe/reldoc/releases) |
+
+<a href="https://github.com/DattaDhebe"><img src="https://avatars.githubusercontent.com/u/63235313?s=80" width="36" height="36" align="left" alt="Datta Dhebe"></a>
+**[Datta Dhebe](https://github.com/DattaDhebe)** · Maintainer of all three projects.<br>
+Select a contributor count to see everyone credited on GitHub. Downloads count release assets, including repeat downloads.
+
+## Engineering notes
+
+- **APE** · In [216 local sessions](https://dattadhebe.github.io/ape/grounded/), a shorter rule cost 0.1% more per success in Codex and 5.9% less in Claude Code than the original instructions. [See the cost estimates](https://github.com/DattaDhebe/ape/blob/main/eval/agent/grounded/README.md).
+- **StockLab** · The top three had a lower win rate and a higher net return than the full group in [both simulations](https://github.com/DattaDhebe/DattaDhebe/blob/main/NOTES.md#stocklab).
+- **RelDoc** · The bundle contained the library, but one device never received it. [Compare the APKs](https://dattadhebe.github.io/reldoc/).
+
+## Contribute
+
+Pick a small task. You can [review one translated ticket](https://github.com/DattaDhebe/ape/issues/2) without coding, [explain a duplicate CSV row](https://github.com/DattaDhebe/stocklab/issues/2) or [clarify a one-byte limit in Spanish](https://github.com/DattaDhebe/reldoc/issues/1).
+
+[Try prompts in ten languages](https://dattadhebe.github.io/ape/languages/practice.html) · [See the roadmap](https://github.com/DattaDhebe/DattaDhebe/blob/main/ROADMAP.md) · [Read more experiments](https://github.com/DattaDhebe/DattaDhebe/blob/main/NOTES.md)
 
 ## Other projects
 
-| Project | What you can try |
-| :--- | :--- |
-| [**RecallOps**](https://github.com/DattaDhebe/recallops) | [Run the local API demo](https://github.com/DattaDhebe/recallops#exact-local-api-demo) to find similar incidents and inspect the evidence for each match. [Local setup](https://github.com/DattaDhebe/recallops#local-quick-start) uses Python and SQLite. Cloud validation is pending. |
-| [**Student Health ML**](https://github.com/DattaDhebe/student-health-risk-analytics) | [Check a prediction export](https://github.com/DattaDhebe/student-health-risk-analytics#try-it-without-data-or-credentials) or [review the CatBoost baseline](https://github.com/DattaDhebe/student-health-risk-analytics#verified-reference-result), which reached 94.91% balanced accuracy on synthetic data. |
-| [**AI Lead Agent**](https://github.com/DattaDhebe/dhebe-ai-lead-agent) | [Track leads in Flutter](https://github.com/DattaDhebe/dhebe-ai-lead-agent#features) and review a WhatsApp reply drafted by Gemini before sending it manually. |
-| [**TTS Humanize**](https://github.com/DattaDhebe/tts_humanize) | [Prepare transcribed audio](https://github.com/DattaDhebe/tts_humanize#workflow), check the dataset and train a VITS speech model with Coqui TTS and PyTorch. |
-| [**Résumé Builder**](https://github.com/DattaDhebe/resume_builder) | [Run the Flutter app](https://github.com/DattaDhebe/resume_builder#quick-start) to preview a PDF in three layouts or [tour the code](https://github.com/DattaDhebe/resume_builder#a-guided-code-tour). |
+- [**RecallOps**](https://github.com/DattaDhebe/recallops#exact-local-api-demo) · Find similar incidents and inspect the evidence using a local Python API.
+- [**Student Health ML**](https://github.com/DattaDhebe/student-health-risk-analytics#verified-reference-result) · Review a CatBoost baseline on synthetic data.
+- [**AI Lead Agent**](https://github.com/DattaDhebe/dhebe-ai-lead-agent#features) · Review Gemini drafts before sending a reply in a Flutter app.
 
 <details>
-<summary><strong>More projects</strong> · Speech, Android, NLP and developer tools</summary>
+<summary><strong>Speech, mobile apps and research</strong></summary>
 
-| Project | What to explore |
-| :--- | :--- |
-| [Personal Voice TTS](https://github.com/DattaDhebe/personal-voice-tts#train-and-generate-speech) | Choose a checkpoint and generate speech with a trained VITS model. |
-| [Samsung Smart TV Remote](https://github.com/DattaDhebe/samsung_remote#code-tour) | Trace a button press to an infrared command on a compatible Android phone. |
-| [Rumor Detection](https://github.com/DattaDhebe/Rumor-Detection-Project#explore-the-project) | Explore a historical Django and LSTM research prototype for social conversations. |
+- [TTS Humanize](https://github.com/DattaDhebe/tts_humanize) cleans recordings and resumes VITS training. [Personal Voice TTS](https://github.com/DattaDhebe/personal-voice-tts) starts a new run from a selected checkpoint.
+- [Résumé Builder](https://github.com/DattaDhebe/resume_builder#quick-start) previews and exports three PDF layouts in Flutter.
+- [Samsung Smart TV Remote](https://github.com/DattaDhebe/samsung_remote#code-tour) sends infrared commands from compatible Android phones.
+- [Rumor Detection](https://github.com/DattaDhebe/Rumor-Detection-Project#explore-the-project) explores Django and LSTM models for social conversations.
 
 **Other work with private source code**
 
@@ -114,29 +102,12 @@ The challenge and live demo use recorded Android build results. No installation 
 
 </details>
 
-<details>
-<summary><strong>Engineering toolkit</strong> · Backend, cloud, AI and mobile</summary>
+## Support and connect
 
-| Focus | Technologies |
-| :--- | :--- |
-| Backend | Python · FastAPI · C# · ASP.NET Core · Java · Spring Boot |
-| Cloud and data | Azure Functions · Storage Queues · SQL · MongoDB · SQLite |
-| Developer tools | Rust · Command-line tools · MCP servers · GitHub Actions |
-| Applied AI | RAG · Ollama · PyTorch · CatBoost · Speech synthesis |
-| Web and mobile | Angular · TypeScript · Flutter · REST APIs · Role-based access |
+[**♡ GitHub Sponsors**](https://github.com/sponsors/DattaDhebe) supports test cases, benchmarks and guides for APE, StockLab and RelDoc.
 
-</details>
+### Brave Rewards
 
-## Brave Rewards
+In Brave, open [my profile](https://github.com/DattaDhebe) and select the BAT icon. If **@DattaDhebe** has a blue checkmark, choose **Contribute**.
 
-To support APE, StockLab or RelDoc with BAT, open [my GitHub profile](https://github.com/DattaDhebe) in Brave and select the BAT icon in the address bar. If the panel shows a blue checkmark next to **@DattaDhebe**, choose **Contribute**. Otherwise, you can use [GitHub Sponsors](https://github.com/sponsors/DattaDhebe).
-
-## Connect
-
-<div align="center">
-
-Open to collaboration on **backend engineering**, **AI developer tools** and **applied ML**.
-
-[**Connect on LinkedIn ↗**](https://www.linkedin.com/in/dattadhebe/) &nbsp; · &nbsp; [Explore my repositories](https://github.com/DattaDhebe?tab=repositories)
-
-</div>
+**Open to collaboration** on backend services, AI developer tools and applied ML. [Connect on LinkedIn](https://www.linkedin.com/in/dattadhebe/) · [Kaggle](https://www.kaggle.com/dattadhebe) · [All repositories](https://github.com/DattaDhebe?tab=repositories)
