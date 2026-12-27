@@ -9,7 +9,7 @@
 Information Technology Analyst at **NTT DATA** · **6+ years in software development**<br>
 I build backend services and tools that developers and AI agents can run locally.
 
-[**APE challenge**](https://dattadhebe.github.io/ape/#start) &nbsp; · &nbsp; [**StockLab challenge**](https://dattadhebe.github.io/stocklab/) &nbsp; · &nbsp; [**RelDoc challenge**](https://dattadhebe.github.io/reldoc/challenge/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dattadhebe/) &nbsp; · &nbsp; [**♡ Sponsor**](https://github.com/sponsors/DattaDhebe)
+[**APE challenge**](https://dattadhebe.github.io/ape/#start) &nbsp; · &nbsp; [**StockLab challenge**](https://dattadhebe.github.io/stocklab/) &nbsp; · &nbsp; [**RelDoc challenge**](https://dattadhebe.github.io/reldoc/challenge/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dattadhebe/) &nbsp; · &nbsp; [**♡ Sponsor**](https://github.com/sponsors/DattaDhebe) &nbsp; · &nbsp; [Brave Rewards](#brave-rewards)
 
 </div>
 
@@ -126,6 +126,10 @@ The challenge and live demo use recorded Android build results. No installation 
 | Web and mobile | Angular · TypeScript · Flutter · REST APIs · Role-based access |
 
 </details>
+
+## Brave Rewards
+
+To support APE, StockLab or RelDoc with BAT, open [my GitHub profile](https://github.com/DattaDhebe) in Brave and select the BAT icon in the address bar. If the panel shows a blue checkmark next to **@DattaDhebe**, choose **Contribute**. Otherwise, you can use [GitHub Sponsors](https://github.com/sponsors/DattaDhebe).
 
 ## Connect
 
