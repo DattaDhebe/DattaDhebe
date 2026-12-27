@@ -9,7 +9,7 @@
 Information Technology Analyst at **NTT DATA** · **6+ years in software development**<br>
 I build backend services and tools that developers and AI agents can run locally.
 
-[**APE challenge**](https://dattadhebe.github.io/ape/#start) &nbsp; · &nbsp; [**StockLab**](https://github.com/DattaDhebe/stocklab) &nbsp; · &nbsp; [**RelDoc live demo**](https://dattadhebe.github.io/reldoc/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dattadhebe/) &nbsp; · &nbsp; [**♡ Sponsor APE**](https://github.com/sponsors/DattaDhebe)
+[**APE challenge**](https://dattadhebe.github.io/ape/#start) &nbsp; · &nbsp; [**StockLab challenge**](https://dattadhebe.github.io/stocklab/) &nbsp; · &nbsp; [**RelDoc challenge**](https://dattadhebe.github.io/reldoc/challenge/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dattadhebe/) &nbsp; · &nbsp; [**♡ Sponsor**](https://github.com/sponsors/DattaDhebe)
 
 </div>
 
@@ -27,7 +27,7 @@ I build backend services and tools that developers and AI agents can run locally
 </picture>
 </a>
 
-[**Run the challenge →**](https://dattadhebe.github.io/ape/#start) · [Inspect the sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [Compare costs](https://dattadhebe.github.io/ape/compare/) · [MIT license](https://github.com/DattaDhebe/ape/blob/main/LICENSE)
+[**Run the challenge →**](https://dattadhebe.github.io/ape/#start) · [Inspect the sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [Compare costs](https://dattadhebe.github.io/ape/compare/) · [MIT license](https://github.com/DattaDhebe/ape/blob/main/LICENSE) · [♡ Sponsor APE](https://github.com/sponsors/DattaDhebe)
 
 The community-run [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer) [published](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047) my [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill.
 
@@ -44,9 +44,9 @@ Across [216 local sessions](https://dattadhebe.github.io/ape/grounded/) with Cod
 
 ## [StockLab](https://github.com/DattaDhebe/stocklab) · Stock research for people and AI agents
 
-**What changes when trading costs double?** StockLab ranks stocks, explains each exclusion and compares the picks with a benchmark. In a fictional US market, I ran the same strategy twice. Doubling the round-trip cost from 0.20% to 0.40% reduced profitable trades from **57 to 52 out of 96**.
+**Do the top three still beat the full group when costs double?** Compare two strategies in a fictional US market. Change the trading costs and see whether the strategy with the higher win rate also earns the higher net return.
 
-<a href="https://github.com/DattaDhebe/stocklab/blob/main/docs/replay.md">
+<a href="https://dattadhebe.github.io/stocklab/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stocklab-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/stocklab-light.svg">
@@ -54,7 +54,7 @@ Across [216 local sessions](https://dattadhebe.github.io/ape/grounded/) with Cod
 </picture>
 </a>
 
-[**Explore StockLab →**](https://github.com/DattaDhebe/stocklab) · [How the replay works](https://github.com/DattaDhebe/stocklab/blob/main/docs/replay.md) · [Connect an agent](https://github.com/DattaDhebe/stocklab/blob/main/docs/agents.md)
+[**Run the challenge →**](https://dattadhebe.github.io/stocklab/) · [How the replay works](https://github.com/DattaDhebe/stocklab/blob/main/docs/replay.md) · [Connect an agent](https://github.com/DattaDhebe/stocklab/blob/main/docs/agents.md) · [♡ Sponsor StockLab](https://github.com/sponsors/DattaDhebe)
 
 <details>
 <summary><strong>Reproduce both simulations</strong> · Python 3.11+ and fictional data</summary>
@@ -67,15 +67,15 @@ python -m stock_pick_lab backtest --data demo.csv --as-of 2025-12-31 --benchmark
 python -m stock_pick_lab backtest --data demo.csv --as-of 2025-12-31 --benchmark INDEX:DEMO_US --limit 3 --horizon 5 --cost-bps 40
 ```
 
-Compare `picks.wins`, `picks.resolved_trades` and `picks.total_return_pct`. These simulated results illustrate the effect of costs on fictional prices.
+Doubling round-trip costs from 0.20% to 0.40% reduced profitable trades from **57 to 52 out of 96** for the top-three strategy. Compare `picks.wins`, `picks.resolved_trades` and `picks.total_return_pct`. These simulated results illustrate the effect of costs on fictional prices.
 
 </details>
 
 ## [RelDoc](https://github.com/DattaDhebe/reldoc) · Android and Flutter release checks
 
-**Why did the download shrink by 446 bytes?** In this example, the app bundle still contained `libvoice.so`. When RelDoc compared the APKs selected for each device, it found the library missing on ARMv7. After the fix, all four profiles passed.
+**Would you ship a build that got 446 bytes smaller?** Find the device that lost a native library, decide what the rebuilt APKs prove, then set the smallest download growth limit that passes a separate size check.
 
-<a href="https://dattadhebe.github.io/reldoc/">
+<a href="https://dattadhebe.github.io/reldoc/challenge/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/reldoc-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/reldoc-light.svg">
@@ -83,9 +83,9 @@ Compare `picks.wins`, `picks.resolved_trades` and `picks.total_return_pct`. Thes
 </picture>
 </a>
 
-[**Try the demo in your browser →**](https://dattadhebe.github.io/reldoc/) · [View the build log](https://github.com/DattaDhebe/reldoc/blob/main/docs/evidence/windows-2026-12-27.txt) · [Benchmarks](https://github.com/DattaDhebe/reldoc#benchmarks)
+[**Run the challenge →**](https://dattadhebe.github.io/reldoc/challenge/) · [Live demo](https://dattadhebe.github.io/reldoc/) · [View the build log](https://github.com/DattaDhebe/reldoc/blob/main/docs/evidence/windows-2026-12-27.txt) · [Benchmarks](https://github.com/DattaDhebe/reldoc#benchmarks) · [♡ Sponsor RelDoc](https://github.com/sponsors/DattaDhebe)
 
-Switch devices, verify the fix or adjust the download limit using recorded build results. No installation or uploads needed.
+The challenge and live demo use recorded Android build results. No installation or uploads needed.
 
 ## Other projects
 
