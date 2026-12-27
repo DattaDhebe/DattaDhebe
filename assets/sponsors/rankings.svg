@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 374" width="1000" height="374" role="img" aria-labelledby="title desc">
+<title id="title">StockLab · The rankings reverse</title>
+<desc id="desc">Fictional US prices in 2025, 0.40% round-trip cost. The full pool won 61 of 110 trades and returned 4.79%. The top three won 52 of 96 trades and returned 6.93%. The routes connect ranks, not time points.</desc>
+<defs>
+
+<style>
+text{fill:#192038;font-weight:700;font-family:Arial,"Liberation Sans",sans-serif;font-variant-numeric:tabular-nums}
+.tag{font-family:"Courier New","Liberation Mono",monospace;letter-spacing:2px}
+
+@media (prefers-reduced-motion:no-preference){
+
+@keyframes trace{0%,8%{stroke-dashoffset:35}52%,100%{stroke-dashoffset:-510}}
+.fall{stroke:#A13731}.lane{animation:trace 5.6s cubic-bezier(.42,0,.58,1) infinite}
+.rise{animation-delay:2.45s}
+}
+</style>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M22 0H978Q1000 0 1000 22V171a16 16 0 0 0 0 32V352Q1000 374 978 374H22Q0 374 0 352V203a16 16 0 0 0 0-32V22Q0 0 22 0Z" fill="#DCEBFF" stroke="none" stroke-width="0"/>
+<g transform="translate(70 58)"><g transform="scale(0.8)"><circle cx="1" cy="4" r="33" fill="#192038" stroke="none" stroke-width="0"/><circle cx="0" cy="0" r="33" fill="#3986FF" stroke="#192038" stroke-width="4"/><path d="M-13 12V-2M0 12V-14M13 12V-7" fill="none" stroke="#192038" stroke-width="7"/></g></g><text x="116" y="67" style="font-size:27px" class="tag">STOCKLAB</text>
+
+<text x="950" y="64" style="font-size:27px;letter-spacing:-.4px" text-anchor="end">Fictional US market  ·  2025</text>
+<path d="M46 100H954" fill="none" stroke="#192038" stroke-width="2" opacity=".23"/>
+<text x="47" y="153" style="font-size:32px;letter-spacing:-.7px">Win rate</text><text x="953" y="153" style="font-size:32px;letter-spacing:-.7px" text-anchor="end">Net return</text>
+<text x="500" y="149" style="font-size:27px;font-weight:500" text-anchor="middle">0.40% round-trip cost</text>
+<g transform="translate(0 31)"><path d="M275 176H329C509 176 491 280 671 280H725" fill="none" stroke="#DCEBFF" stroke-width="36"/><path d="M275 176H329C509 176 491 280 671 280H725" fill="none" stroke="#192038" stroke-width="21"/><path d="M275 176H329C509 176 491 280 671 280H725" fill="none" stroke="#FFF2D6" stroke-width="13"/><path d="M275 176H329C509 176 491 280 671 280H725" fill="none" stroke="#FFFBEE" stroke-width="8" class="lane fall" stroke-dasharray="18 630" stroke-dashoffset="35"/><path d="M275 280H329C509 280 491 176 671 176H725" fill="none" stroke="#DCEBFF" stroke-width="36"/><path d="M275 280H329C509 280 491 176 671 176H725" fill="none" stroke="#192038" stroke-width="21"/><path d="M275 280H329C509 280 491 176 671 176H725" fill="none" stroke="#3986FF" stroke-width="13"/><path d="M275 280H329C509 280 491 176 671 176H725" fill="none" stroke="#FFFBEE" stroke-width="8" class="lane rise" stroke-dasharray="18 630" stroke-dashoffset="35"/><g transform="translate(275 176)"><path d="M0-20L20 0 0 20-20 0Z" fill="#FFF2D6" stroke="#192038" stroke-width="4"/><circle cx="0" cy="0" r="6" fill="#192038" stroke="none" stroke-width="0"/></g><g transform="translate(725 280)"><path d="M0-20L20 0 0 20-20 0Z" fill="#FFF2D6" stroke="#192038" stroke-width="4"/><circle cx="0" cy="0" r="6" fill="#192038" stroke="none" stroke-width="0"/></g><circle cx="275" cy="280" r="18" fill="#3986FF" stroke="#192038" stroke-width="4"/><circle cx="275" cy="280" r="7" fill="#FFFBEE" stroke="none" stroke-width="0"/><circle cx="725" cy="176" r="18" fill="#3986FF" stroke="#192038" stroke-width="4"/><circle cx="725" cy="176" r="7" fill="#FFFBEE" stroke="none" stroke-width="0"/></g>
+<text x="47" y="194" style="font-size:30px;letter-spacing:-.5px" text-anchor="start">Full pool</text><text x="47" y="243" style="font-size:51px;letter-spacing:-2px" text-anchor="start">55.45%</text>
+<text x="47" y="297" style="font-size:30px;letter-spacing:-.5px" text-anchor="start">Top three</text><text x="47" y="346" style="font-size:51px;letter-spacing:-2px" text-anchor="start">54.17%</text>
+<text x="953" y="194" style="font-size:30px;letter-spacing:-.5px" text-anchor="end">Top three</text><text x="953" y="243" style="font-size:51px;letter-spacing:-2px" text-anchor="end">+6.93%</text>
+<text x="953" y="297" style="font-size:30px;letter-spacing:-.5px" text-anchor="end">Full pool</text><text x="953" y="346" style="font-size:51px;letter-spacing:-2px" text-anchor="end">+4.79%</text>
+</g>
+</svg>

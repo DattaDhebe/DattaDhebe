@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 362" width="1000" height="362" role="img" aria-labelledby="title desc">
+<title id="title">APE · Model calls in a local JSON replay</title>
+<desc id="desc">The raw parser needed 64 first calls and 43 retries. APE’s object check would have skipped all 43 retries. Two newly accepted answers still had wrong values.</desc>
+<defs>
+
+<g id="initial"><circle cx="0" cy="0" r="11.8" fill="#192038" stroke="none" stroke-width="0"/></g>
+<g id="retry"><circle cx="0" cy="0" r="11.2" fill="#FF6656" stroke="#192038" stroke-width="2.6"/><path d="M-3.8-3.8L3.8 3.8M3.8-3.8L-3.8 3.8" fill="none" stroke="#192038" stroke-width="2.8"/></g>
+<style>
+text{fill:#192038;font-weight:700;font-family:Arial,"Liberation Sans",sans-serif;font-variant-numeric:tabular-nums}
+.tag{font-family:"Courier New","Liberation Mono",monospace;letter-spacing:2px}
+
+@media (prefers-reduced-motion:no-preference){
+
+@keyframes collect{0%,5%,20%,100%{opacity:1}12%{opacity:.32}}
+@keyframes release{0%,17%,78%,100%{opacity:1}26%,62%{opacity:.18}}
+.first{animation:collect 6.8s ease-in-out infinite}
+.again{animation:release 6.8s ease-in-out infinite}
+}
+</style>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M22 0H978Q1000 0 1000 22V165a16 16 0 0 0 0 32V340Q1000 362 978 362H22Q0 362 0 340V197a16 16 0 0 0 0-32V22Q0 0 22 0Z" fill="#FFDECD" stroke="none" stroke-width="0"/>
+<g transform="translate(70 58)"><g transform="scale(0.8)"><circle cx="1" cy="4" r="33" fill="#192038" stroke="none" stroke-width="0"/><circle cx="0" cy="0" r="33" fill="#FF6656" stroke="#192038" stroke-width="4"/><path d="M-9-10L-19 0-9 10M9-10L19 0 9 10M4-15L-4 15" fill="none" stroke="#192038" stroke-width="4.6"/></g></g><text x="116" y="67" style="font-size:27px" class="tag">APE</text>
+
+<text x="45" y="154" style="font-size:43px;letter-spacing:-1.5px">Model calls</text>
+<text x="39" y="244" style="font-size:97px;letter-spacing:-5px">107</text><path d="M209 210H291M264 183L291 210 264 237" fill="none" stroke="#192038" stroke-width="10"/><text x="316" y="244" style="font-size:97px;letter-spacing:-5px">64</text>
+<g transform="translate(61 302)"><circle cx="0" cy="0" r="14" fill="#FF6656" stroke="#192038" stroke-width="3"/><path d="M-5-5L5 5M5-5L-5 5" fill="none" stroke="#192038" stroke-width="3"/></g>
+<text x="90" y="313" style="font-size:33px;letter-spacing:-.8px">43 fewer retries</text>
+<path d="M469 28V333" fill="none" stroke="#192038" stroke-width="2" stroke-dasharray="4 9" opacity=".38"/>
+<g transform="translate(532 74)" class="first" style="animation-delay:0.00s"><use href="#initial" y="0"/><use href="#initial" y="31"/><use href="#initial" y="62"/><use href="#initial" y="93"/><use href="#initial" y="124"/><use href="#initial" y="155"/><use href="#initial" y="186"/><use href="#initial" y="217"/></g>
+<g transform="translate(563 74)" class="first" style="animation-delay:0.11s"><use href="#initial" y="0"/><use href="#initial" y="31"/><use href="#initial" y="62"/><use href="#initial" y="93"/><use href="#initial" y="124"/><use href="#initial" y="155"/><use href="#initial" y="186"/><use href="#initial" y="217"/></g>
+<g transform="translate(594 74)" class="first" style="animation-delay:0.22s"><use href="#initial" y="0"/><use href="#initial" y="31"/><use href="#initial" y="62"/><use href="#initial" y="93"/><use href="#initial" y="124"/><use href="#initial" y="155"/><use href="#initial" y="186"/><use href="#initial" y="217"/></g>
+<g transform="translate(625 74)" class="first" style="animation-delay:0.33s"><use href="#initial" y="0"/><use href="#initial" y="31"/><use href="#initial" y="62"/><use href="#initial" y="93"/><use href="#initial" y="124"/><use href="#initial" y="155"/><use href="#initial" y="186"/><use href="#initial" y="217"/></g>
+<g transform="translate(656 74)" class="first" style="animation-delay:0.44s"><use href="#initial" y="0"/><use href="#initial" y="31"/><use href="#initial" y="62"/><use href="#initial" y="93"/><use href="#initial" y="124"/><use href="#initial" y="155"/><use href="#initial" y="186"/><use href="#initial" y="217"/></g>
+<g transform="translate(687 74)" class="first" style="animation-delay:0.55s"><use href="#initial" y="0"/><use href="#initial" y="31"/><use href="#initial" y="62"/><use href="#initial" y="93"/><use href="#initial" y="124"/><use href="#initial" y="155"/><use href="#initial" y="186"/><use href="#initial" y="217"/></g>
+<g transform="translate(718 74)" class="first" style="animation-delay:0.66s"><use href="#initial" y="0"/><use href="#initial" y="31"/><use href="#initial" y="62"/><use href="#initial" y="93"/><use href="#initial" y="124"/><use href="#initial" y="155"/><use href="#initial" y="186"/><use href="#initial" y="217"/></g>
+<g transform="translate(749 74)" class="first" style="animation-delay:0.77s"><use href="#initial" y="0"/><use href="#initial" y="31"/><use href="#initial" y="62"/><use href="#initial" y="93"/><use href="#initial" y="124"/><use href="#initial" y="155"/><use href="#initial" y="186"/><use href="#initial" y="217"/></g>
+<g transform="translate(780 74)" class="again" style="animation-delay:0.88s"><use href="#retry" y="0"/><use href="#retry" y="31"/><use href="#retry" y="62"/><use href="#retry" y="93"/><use href="#retry" y="124"/><use href="#retry" y="155"/><use href="#retry" y="186"/><use href="#retry" y="217"/></g>
+<g transform="translate(811 74)" class="again" style="animation-delay:0.99s"><use href="#retry" y="0"/><use href="#retry" y="31"/><use href="#retry" y="62"/><use href="#retry" y="93"/><use href="#retry" y="124"/><use href="#retry" y="155"/><use href="#retry" y="186"/><use href="#retry" y="217"/></g>
+<g transform="translate(842 74)" class="again" style="animation-delay:1.10s"><use href="#retry" y="0"/><use href="#retry" y="31"/><use href="#retry" y="62"/><use href="#retry" y="93"/><use href="#retry" y="124"/><use href="#retry" y="155"/><use href="#retry" y="186"/><use href="#retry" y="217"/></g>
+<g transform="translate(873 74)" class="again" style="animation-delay:1.21s"><use href="#retry" y="0"/><use href="#retry" y="31"/><use href="#retry" y="62"/><use href="#retry" y="93"/><use href="#retry" y="124"/><use href="#retry" y="155"/><use href="#retry" y="186"/><use href="#retry" y="217"/></g>
+<g transform="translate(904 74)" class="again" style="animation-delay:1.32s"><use href="#retry" y="0"/><use href="#retry" y="31"/><use href="#retry" y="62"/><use href="#retry" y="93"/><use href="#retry" y="124"/><use href="#retry" y="155"/><use href="#retry" y="186"/><use href="#retry" y="217"/></g>
+<g transform="translate(935 74)" class="again" style="animation-delay:1.43s"><use href="#retry" y="0"/><use href="#retry" y="31"/><use href="#retry" y="62"/></g>
+</g>
+</svg>

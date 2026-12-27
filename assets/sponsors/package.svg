@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 362" width="1000" height="362" role="img" aria-labelledby="title desc">
+<title id="title">RelDoc · The missing ARMv7 library</title>
+<desc id="desc">The ARMv7 Spanish profile’s estimated download dropped from 9,253 to 8,807 bytes. The APKs lacked libvoice.so. Rebuilding restored it. The 446 bytes are the change in download estimate, not the size of the library.</desc>
+<defs>
+
+<style>
+text{fill:#192038;font-weight:700;font-family:Arial,"Liberation Sans",sans-serif;font-variant-numeric:tabular-nums}
+.tag{font-family:"Courier New","Liberation Mono",monospace;letter-spacing:2px}
+
+@media (prefers-reduced-motion:no-preference){
+
+@keyframes assemble{0%,23%,90%,100%{transform:translateY(0)}42%,71%{transform:translateY(95px)}}
+@keyframes align{0%,23%,90%,100%{opacity:.6}39%,71%{opacity:0}}
+.chip{animation:assemble 6s cubic-bezier(.54,0,.27,1) infinite}
+.guide{animation:align 6s ease-in-out infinite}
+}
+</style>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M22 0H978Q1000 0 1000 22V165a16 16 0 0 0 0 32V340Q1000 362 978 362H22Q0 362 0 340V197a16 16 0 0 0 0-32V22Q0 0 22 0Z" fill="#FFE8A9" stroke="none" stroke-width="0"/>
+<g transform="translate(70 58)"><g transform="scale(0.8)"><circle cx="1" cy="4" r="33" fill="#192038" stroke="none" stroke-width="0"/><circle cx="0" cy="0" r="33" fill="#FFB429" stroke="#192038" stroke-width="4"/><path d="M0-17L16-8V9L0 18-16 9V-8ZM-16-8L0 1 16-8M0 1V18M-8-12.5L8-3.5" fill="none" stroke="#192038" stroke-width="3.5"/></g></g><text x="116" y="67" style="font-size:27px" class="tag">RELDOC</text>
+<text x="247" y="67" style="font-size:27px" class="tag">· ARMv7</text>
+<text x="43" y="156" style="font-size:40px;letter-spacing:-1.5px">Est. download size</text>
+<text x="41" y="241" style="font-size:91px;letter-spacing:-4px">−446</text><text x="254" y="241" style="font-size:61px;letter-spacing:-2px">bytes</text>
+<text x="45" y="310" style="font-size:35px;letter-spacing:-1px">9,253 B → 8,807 B</text>
+<path d="M469 28V329" fill="none" stroke="#192038" stroke-width="2" stroke-dasharray="4 9" opacity=".38"/>
+
+<g transform="translate(2 8)"><g transform="translate(735 232)"><path d="M-170 0v25L0 94 170 25V0" fill="#192038" stroke="#192038" stroke-width="4"/><path d="M0 69v25L170 25V0Z" fill="#192038" stroke="#192038" stroke-width="4"/><path d="M0 -69L170 0 0 69 -170 0Z" fill="#192038" stroke="#192038" stroke-width="4"/><path d="M-147 22l35 14M-99 41l8 3M146 23l-22 9M111 37l-6 2M93 44l-6 2" fill="none" stroke="#192038" stroke-width="4"/></g></g>
+<g transform="translate(735 232)"><path d="M-170 0v25L0 94 170 25V0" fill="#FFB429" stroke="#192038" stroke-width="4"/><path d="M0 69v25L170 25V0Z" fill="#D58022" stroke="#192038" stroke-width="4"/><path d="M0 -69L170 0 0 69 -170 0Z" fill="#FFC438" stroke="#192038" stroke-width="4"/><path d="M-147 22l35 14M-99 41l8 3M146 23l-22 9M111 37l-6 2M93 44l-6 2" fill="none" stroke="#192038" stroke-width="4"/></g>
+<g transform="translate(735 195)"><path d="M-170 0v25L0 94 170 25V0" fill="#FFF2D6" stroke="#192038" stroke-width="4"/><path d="M0 69v25L170 25V0Z" fill="#EDB75E" stroke="#192038" stroke-width="4"/><path d="M0 -69L170 0 0 69 -170 0Z" fill="#FFFBEE" stroke="#192038" stroke-width="4"/><path d="M-147 22l35 14M-99 41l8 3M146 23l-22 9M111 37l-6 2M93 44l-6 2" fill="none" stroke="#192038" stroke-width="4"/></g>
+<g transform="translate(735 195)"><path d="M0-47L113 0 0 47-113 0Z" fill="#FCC04C" stroke="#192038" stroke-width="3.5" stroke-dasharray="7 9"/><path d="M-125-2l-15-6 32-13M125 2l15 6-32 13M-103 20l31 13M103-20l-31-13" fill="none" stroke="#192038" stroke-width="3"/></g>
+<g transform="translate(735 195)"><path d="M-108 0V-115M108 0V-115M0 45V-65" fill="none" stroke="#192038" stroke-width="2.5" class="guide" stroke-dasharray="4 8" opacity=".6"/></g>
+<g transform="translate(735 83)"><g class="chip">
+<path d="M-108 0v19L0 64 108 19V0" fill="#EF873B" stroke="#192038" stroke-width="4"/><path d="M0 45v19L108 19V0Z" fill="#D58022" stroke="#192038" stroke-width="4"/><path d="M0 -45L108 0 0 45 -108 0Z" fill="#FFB429" stroke="#192038" stroke-width="4"/>
+<path d="M-62-1h14l10-12 12 23 18-35L7 25 21-8 31 9 43-1h17" fill="none" stroke="#192038" stroke-width="6"/>
+<path d="M-93 16l12 5M-70 26l12 5M-47 35l12 5M-24 44l12 5" fill="none" stroke="#192038" stroke-width="3"/>
+</g></g>
+<g transform="translate(587 91)"><path fill="#192038" transform="scale(0.9)" d="M0-20Q2-2 18 0Q2 2 0 20Q-2 2-18 0Q-2-2 0-20"/></g><g transform="translate(899 135)"><path fill="#192038" transform="scale(0.55)" d="M0-20Q2-2 18 0Q2 2 0 20Q-2 2-18 0Q-2-2 0-20"/></g><g transform="translate(868 55)"><path fill="#192038" transform="scale(0.8)" d="M0-20Q2-2 18 0Q2 2 0 20Q-2 2-18 0Q-2-2 0-20"/></g>
+</g>
+</svg>
