@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of RelDoc, StockLab and APE">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/keyboard-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/keyboard-light.svg">
+  <img src="./assets/keyboard-light.svg" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of RelDoc, StockLab and APE">
 </picture>
 
 <div align="center">
@@ -66,9 +66,9 @@ Compare `picks.wins`, `picks.resolved_trades` and `picks.total_return_pct`. Thes
 
 <a href="https://dattadhebe.github.io/ape/#start">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/save-test-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/save-test-light.svg">
-  <img src="./assets/save-test-light.svg" width="100%" alt="The first click sends one request. A second click during the save sends no extra request. If the save fails, the user can retry.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ape-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ape-light.svg">
+  <img src="./assets/ape-light.svg" width="100%" alt="The first click sends one request. A second click during the save sends no extra request. If the save fails, the user can retry.">
 </picture>
 </a>
 
