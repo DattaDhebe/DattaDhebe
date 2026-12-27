@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/keyboard-dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/keyboard-light.svg?v=2">
-  <img src="./assets/keyboard-light.svg?v=2" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of APE, StockLab and RelDoc">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-keys-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/project-keys-light.svg">
+  <img src="./assets/project-keys-light.svg" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of APE, StockLab and RelDoc">
 </picture>
 
 <div align="center">
