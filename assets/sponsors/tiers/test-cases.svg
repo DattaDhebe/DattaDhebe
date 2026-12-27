@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="204" viewBox="0 0 640 204" role="img" aria-labelledby="title desc">
+<title id="title">Back a test case · Catching failures</title>
+<desc id="desc">A magnifying glass checks five example cases and stops on the one marked with a cross.</desc>
+<defs>
+  <pattern id="screen" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.7" fill="#192038"/></pattern>
+  <clipPath id="paper"><path d="M20 0H620Q640 0 640 20V91a11 11 0 0 0 0 22V184Q640 204 620 204H20Q0 204 0 184V113a11 11 0 0 0 0-22V20Q0 0 20 0Z"/></clipPath>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      @keyframes inspect{0%,8%{transform:translateX(-315px)}20%,26%{transform:translateX(-210px)}38%,44%{transform:translateX(-105px)}56%,86%{transform:translateX(0)}100%{transform:translateX(-315px)}}
+      @keyframes find{0%,55%,87%,100%{opacity:0}60%,81%{opacity:1}}
+      .inspect{animation:inspect 7.6s ease-in-out infinite}
+      .found{animation:find 7.6s ease-in-out infinite}
+    }
+  </style>
+</defs>
+<g clip-path="url(#paper)" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="640" height="204" fill="#FFE1D4"/>
+  <g opacity=".21">
+    <circle cx="-12" cy="213" r="91" fill="url(#screen)" stroke="none" stroke-width="0"/>
+    <circle cx="658" cy="-14" r="96" fill="url(#screen)" stroke="none" stroke-width="0"/>
+  </g>
+  <g transform="translate(322 93)"><rect x="-266" y="-47" width="532" height="108" rx="21" fill="#192038" stroke="#192038" stroke-width="5"/><rect x="-266" y="-54" width="532" height="108" rx="21" fill="#FFFBEE" stroke="#192038" stroke-width="5"/><path d="M-157-39v78" fill="none" stroke="#192038" stroke-width="3" stroke-dasharray="6 9" opacity=".36"/><path d="M-52-39v78" fill="none" stroke="#192038" stroke-width="3" stroke-dasharray="6 9" opacity=".36"/><path d="M53-39v78" fill="none" stroke="#192038" stroke-width="3" stroke-dasharray="6 9" opacity=".36"/><path d="M158-39v78" fill="none" stroke="#192038" stroke-width="3" stroke-dasharray="6 9" opacity=".36"/><g transform="translate(-210 0)"><circle cx="0" cy="0" r="28" fill="#57D7B1" stroke="#192038" stroke-width="4.5"/><g transform="translate(0 0)"><g transform="scale(1.06)"><path d="M-13 0l9 9 18-20" fill="none" stroke="#192038" stroke-width="7"/></g></g></g>
+  <g transform="translate(-105 0)"><circle cx="0" cy="0" r="28" fill="#57D7B1" stroke="#192038" stroke-width="4.5"/><g transform="translate(0 0)"><g transform="scale(1.06)"><path d="M-13 0l9 9 18-20" fill="none" stroke="#192038" stroke-width="7"/></g></g></g>
+  <g transform="translate(0 0)"><circle cx="0" cy="0" r="28" fill="#57D7B1" stroke="#192038" stroke-width="4.5"/><g transform="translate(0 0)"><g transform="scale(1.06)"><path d="M-13 0l9 9 18-20" fill="none" stroke="#192038" stroke-width="7"/></g></g></g>
+  <g transform="translate(105 0)"><circle cx="0" cy="0" r="28" fill="#FF685A" stroke="#192038" stroke-width="4.5"/><g transform="translate(0 0)"><path d="M-11-11L11 11M-11 11L11-11" fill="none" stroke="#192038" stroke-width="8"/></g></g>
+  <g transform="translate(210 0)"><circle cx="0" cy="0" r="28" fill="#57D7B1" stroke="#192038" stroke-width="4.5"/><g transform="translate(0 0)"><g transform="scale(1.06)"><path d="M-13 0l9 9 18-20" fill="none" stroke="#192038" stroke-width="7"/></g></g></g></g>
+  <g transform="translate(427 93)"><g class="inspect"><path d="M38 49L67 80Q76 89 85 80L88 77Q95 68 86 60L55 31Z" fill="#FFB429" stroke="#192038" stroke-width="5"/><path d="M56 66l16-16" fill="none" stroke="#192038" stroke-width="4"/><circle cx="0" cy="0" r="57" fill="none" stroke="#192038" stroke-width="19"/><circle cx="0" cy="0" r="57" fill="none" stroke="#448BFF" stroke-width="10"/><path d="M-33-19Q-26-32-10-36" fill="none" stroke="#88C4FF" stroke-width="5"/></g></g>
+  <g transform="translate(428 93)"><g class="found"><path d="M-20-75l-5-10M0-76v-11M20-75l5-10" fill="none" stroke="#192038" stroke-width="5"/></g></g>
+  <g transform="translate(125 23)"><g transform="scale(0.6)"><path d="M0-19Q2-2 17 0Q2 2 0 19Q-2 2-17 0Q-2-2 0-19" fill="#192038"/></g></g>
+  <g transform="translate(290 177)"><g transform="scale(0.72)"><path d="M0-19Q2-2 17 0Q2 2 0 19Q-2 2-17 0Q-2-2 0-19" fill="#192038"/></g></g>
+</g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="204" viewBox="0 0 640 204" role="img" aria-labelledby="title desc">
+<title id="title">Benchmark supporter · Regular measurements</title>
+<desc id="desc">Three gauges sweep and settle for APE, StockLab and RelDoc. The dials illustrate benchmark runs, not scores.</desc>
+<defs>
+  <pattern id="screen" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.7" fill="#192038"/></pattern>
+  <clipPath id="paper"><path d="M20 0H620Q640 0 640 20V91a11 11 0 0 0 0 22V184Q640 204 620 204H20Q0 204 0 184V113a11 11 0 0 0 0-22V20Q0 0 20 0Z"/></clipPath>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      @keyframes measure0{0%,9%,100%{transform:rotate(-33deg)}31%{transform:rotate(101deg)}44%{transform:rotate(-12deg)}52%,81%{transform:rotate(0deg)}}
+      .d0{animation:measure0 6.6s 0s ease-in-out infinite}
+      @keyframes measure1{0%,9%,100%{transform:rotate(-86deg)}31%{transform:rotate(48deg)}44%{transform:rotate(-12deg)}52%,81%{transform:rotate(0deg)}}
+      .d1{animation:measure1 6.6s 0.45s ease-in-out infinite}
+      @keyframes measure2{0%,9%,100%{transform:rotate(-111deg)}31%{transform:rotate(23deg)}44%{transform:rotate(-12deg)}52%,81%{transform:rotate(0deg)}}
+      .d2{animation:measure2 6.6s 0.9s ease-in-out infinite}
+    }
+  </style>
+</defs>
+<g clip-path="url(#paper)" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="640" height="204" fill="#DDEBFF"/>
+  <g opacity=".21">
+    <circle cx="-12" cy="213" r="91" fill="url(#screen)" stroke="none" stroke-width="0"/>
+    <circle cx="658" cy="-14" r="96" fill="url(#screen)" stroke="none" stroke-width="0"/>
+  </g>
+  <g transform="translate(129 112)"><path d="M-82 26V0A82 82 0 0 1 82 0V26Q82 45 64 45H-64Q-82 45-82 26Z" fill="#192038" stroke="#192038" stroke-width="5"/><path d="M-82 20V0A82 82 0 0 1 82 0V20Q82 39 64 39H-64Q-82 39-82 20Z" fill="#FFFBEE" stroke="#192038" stroke-width="5"/><path d="M-67 0A67 67 0 0 1 67 0" fill="none" stroke="#FF685A" stroke-width="12"/><g transform="rotate(-90)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(-67.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(-45)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(-22.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(0)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(22.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(45)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(67.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(90)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(-29)"><g class="dial d0"><path d="M-6 0L0-59 6 0Z" fill="#192038" stroke="#192038" stroke-width="3"/></g></g><circle cx="0" cy="0" r="10" fill="#FF685A" stroke="#192038" stroke-width="4.5"/><g transform="translate(0 39)"><circle cx="0" cy="3" r="27" fill="#192038" stroke="#192038" stroke-width="5"/><circle cx="0" cy="0" r="27" fill="#FF685A" stroke="#192038" stroke-width="4"/><path d="M-9-10L-19 0-9 10M9-10L19 0 9 10M4-15L-4 15" fill="none" stroke="#192038" stroke-width="5"/></g></g>
+  <g transform="translate(320 112)"><path d="M-82 26V0A82 82 0 0 1 82 0V26Q82 45 64 45H-64Q-82 45-82 26Z" fill="#192038" stroke="#192038" stroke-width="5"/><path d="M-82 20V0A82 82 0 0 1 82 0V20Q82 39 64 39H-64Q-82 39-82 20Z" fill="#FFFBEE" stroke="#192038" stroke-width="5"/><path d="M-67 0A67 67 0 0 1 67 0" fill="none" stroke="#448BFF" stroke-width="12"/><g transform="rotate(-90)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(-67.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(-45)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(-22.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(0)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(22.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(45)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(67.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(90)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(24)"><g class="dial d1"><path d="M-6 0L0-59 6 0Z" fill="#192038" stroke="#192038" stroke-width="3"/></g></g><circle cx="0" cy="0" r="10" fill="#448BFF" stroke="#192038" stroke-width="4.5"/><g transform="translate(0 39)"><circle cx="0" cy="3" r="27" fill="#192038" stroke="#192038" stroke-width="5"/><circle cx="0" cy="0" r="27" fill="#448BFF" stroke="#192038" stroke-width="4"/><path d="M-13 12V-2M0 12V-14M13 12V-7" fill="none" stroke="#192038" stroke-width="7"/></g></g>
+  <g transform="translate(511 112)"><path d="M-82 26V0A82 82 0 0 1 82 0V26Q82 45 64 45H-64Q-82 45-82 26Z" fill="#192038" stroke="#192038" stroke-width="5"/><path d="M-82 20V0A82 82 0 0 1 82 0V20Q82 39 64 39H-64Q-82 39-82 20Z" fill="#FFFBEE" stroke="#192038" stroke-width="5"/><path d="M-67 0A67 67 0 0 1 67 0" fill="none" stroke="#FFB429" stroke-width="12"/><g transform="rotate(-90)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(-67.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(-45)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(-22.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(0)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(22.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(45)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(67.5)"><path d="M0-54V-49" fill="none" stroke="#192038" stroke-width="3.7"/></g>
+  <g transform="rotate(90)"><path d="M0-54V-44" fill="none" stroke="#192038" stroke-width="4.7"/></g>
+  <g transform="rotate(49)"><g class="dial d2"><path d="M-6 0L0-59 6 0Z" fill="#192038" stroke="#192038" stroke-width="3"/></g></g><circle cx="0" cy="0" r="10" fill="#FFB429" stroke="#192038" stroke-width="4.5"/><g transform="translate(0 39)"><circle cx="0" cy="3" r="27" fill="#192038" stroke="#192038" stroke-width="5"/><circle cx="0" cy="0" r="27" fill="#FFB429" stroke="#192038" stroke-width="4"/><path d="M0-17L16-8V9L0 18-16 9V-8ZM-16-8L0 1 16-8M0 1V18M-8-12.5L8-3.5" fill="none" stroke="#192038" stroke-width="4"/></g></g>
+  <g transform="translate(226 37)"><g transform="scale(0.7)"><path d="M0-19Q2-2 17 0Q2 2 0 19Q-2 2-17 0Q-2-2 0-19" fill="#192038"/></g></g>
+  <g transform="translate(413 44)"><g transform="scale(0.52)"><path d="M0-19Q2-2 17 0Q2 2 0 19Q-2 2-17 0Q-2-2 0-19" fill="#192038"/></g></g>
+</g>
+</svg>

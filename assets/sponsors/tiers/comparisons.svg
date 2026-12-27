@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="204" viewBox="0 0 640 204" role="img" aria-labelledby="title desc">
+<title id="title">Support a comparison · Side-by-side results</title>
+<desc id="desc">One sample feeds runs A and B. Three illustrative rows appear in both reports for comparison.</desc>
+<defs>
+  <pattern id="screen" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.7" fill="#192038"/></pattern>
+  <clipPath id="paper"><path d="M20 0H620Q640 0 640 20V91a11 11 0 0 0 0 22V184Q640 204 620 204H20Q0 204 0 184V113a11 11 0 0 0 0-22V20Q0 0 20 0Z"/></clipPath>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      @keyframes branch{0%,10%{stroke-dashoffset:16}34%,100%{stroke-dashoffset:-150}}
+      @keyframes report{0%,27%{stroke-dashoffset:130}44%,82%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:130}}
+      .send{animation:branch 5.8s ease-in-out infinite}
+      .bar{stroke-dasharray:130 150;animation:report 5.8s ease-in-out infinite}
+      .b1{animation-delay:.32s}.b2{animation-delay:.64s}
+    }
+  </style>
+</defs>
+<g clip-path="url(#paper)" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="640" height="204" fill="#DFEFDE"/>
+  <g opacity=".21">
+    <circle cx="-12" cy="213" r="91" fill="url(#screen)" stroke="none" stroke-width="0"/>
+    <circle cx="658" cy="-14" r="96" fill="url(#screen)" stroke="none" stroke-width="0"/>
+  </g>
+  <path d="M320 83V93Q320 111 296 111H262Q234 111 234 89" fill="none" stroke="#192038" stroke-width="16"/><path d="M320 83V93Q320 111 296 111H262Q234 111 234 89" fill="none" stroke="#448BFF" stroke-width="7"/><path d="M320 83V93Q320 111 296 111H262Q234 111 234 89" fill="none" stroke="#FFFBEE" stroke-width="6" stroke-dasharray="10 180" stroke-dashoffset="16" class="send"/><path d="M320 83V93Q320 111 344 111H378Q406 111 406 89" fill="none" stroke="#192038" stroke-width="16"/><path d="M320 83V93Q320 111 344 111H378Q406 111 406 89" fill="none" stroke="#FFB429" stroke-width="7"/><path d="M320 83V93Q320 111 344 111H378Q406 111 406 89" fill="none" stroke="#FFFBEE" stroke-width="6" stroke-dasharray="10 180" stroke-dashoffset="16" class="send"/><g transform="translate(141 105)"><rect x="-93" y="-59" width="186" height="127" rx="16" fill="#192038" stroke="#192038" stroke-width="5"/><rect x="-93" y="-65" width="186" height="127" rx="16" fill="#FFFBEE" stroke="#192038" stroke-width="5"/><path d="M-93-25V-49Q-93-65-77-65H77Q93-65 93-49V-25Z" fill="#448BFF" stroke="#192038" stroke-width="5"/><path d="M-9-35L0-55 9-35M-6-41H6" fill="none" stroke="#192038" stroke-width="5"/><g transform="translate(-64 -3)"><circle cx="0" cy="0" r="6.5" fill="#FF685A" stroke="none" stroke-width="0"/><path d="M18 0H129" fill="none" stroke="#E1DFDC" stroke-width="10"/><path d="M18 0H108" fill="none" stroke="#192038" stroke-width="10" class="bar b0"/></g>
+  <g transform="translate(-64 19)"><circle cx="0" cy="0" r="6.5" fill="#448BFF" stroke="none" stroke-width="0"/><path d="M18 0H129" fill="none" stroke="#E1DFDC" stroke-width="10"/><path d="M18 0H74" fill="none" stroke="#192038" stroke-width="10" class="bar b1"/></g>
+  <g transform="translate(-64 41)"><circle cx="0" cy="0" r="6.5" fill="#FFB429" stroke="none" stroke-width="0"/><path d="M18 0H129" fill="none" stroke="#E1DFDC" stroke-width="10"/><path d="M18 0H124" fill="none" stroke="#192038" stroke-width="10" class="bar b2"/></g></g>
+  <g transform="translate(499 105)"><rect x="-93" y="-59" width="186" height="127" rx="16" fill="#192038" stroke="#192038" stroke-width="5"/><rect x="-93" y="-65" width="186" height="127" rx="16" fill="#FFFBEE" stroke="#192038" stroke-width="5"/><path d="M-93-25V-49Q-93-65-77-65H77Q93-65 93-49V-25Z" fill="#FFB429" stroke="#192038" stroke-width="5"/><path d="M-7-55V-35H2C13-35 13-45 2-45H-7H1C12-45 12-55 1-55Z" fill="none" stroke="#192038" stroke-width="5"/><g transform="translate(-64 -3)"><circle cx="0" cy="0" r="6.5" fill="#FF685A" stroke="none" stroke-width="0"/><path d="M18 0H129" fill="none" stroke="#E1DFDC" stroke-width="10"/><path d="M18 0H76" fill="none" stroke="#192038" stroke-width="10" class="bar b0"/></g>
+  <g transform="translate(-64 19)"><circle cx="0" cy="0" r="6.5" fill="#448BFF" stroke="none" stroke-width="0"/><path d="M18 0H129" fill="none" stroke="#E1DFDC" stroke-width="10"/><path d="M18 0H124" fill="none" stroke="#192038" stroke-width="10" class="bar b1"/></g>
+  <g transform="translate(-64 41)"><circle cx="0" cy="0" r="6.5" fill="#FFB429" stroke="none" stroke-width="0"/><path d="M18 0H129" fill="none" stroke="#E1DFDC" stroke-width="10"/><path d="M18 0H95" fill="none" stroke="#192038" stroke-width="10" class="bar b2"/></g></g>
+  <g transform="translate(320 55)"><circle cx="0" cy="4" r="33" fill="#192038" stroke="#192038" stroke-width="5"/><circle cx="0" cy="0" r="33" fill="#57D7B1" stroke="#192038" stroke-width="5"/><path d="M-13-18H4L14-8V17H-13Z" fill="#FFFBEE" stroke="#192038" stroke-width="4"/><path d="M3-16V-7H12M-5 0H6M-5 8H1" fill="none" stroke="#192038" stroke-width="3.5"/></g>
+  <g transform="translate(320 156)"><path d="M-45-9H45L34-20M45 9H-45L-34 20" fill="none" stroke="#192038" stroke-width="6"/></g>
+  <g transform="translate(257 41)"><g transform="scale(0.65)"><path d="M0-19Q2-2 17 0Q2 2 0 19Q-2 2-17 0Q-2-2 0-19" fill="#192038"/></g></g>
+  <g transform="translate(382 58)"><g transform="scale(0.45)"><path d="M0-19Q2-2 17 0Q2 2 0 19Q-2 2-17 0Q-2-2 0-19" fill="#192038"/></g></g>
+</g>
+</svg>
