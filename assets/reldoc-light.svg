@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title desc">
+<title id="title">RelDoc — Delivery of libvoice.so</title>
+<desc id="desc">The baseline delivers the library to all four device profiles. The candidate misses ARMv7 Spanish. All four receive the library again in the rebuild.</desc>
+<style>
+  text{font-family:Arial,"Liberation Sans",sans-serif}
+  .number{font-variant-numeric:tabular-nums}
+  @keyframes highlight{0%,65%,100%{opacity:.10}75%,86%{opacity:.36}}
+  @media (prefers-reduced-motion:no-preference){.missing{animation:highlight 4s ease-in-out infinite}}
+</style>
+<rect x="1" y="1" width="958" height="246" rx="20" stroke="#f2d5e1" stroke-width="2" fill="#fff4f8"/>
+<g fill="none" stroke="#b77a98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M278 119H351M338 107l13 12-13 12M609 119H682M669 107l13 12-13 12"/>
+</g>
+<g transform="translate(150 0)" text-anchor="middle">
+  <text y="49" font-size="29" font-weight="700" fill="#351f30" letter-spacing="-.6">Baseline</text>
+  <text y="208" font-size="24" font-weight="bold" fill="#67495d">4 of 4 passed</text>
+  <g transform="translate(-85.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+  <g transform="translate(-28.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+  <g transform="translate(28.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+  <g transform="translate(85.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+</g>
+<g transform="translate(480 0)" text-anchor="middle">
+  <text y="49" font-size="29" font-weight="700" fill="#351f30" letter-spacing="-.6">Candidate</text>
+  <rect x="-144" y="176" width="288" height="47" rx="23.5" fill="#ffe3ee"/>
+  <text y="208" font-size="24" font-weight="bold" fill="#a62c62">3 of 4 · ARMv7 failed</text>
+  <g transform="translate(-85.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+  <g transform="translate(-28.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+  <g transform="translate(28.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-28" y="-49" width="56" height="98" rx="15" class="missing" fill="#ff92b3" opacity=".23"/>
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#ff92b3" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-8-9L8 7M-8 7L8-9" stroke="#6a123b" stroke-width="5.2"/>
+  </g>
+  <g transform="translate(85.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+</g>
+<g transform="translate(810 0)" text-anchor="middle">
+  <text y="49" font-size="29" font-weight="700" fill="#351f30" letter-spacing="-.6">Rebuild</text>
+  <text y="208" font-size="24" font-weight="bold" fill="#67495d">4 of 4 passed</text>
+  <g transform="translate(-85.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+  <g transform="translate(-28.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+  <g transform="translate(28.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+  <g transform="translate(85.5 119)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-22" y="-40" width="44" height="83" rx="10" fill="#452b40" stroke="#2d1c2e" stroke-width="3"/>
+    <rect x="-22" y="-42" width="44" height="82" rx="10" fill="#c3eedf" stroke="#2d1c2e" stroke-width="3"/>
+    <path d="M-6-36H6M-5 33H5" stroke="#352135" stroke-width="3.2"/>
+    <path d="M-10-1l7 7 14-16" stroke="#0d513e" fill="none" stroke-width="5"/>
+  </g>
+</g>
+</svg>

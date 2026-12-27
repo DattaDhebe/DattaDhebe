@@ -1,54 +1,82 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-dark.svg" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of APE, Agent Prompt Engineer">
+  <img src="./assets/hero-light.svg" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of RelDoc, StockLab and APE">
 </picture>
-
-<p align="center">
-  <img src="./assets/toolkit.svg" width="510" alt="Python · .NET · Java · Azure · Flutter">
-</p>
 
 <div align="center">
 
 Information Technology Analyst at **NTT DATA** · **6+ years in software development**<br>
-I build backend services and AI tools for testing code and investigating incidents.
+I build backend services and tools that developers and AI agents can run locally.
 
-**[APE · Agent Prompt Engineer](https://github.com/DattaDhebe/ape)**<br>
-The community-run [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer) published my [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill.
-
-[**Try APE**](https://dattadhebe.github.io/ape/#start) · [Publication confirmation](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047) · [**♡ Sponsor APE**](https://github.com/sponsors/DattaDhebe) · [LinkedIn](https://www.linkedin.com/in/dattadhebe/) · [All repositories](https://github.com/DattaDhebe?tab=repositories)
+[**RelDoc live demo**](https://dattadhebe.github.io/reldoc/) &nbsp; · &nbsp; [**StockLab**](https://github.com/DattaDhebe/stocklab) &nbsp; · &nbsp; [**APE challenge**](https://dattadhebe.github.io/ape/#start) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dattadhebe/) &nbsp; · &nbsp; [**♡ Sponsor APE**](https://github.com/sponsors/DattaDhebe)
 
 </div>
 
----
+## [RelDoc](https://github.com/DattaDhebe/reldoc) · Android and Flutter release checks
 
-### `// START_HERE`
+**Why did the download shrink by 446 bytes?** In this example, the app bundle still contained `libvoice.so`. When RelDoc compared the APKs selected for each device, it found the library missing on ARMv7. After the fix, all four profiles passed.
 
-| What would you like to try? | Start here | What you need |
-| :--- | :--- | :--- |
-| Test a coding agent on a double-click bug | [APE challenge](https://dattadhebe.github.io/ape/#start) | Coding agent and Node.js 22 or 24 |
-| Compare cost per successful task | [Cost calculator](https://dattadhebe.github.io/ape/compare/) | Browser and usage data from both runs |
-| Find a past incident that matches a new one | [RecallOps local setup](https://github.com/DattaDhebe/recallops#local-quick-start) | Python 3.11+ and SQLite, no cloud account |
-| Check a model’s prediction export | [Synthetic example](https://github.com/DattaDhebe/student-health-risk-analytics#try-it-without-data-or-credentials) | Python 3.11, sample data included |
-| Turn résumé text into a printable PDF | [Résumé Builder setup](https://github.com/DattaDhebe/resume_builder#quick-start) | Flutter and Dart |
+<a href="https://dattadhebe.github.io/reldoc/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/reldoc-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/reldoc-light.svg">
+  <img src="./assets/reldoc-light.svg" width="100%" alt="RelDoc checks for libvoice.so. All four profiles pass at baseline, the ARMv7 profile fails in the candidate, and all four pass after the fix.">
+</picture>
+</a>
 
----
+[**Try the demo in your browser →**](https://dattadhebe.github.io/reldoc/) · [View the build log](https://github.com/DattaDhebe/reldoc/blob/main/docs/evidence/windows-2026-12-27.txt) · [Benchmarks](https://github.com/DattaDhebe/reldoc#benchmarks)
 
-### `// INSIDE_APE`
+Switch devices, verify the fix or adjust the download limit using recorded build results. No installation or uploads needed.
 
-**Can an agent prevent a duplicate save and still let you retry?** Give it this request in two identical sample projects, one with APE’s coding rule and one without.
+## [StockLab](https://github.com/DattaDhebe/stocklab) · Stock research for people and AI agents
+
+**What changes when trading costs double?** StockLab ranks stocks, explains each exclusion and compares the picks with a benchmark. In a fictional US market, I ran the same strategy twice. Doubling the round-trip cost from 0.20% to 0.40% reduced profitable trades from **57 to 52 out of 96**.
+
+<a href="https://github.com/DattaDhebe/stocklab/blob/main/docs/replay.md">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stocklab-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stocklab-light.svg">
+  <img src="./assets/stocklab-light.svg" width="100%" alt="StockLab simulation with fictional prices in 2025. Cumulative net return fell from 13.97% at 0.20% cost to 6.93% at 0.40% cost.">
+</picture>
+</a>
+
+[**Explore StockLab →**](https://github.com/DattaDhebe/stocklab) · [How the replay works](https://github.com/DattaDhebe/stocklab/blob/main/docs/replay.md) · [Connect an agent](https://github.com/DattaDhebe/stocklab/blob/main/docs/agents.md)
+
+<details>
+<summary><strong>Reproduce both simulations</strong> · Python 3.11+ and fictional data</summary>
+
+From the root of [the StockLab version used for this chart](https://github.com/DattaDhebe/stocklab/tree/a33b18981ad07492838cb81d616fbb9a84ffcbec), generate the sample prices once. Both runs select up to three stocks per window and cover 50 windows of five sessions each.
+
+```sh
+python -m stock_pick_lab demo --market us --output demo.csv
+python -m stock_pick_lab backtest --data demo.csv --as-of 2025-12-31 --benchmark INDEX:DEMO_US --limit 3 --horizon 5 --cost-bps 20
+python -m stock_pick_lab backtest --data demo.csv --as-of 2025-12-31 --benchmark INDEX:DEMO_US --limit 3 --horizon 5 --cost-bps 40
+```
+
+Compare `picks.wins`, `picks.resolved_trades` and `picks.total_return_pct`. These simulated results illustrate the effect of costs on fictional prices.
+
+</details>
+
+## [APE](https://github.com/DattaDhebe/ape) · Agent Prompt Engineer
+
+**Can a coding agent prevent a duplicate save and still let you retry?** APE turns rough requests into reusable prompts. Try the same task in two copies of the sample project, with APE’s rule in just one.
 
 > Fix the Save button so a double-click sends just one request. Let me retry if saving fails.
 
+<a href="https://dattadhebe.github.io/ape/#start">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/save-test-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/save-test-light.svg">
-  <img src="./assets/save-test-dark.svg" width="100%" alt="A click starts one save request. A second click while saving must send no extra request. A failed save must enable another attempt.">
+  <img src="./assets/save-test-light.svg" width="100%" alt="The first click sends one request. A second click during the save sends no extra request. If the save fails, the user can retry.">
 </picture>
+</a>
 
-[**Run the exercise →**](https://dattadhebe.github.io/ape/#start) · [Inspect the sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [MIT license](https://github.com/DattaDhebe/ape/blob/main/LICENSE)
+[**Run the challenge →**](https://dattadhebe.github.io/ape/#start) · [Inspect the sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [Compare costs](https://dattadhebe.github.io/ape/compare/) · [MIT license](https://github.com/DattaDhebe/ape/blob/main/LICENSE)
 
-I also compared three instruction sets across **[216 local sessions](https://dattadhebe.github.io/ape/grounded/)** with Codex and Claude Code. The study tracks first-attempt accuracy and counts failed attempts when estimating the cost of a correct result.
+The community-run [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer) [published](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047) my [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill.
+
+Across [216 local sessions](https://dattadhebe.github.io/ape/grounded/) with Codex and Claude Code, I compared three instruction sets and counted failed attempts in the cost of each correct result.
 
 <details>
 <summary><strong>APE findings</strong> · Cost, test feedback and shorter project guides</summary>
@@ -59,52 +87,15 @@ I also compared three instruction sets across **[216 local sessions](https://dat
 
 </details>
 
----
+## Other projects
 
-### `// SELECTED_PROJECTS`
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <code>01 / AGENTS</code>
-      <h3><a href="https://github.com/DattaDhebe/ape">APE</a></h3>
-      <p>Turn a rough request into a reusable prompt. Check that a rewrite keeps the exceptions that matter.</p>
-      <a href="https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer"><strong>Read the skill →</strong></a>
-    </td>
-    <td width="33%" valign="top">
-      <code>02 / BACKEND</code>
-      <h3><a href="https://github.com/DattaDhebe/recallops">RecallOps</a></h3>
-      <p>Find resolved incidents for the same service and review the evidence behind each match. Cloud validation is pending.</p>
-      <a href="https://github.com/DattaDhebe/recallops#exact-local-api-demo"><strong>Run the API demo →</strong></a>
-    </td>
-    <td width="33%" valign="top">
-      <code>03 / ML</code>
-      <h3><a href="https://github.com/DattaDhebe/student-health-risk-analytics">Student Health ML</a></h3>
-      <p>Compare class recall across folds. The CatBoost baseline reached 94.91% balanced accuracy on synthetic data.</p>
-      <a href="https://github.com/DattaDhebe/student-health-risk-analytics#verified-reference-result"><strong>Inspect the result →</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <code>04 / MOBILE</code>
-      <h3><a href="https://github.com/DattaDhebe/dhebe-ai-lead-agent">AI Lead Agent</a></h3>
-      <p>Track leads and follow-ups in Flutter. Gemini drafts a WhatsApp reply for you to review and send manually.</p>
-      <a href="https://github.com/DattaDhebe/dhebe-ai-lead-agent#features"><strong>Explore the MVP →</strong></a>
-    </td>
-    <td width="33%" valign="top">
-      <code>05 / SPEECH</code>
-      <h3><a href="https://github.com/DattaDhebe/tts_humanize">TTS Humanize</a></h3>
-      <p>Prepare transcribed audio, check the dataset and train a VITS speech model with Coqui TTS and PyTorch.</p>
-      <a href="https://github.com/DattaDhebe/tts_humanize#workflow"><strong>See the workflow →</strong></a>
-    </td>
-    <td width="33%" valign="top">
-      <code>06 / PRODUCTIVITY</code>
-      <h3><a href="https://github.com/DattaDhebe/resume_builder">Résumé Builder</a></h3>
-      <p>Import career details, edit them locally and preview a PDF in three layouts. Built with Flutter and Hive.</p>
-      <a href="https://github.com/DattaDhebe/resume_builder#a-guided-code-tour"><strong>Tour the prototype →</strong></a>
-    </td>
-  </tr>
-</table>
+| Project | What you can try |
+| :--- | :--- |
+| [**RecallOps**](https://github.com/DattaDhebe/recallops) | [Run the local API demo](https://github.com/DattaDhebe/recallops#exact-local-api-demo) to find similar incidents and inspect the evidence for each match. [Local setup](https://github.com/DattaDhebe/recallops#local-quick-start) uses Python and SQLite. Cloud validation is pending. |
+| [**Student Health ML**](https://github.com/DattaDhebe/student-health-risk-analytics) | [Check a prediction export](https://github.com/DattaDhebe/student-health-risk-analytics#try-it-without-data-or-credentials) or [review the CatBoost baseline](https://github.com/DattaDhebe/student-health-risk-analytics#verified-reference-result), which reached 94.91% balanced accuracy on synthetic data. |
+| [**AI Lead Agent**](https://github.com/DattaDhebe/dhebe-ai-lead-agent) | [Track leads in Flutter](https://github.com/DattaDhebe/dhebe-ai-lead-agent#features) and review a WhatsApp reply drafted by Gemini before sending it manually. |
+| [**TTS Humanize**](https://github.com/DattaDhebe/tts_humanize) | [Prepare transcribed audio](https://github.com/DattaDhebe/tts_humanize#workflow), check the dataset and train a VITS speech model with Coqui TTS and PyTorch. |
+| [**Résumé Builder**](https://github.com/DattaDhebe/resume_builder) | [Run the Flutter app](https://github.com/DattaDhebe/resume_builder#quick-start) to preview a PDF in three layouts or [tour the code](https://github.com/DattaDhebe/resume_builder#a-guided-code-tour). |
 
 <details>
 <summary><strong>More projects</strong> · Speech, Android, NLP and developer tools</summary>
@@ -130,16 +121,13 @@ I also compared three instruction sets across **[216 local sessions](https://dat
 | :--- | :--- |
 | Backend | Python · FastAPI · C# · ASP.NET Core · Java · Spring Boot |
 | Cloud and data | Azure Functions · Storage Queues · SQL · MongoDB · SQLite |
+| Developer tools | Rust · Command-line tools · MCP servers · GitHub Actions |
 | Applied AI | RAG · Ollama · PyTorch · CatBoost · Speech synthesis |
 | Web and mobile | Angular · TypeScript · Flutter · REST APIs · Role-based access |
 
-I start with a baseline, test failure cases and document what I can reproduce. In RecallOps, that means showing operators the evidence for a match. In APE, it means counting failures and retries when comparing costs.
-
 </details>
 
----
-
-### `// CONNECT`
+## Connect
 
 <div align="center">
 
