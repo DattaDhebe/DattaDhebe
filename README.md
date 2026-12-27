@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/keyboard-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/keyboard-light.svg">
-  <img src="./assets/keyboard-light.svg" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of RelDoc, StockLab and APE">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/keyboard-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/keyboard-light.svg?v=2">
+  <img src="./assets/keyboard-light.svg?v=2" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of APE, StockLab and RelDoc">
 </picture>
 
 <div align="center">
@@ -9,25 +9,38 @@
 Information Technology Analyst at **NTT DATA** · **6+ years in software development**<br>
 I build backend services and tools that developers and AI agents can run locally.
 
-[**RelDoc live demo**](https://dattadhebe.github.io/reldoc/) &nbsp; · &nbsp; [**StockLab**](https://github.com/DattaDhebe/stocklab) &nbsp; · &nbsp; [**APE challenge**](https://dattadhebe.github.io/ape/#start) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dattadhebe/) &nbsp; · &nbsp; [**♡ Sponsor APE**](https://github.com/sponsors/DattaDhebe)
+[**APE challenge**](https://dattadhebe.github.io/ape/#start) &nbsp; · &nbsp; [**StockLab**](https://github.com/DattaDhebe/stocklab) &nbsp; · &nbsp; [**RelDoc live demo**](https://dattadhebe.github.io/reldoc/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dattadhebe/) &nbsp; · &nbsp; [**♡ Sponsor APE**](https://github.com/sponsors/DattaDhebe)
 
 </div>
 
-## [RelDoc](https://github.com/DattaDhebe/reldoc) · Android and Flutter release checks
+## [APE](https://github.com/DattaDhebe/ape) · Agent Prompt Engineer
 
-**Why did the download shrink by 446 bytes?** In this example, the app bundle still contained `libvoice.so`. When RelDoc compared the APKs selected for each device, it found the library missing on ARMv7. After the fix, all four profiles passed.
+**Can a coding agent prevent a duplicate save and still let you retry?** APE turns rough requests into reusable prompts. Try the same task in two copies of the sample project, with APE’s rule in just one.
 
-<a href="https://dattadhebe.github.io/reldoc/">
+> Fix the Save button so a double-click sends just one request. Let me retry if saving fails.
+
+<a href="https://dattadhebe.github.io/ape/#start">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/reldoc-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/reldoc-light.svg">
-  <img src="./assets/reldoc-light.svg" width="100%" alt="RelDoc checks for libvoice.so. All four profiles pass at baseline, the ARMv7 profile fails in the candidate, and all four pass after the fix.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ape-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ape-light.svg">
+  <img src="./assets/ape-light.svg" width="100%" alt="The first click sends one request. A second click during the save sends no extra request. If the save fails, the user can retry.">
 </picture>
 </a>
 
-[**Try the demo in your browser →**](https://dattadhebe.github.io/reldoc/) · [View the build log](https://github.com/DattaDhebe/reldoc/blob/main/docs/evidence/windows-2026-12-27.txt) · [Benchmarks](https://github.com/DattaDhebe/reldoc#benchmarks)
+[**Run the challenge →**](https://dattadhebe.github.io/ape/#start) · [Inspect the sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [Compare costs](https://dattadhebe.github.io/ape/compare/) · [MIT license](https://github.com/DattaDhebe/ape/blob/main/LICENSE)
 
-Switch devices, verify the fix or adjust the download limit using recorded build results. No installation or uploads needed.
+The community-run [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer) [published](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047) my [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill.
+
+Across [216 local sessions](https://dattadhebe.github.io/ape/grounded/) with Codex and Claude Code, I compared three instruction sets and counted failed attempts in the cost of each correct result.
+
+<details>
+<summary><strong>APE findings</strong> · Cost, test feedback and shorter project guides</summary>
+
+- In the [216-session comparison](https://github.com/DattaDhebe/ape/blob/main/eval/agent/grounded/README.md), the current rule increased estimated cost per success for both agents on the local task mix.
+- [144 local sessions](https://dattadhebe.github.io/ape/reporter/two-checks.html) explored how automatic checks affected verified repairs.
+- [64 local sessions](https://dattadhebe.github.io/ape/defer/) tested what happened when examples moved out of the main guide. Both agents got fewer tasks right on the first attempt.
+
+</details>
 
 ## [StockLab](https://github.com/DattaDhebe/stocklab) · Stock research for people and AI agents
 
@@ -58,34 +71,21 @@ Compare `picks.wins`, `picks.resolved_trades` and `picks.total_return_pct`. Thes
 
 </details>
 
-## [APE](https://github.com/DattaDhebe/ape) · Agent Prompt Engineer
+## [RelDoc](https://github.com/DattaDhebe/reldoc) · Android and Flutter release checks
 
-**Can a coding agent prevent a duplicate save and still let you retry?** APE turns rough requests into reusable prompts. Try the same task in two copies of the sample project, with APE’s rule in just one.
+**Why did the download shrink by 446 bytes?** In this example, the app bundle still contained `libvoice.so`. When RelDoc compared the APKs selected for each device, it found the library missing on ARMv7. After the fix, all four profiles passed.
 
-> Fix the Save button so a double-click sends just one request. Let me retry if saving fails.
-
-<a href="https://dattadhebe.github.io/ape/#start">
+<a href="https://dattadhebe.github.io/reldoc/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ape-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ape-light.svg">
-  <img src="./assets/ape-light.svg" width="100%" alt="The first click sends one request. A second click during the save sends no extra request. If the save fails, the user can retry.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/reldoc-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/reldoc-light.svg">
+  <img src="./assets/reldoc-light.svg" width="100%" alt="RelDoc checks for libvoice.so. All four profiles pass at baseline, the ARMv7 profile fails in the candidate, and all four pass after the fix.">
 </picture>
 </a>
 
-[**Run the challenge →**](https://dattadhebe.github.io/ape/#start) · [Inspect the sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [Compare costs](https://dattadhebe.github.io/ape/compare/) · [MIT license](https://github.com/DattaDhebe/ape/blob/main/LICENSE)
+[**Try the demo in your browser →**](https://dattadhebe.github.io/reldoc/) · [View the build log](https://github.com/DattaDhebe/reldoc/blob/main/docs/evidence/windows-2026-12-27.txt) · [Benchmarks](https://github.com/DattaDhebe/reldoc#benchmarks)
 
-The community-run [Claude Skills Registry](https://majiayu000.github.io/claude-skill-registry/?q=agent-prompt-engineer) [published](https://github.com/majiayu000/claude-skill-registry-core/issues/631#issuecomment-8095683047) my [`agent-prompt-engineer`](https://github.com/DattaDhebe/ape/tree/main/skills/agent-prompt-engineer) skill.
-
-Across [216 local sessions](https://dattadhebe.github.io/ape/grounded/) with Codex and Claude Code, I compared three instruction sets and counted failed attempts in the cost of each correct result.
-
-<details>
-<summary><strong>APE findings</strong> · Cost, test feedback and shorter project guides</summary>
-
-- In the [216-session comparison](https://github.com/DattaDhebe/ape/blob/main/eval/agent/grounded/README.md), the current rule increased estimated cost per success for both agents on the local task mix.
-- [144 local sessions](https://dattadhebe.github.io/ape/reporter/two-checks.html) explored how automatic checks affected verified repairs.
-- [64 local sessions](https://dattadhebe.github.io/ape/defer/) tested what happened when examples moved out of the main guide. Both agents got fewer tasks right on the first attempt.
-
-</details>
+Switch devices, verify the fix or adjust the download limit using recorded build results. No installation or uploads needed.
 
 ## Other projects
 
