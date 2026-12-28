@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" role="img" aria-labelledby="name detail">
 <title id="name">Datta Dhebe — Backend engineering and applied AI</title>
-<desc id="detail">Four keys represent APE, StockLab, DashDOM and RelDoc. In order, they show a command prompt, a chart, the orange DashDOM swift and a phone with a check mark.</desc>
+<desc id="detail">Four keys represent APE, StockLab, DashDOM and RelDoc. In order, they show APE’s purple chevrons, the StockLab chart, the orange DashDOM swift and RelDoc’s green check mark.</desc>
 <defs>
   <pattern id="dots" patternUnits="userSpaceOnUse" width="20" height="20"><circle cx="10" cy="10" r="1.7" fill="#e1dcea"/></pattern>
   <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#514b60"/><stop offset="1" stop-color="#373148"/></linearGradient>
@@ -44,7 +44,10 @@
       <rect x="-65" y="-65" width="130" height="134" rx="19" fill="#bda7fa" stroke="#191523" stroke-width="3.5"/>
       <rect x="-59" y="-59" width="118" height="119" rx="15" fill="url(#glint)" stroke="#fff" stroke-opacity=".46" stroke-width="2"/>
       <path d="M-44 63H44" stroke="#8163bc" stroke-width="2" opacity=".4"/>
-      <g stroke="#211b32" stroke-width="6.7" fill="none"><path d="M-24-19l19 19-19 19M2 19h24"/></g>
+      <g transform="translate(-36 -36) scale(2)" stroke="none">
+        <rect height="36" width="36" rx="10" fill="#5640cd" stroke="none"/>
+        <path d="m8 10 8 8-8 8m20-16-8 8 8 8" stroke="white" stroke-width="3.5" fill="none" stroke-linejoin="round"/>
+      </g>
     </g>
   </g>
   <g transform="translate(-68 -13)">
@@ -54,7 +57,11 @@
       <rect x="-65" y="-65" width="130" height="134" rx="19" fill="#83e1bf" stroke="#191523" stroke-width="3.5"/>
       <rect x="-59" y="-59" width="118" height="119" rx="15" fill="url(#glint)" stroke="#fff" stroke-opacity=".46" stroke-width="2"/>
       <path d="M-44 63H44" stroke="#36977b" stroke-width="2" opacity=".4"/>
-      <g stroke="#211b32" stroke-width="6.7" fill="none"><path d="M-26 23V-22M-26 23H28M-16 6l13-15L8 0l18-22M12-22h14v14"/></g>
+      <g transform="translate(-36 -36) scale(2)" stroke="none">
+        <rect width="36" height="36" rx="10" fill="#083d38" stroke="none"/>
+        <path d="M8 25V17M17 25V22M26 25V13" stroke="#7ce8bd" stroke-width="3" stroke-linecap="round"/>
+        <path d="M8 11L17 16L27 7" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
     </g>
   </g>
   <g transform="translate(68 -13)">
@@ -79,7 +86,11 @@
       <rect x="-65" y="-65" width="130" height="134" rx="19" fill="#ff99b9" stroke="#191523" stroke-width="3.5"/>
       <rect x="-59" y="-59" width="118" height="119" rx="15" fill="url(#glint)" stroke="#fff" stroke-opacity=".46" stroke-width="2"/>
       <path d="M-44 63H44" stroke="#c1547e" stroke-width="2" opacity=".4"/>
-      <g stroke="#211b32" stroke-width="6.7" fill="none"><rect x="-20" y="-29" width="40" height="58" rx="8"/><path d="M-6-29H6M-5 20H5M-10-1l7 7 14-16"/></g>
+      <g transform="translate(-36 -36) scale(1.125)" stroke="none">
+        <circle cx="32" cy="32" r="31" fill="#32112e"/>
+        <circle cx="32" cy="32" r="24" fill="#d5fb63"/>
+        <path d="m20 32 8 9 16-18" fill="none" stroke="#32112e" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g>
     </g>
   </g>
   <g stroke="#847a98" stroke-width="3"><path d="M180 98h12m8 0h12m8 0h12m8 0h12"/></g>

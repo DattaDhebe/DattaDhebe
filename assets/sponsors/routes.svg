@@ -27,18 +27,34 @@ text{fill:#192038;font-weight:700;font-family:Arial,"Liberation Sans",sans-serif
 <text x="95" y="73" style="font-size:28px" class="tag">DATTA DHEBE</text>
 <text x="44" y="167" style="font-size:95px;letter-spacing:-5px">Support</text>
 <text x="43" y="247" style="font-size:78px;letter-spacing:-3px;font-family:'Times New Roman','Liberation Serif',serif;font-style:italic" textLength="365" lengthAdjust="spacingAndGlyphs">open source</text>
-<path d="M47 279Q230 247 433 273Q259 261 47 285Z" fill="#FF6656" stroke="none" stroke-width="0"/>
-<path d="M537 176H553C633 176 621 50 696 50H751" fill="none" stroke="#192038" stroke-width="22"/><path d="M537 176H553C633 176 621 50 696 50H751" fill="none" stroke="#FF6656" stroke-width="13"/><path d="M537 176H553C633 176 621 50 696 50H751" fill="none" stroke="#FFFBEE" stroke-width="8" class="run r0" stroke-dasharray="12 440" stroke-dashoffset="28"/>
-<path d="M537 176H553C633 176 621 134 696 134H751" fill="none" stroke="#192038" stroke-width="22"/><path d="M537 176H553C633 176 621 134 696 134H751" fill="none" stroke="#3986FF" stroke-width="13"/><path d="M537 176H553C633 176 621 134 696 134H751" fill="none" stroke="#FFFBEE" stroke-width="8" class="run r1" stroke-dasharray="12 440" stroke-dashoffset="28"/>
-<path d="M537 176H553C633 176 621 218 696 218H751" fill="none" stroke="#192038" stroke-width="22"/><path d="M537 176H553C633 176 621 218 696 218H751" fill="none" stroke="#55E1C3" stroke-width="13"/><path d="M537 176H553C633 176 621 218 696 218H751" fill="none" stroke="#FFFBEE" stroke-width="8" class="run r2" stroke-dasharray="12 440" stroke-dashoffset="28"/>
-<path d="M537 176H553C633 176 621 302 696 302H751" fill="none" stroke="#192038" stroke-width="22"/><path d="M537 176H553C633 176 621 302 696 302H751" fill="none" stroke="#FFB429" stroke-width="13"/><path d="M537 176H553C633 176 621 302 696 302H751" fill="none" stroke="#FFFBEE" stroke-width="8" class="run r3" stroke-dasharray="12 440" stroke-dashoffset="28"/>
+<path d="M47 279Q230 247 433 273Q259 261 47 285Z" fill="#bda7fa" stroke="none" stroke-width="0"/>
+<path d="M537 176H553C633 176 621 50 696 50H751" fill="none" stroke="#192038" stroke-width="22"/><path d="M537 176H553C633 176 621 50 696 50H751" fill="none" stroke="#bda7fa" stroke-width="13"/><path d="M537 176H553C633 176 621 50 696 50H751" fill="none" stroke="#FFFBEE" stroke-width="8" class="run r0" stroke-dasharray="12 440" stroke-dashoffset="28"/>
+<path d="M537 176H553C633 176 621 134 696 134H751" fill="none" stroke="#192038" stroke-width="22"/><path d="M537 176H553C633 176 621 134 696 134H751" fill="none" stroke="#83e1bf" stroke-width="13"/><path d="M537 176H553C633 176 621 134 696 134H751" fill="none" stroke="#FFFBEE" stroke-width="8" class="run r1" stroke-dasharray="12 440" stroke-dashoffset="28"/>
+<path d="M537 176H553C633 176 621 218 696 218H751" fill="none" stroke="#192038" stroke-width="22"/><path d="M537 176H553C633 176 621 218 696 218H751" fill="none" stroke="#83caff" stroke-width="13"/><path d="M537 176H553C633 176 621 218 696 218H751" fill="none" stroke="#FFFBEE" stroke-width="8" class="run r2" stroke-dasharray="12 440" stroke-dashoffset="28"/>
+<path d="M537 176H553C633 176 621 302 696 302H751" fill="none" stroke="#192038" stroke-width="22"/><path d="M537 176H553C633 176 621 302 696 302H751" fill="none" stroke="#ff99b9" stroke-width="13"/><path d="M537 176H553C633 176 621 302 696 302H751" fill="none" stroke="#FFFBEE" stroke-width="8" class="run r3" stroke-dasharray="12 440" stroke-dashoffset="28"/>
 <circle cx="531" cy="181" r="65" fill="#192038" stroke="none" stroke-width="0"/>
 <circle cx="531" cy="176" r="65" fill="#FFFBEE" stroke="#192038" stroke-width="5"/>
 <g transform="translate(531 176)"><g class="pulse"><path d="M0 36C-8 28-41 6-41-13C-41-39-11-42 0-23C11-42 41-39 41-13C41 6 8 28 0 36Z" fill="#FF5982" stroke="#192038" stroke-width="5"/><path d="M-30-14Q-29-23-20-24" fill="none" stroke="#FFFBEE" stroke-width="5"/></g></g>
 <g transform="translate(474 92)"><path fill="#192038" transform="scale(0.9)" d="M0-20Q2-2 18 0Q2 2 0 20Q-2 2-18 0Q-2-2 0-20"/></g><g transform="translate(566 81)"><path fill="#192038" transform="scale(0.55)" d="M0-20Q2-2 18 0Q2 2 0 20Q-2 2-18 0Q-2-2 0-20"/></g><g transform="translate(500 274)"><path fill="#192038" transform="scale(0.65)" d="M0-20Q2-2 18 0Q2 2 0 20Q-2 2-18 0Q-2-2 0-20"/></g><g transform="translate(546 296)"><path fill="#192038" transform="scale(1)" d="M0-20Q2-2 18 0Q2 2 0 20Q-2 2-18 0Q-2-2 0-20"/></g>
-<g transform="translate(751 50)"><circle cx="1" cy="4" r="33" fill="#192038"/><circle r="33" fill="#FF6656" stroke="#192038" stroke-width="4"/><path d="M-9-10L-19 0-9 10M9-10L19 0 9 10M4-15L-4 15" fill="none" stroke="#192038" stroke-width="4.6"/></g><text x="802" y="62" style="font-size:34px;letter-spacing:-1px">APE</text>
-<g transform="translate(751 134)"><circle cx="1" cy="4" r="33" fill="#192038"/><circle r="33" fill="#3986FF" stroke="#192038" stroke-width="4"/><path d="M-13 12V-2M0 12V-14M13 12V-7" fill="none" stroke="#192038" stroke-width="7"/></g><text x="802" y="146" style="font-size:34px;letter-spacing:-1px">StockLab</text>
-<g transform="translate(751 218)"><circle cx="1" cy="4" r="33" fill="#192038"/><circle r="33" fill="#55E1C3" stroke="#192038" stroke-width="4"/><path d="M-13-15H13Q18-15 18-10V11Q18 16 13 16H-13Q-18 16-18 11V-10Q-18-15-13-15ZM-18-6H18M-11-10.5h.1M-5-10.5h.1M-5 1l-5 4 5 4M5 1l5 4-5 4" fill="none" stroke="#192038" stroke-width="3.5"/></g><text x="802" y="230" style="font-size:34px;letter-spacing:-1px">DashDOM</text>
-<g transform="translate(751 302)"><circle cx="1" cy="4" r="33" fill="#192038"/><circle r="33" fill="#FFB429" stroke="#192038" stroke-width="4"/><path d="M0-17L16-8V9L0 18-16 9V-8ZM-16-8L0 1 16-8M0 1V18M-8-12.5L8-3.5" fill="none" stroke="#192038" stroke-width="3.5"/></g><text x="802" y="314" style="font-size:34px;letter-spacing:-1px">RelDoc</text>
+<g transform="translate(751 50)"><circle cx="1" cy="4" r="33" fill="#192038"/><circle r="33" fill="#bda7fa" stroke="#192038" stroke-width="4"/><g transform="translate(-20.7 -20.7) scale(1.15)" stroke="none">
+        <rect height="36" width="36" rx="10" fill="#5640cd" stroke="none"/>
+        <path d="m8 10 8 8-8 8m20-16-8 8 8 8" stroke="white" stroke-width="3.5" fill="none" stroke-linejoin="round"/>
+      </g></g><text x="802" y="62" style="font-size:34px;letter-spacing:-1px">APE</text>
+<g transform="translate(751 134)"><circle cx="1" cy="4" r="33" fill="#192038"/><circle r="33" fill="#83e1bf" stroke="#192038" stroke-width="4"/><g transform="translate(-20.7 -20.7) scale(1.15)" stroke="none">
+        <rect width="36" height="36" rx="10" fill="#083d38" stroke="none"/>
+        <path d="M8 25V17M17 25V22M26 25V13" stroke="#7ce8bd" stroke-width="3" stroke-linecap="round"/>
+        <path d="M8 11L17 16L27 7" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </g></g><text x="802" y="146" style="font-size:34px;letter-spacing:-1px">StockLab</text>
+<g transform="translate(751 218)"><circle cx="1" cy="4" r="33" fill="#192038"/><circle r="33" fill="#83caff" stroke="#192038" stroke-width="4"/><g transform="translate(-22 -13) scale(1)">
+        <path fill="#211b32" stroke="#211b32" stroke-width="3.3" d="M0 1l25 3 9 6 10 0-14 5-20 13 8-13L0 20l15-9Z"/>
+        <path fill="#f27b30" d="M0 1l25 3 9 6 10 0-14 5-20 13 8-13L0 20l15-9Z"/>
+        <path fill="#b94716" d="M0 1l29 11-11 3Z"/>
+        <path fill="#ffb55e" d="M10 28l19-16 5-2Z"/>
+      </g></g><text x="802" y="230" style="font-size:34px;letter-spacing:-1px">DashDOM</text>
+<g transform="translate(751 302)"><circle cx="1" cy="4" r="33" fill="#192038"/><circle r="33" fill="#ff99b9" stroke="#192038" stroke-width="4"/><g transform="translate(-25 -25) scale(0.78125)" stroke="none">
+        <circle cx="32" cy="32" r="31" fill="#32112e"/>
+        <circle cx="32" cy="32" r="24" fill="#d5fb63"/>
+        <path d="m20 32 8 9 16-18" fill="none" stroke="#32112e" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+      </g></g><text x="802" y="314" style="font-size:34px;letter-spacing:-1px">RelDoc</text>
 </g>
 </svg>

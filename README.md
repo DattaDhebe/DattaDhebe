@@ -14,7 +14,7 @@ Python · FastAPI · Rust · C# · .NET · Azure · SQL · PyTorch · Flutter
 
 </div>
 
-## [APE](https://github.com/DattaDhebe/ape) · Agent Prompt Engineer
+## [<img src="./assets/ape-logo.svg" width="28" height="28" alt=""> APE](https://github.com/DattaDhebe/ape) · Agent Prompt Engineer
 
 Can your coding agent stop a double-click from saving twice and still let you retry after a failure? Give two copies of the same app different instructions and run the same tests.
 
@@ -28,7 +28,7 @@ Can your coding agent stop a double-click from saving twice and still let you re
 
 [**Try the Save button →**](https://dattadhebe.github.io/ape/#practice) · [Español](https://dattadhebe.github.io/ape/#practice/es) · [Sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [Compare costs](https://dattadhebe.github.io/ape/compare/)
 
-## [StockLab](https://github.com/DattaDhebe/stocklab) · Stock research with Python
+## [<img src="./assets/stocklab-logo.svg" width="28" height="28" alt=""> StockLab](https://github.com/DattaDhebe/stocklab) · Stock research with Python
 
 Do the top three stocks still beat the full group when trading costs double? Change one setting in a fictional market and compare win rates with net returns.
 
@@ -78,7 +78,7 @@ Can an agent read both route names without picking up the departure times? Choos
 
 </details>
 
-## [RelDoc](https://github.com/DattaDhebe/reldoc) · Android and Flutter release checks
+## [<img src="./assets/reldoc-logo.svg" width="28" height="28" alt=""> RelDoc](https://github.com/DattaDhebe/reldoc) · Android and Flutter release checks
 
 Would you ship a build that got 446 bytes smaller? Find the device that lost a library, then check whether the rebuild fixed it. The demo uses recorded builds and needs no uploads.
 

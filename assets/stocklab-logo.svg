@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">
+  <title>StockLab</title>
+  <rect width="36" height="36" rx="10" fill="#083d38" stroke="none"/>
+  <path d="M8 25V17M17 25V22M26 25V13" stroke="#7ce8bd" stroke-width="3" stroke-linecap="round"/>
+  <path d="M8 11L17 16L27 7" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
