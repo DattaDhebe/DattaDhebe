@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" role="img" aria-labelledby="name detail">
 <title id="name">Datta Dhebe — Backend engineering and applied AI</title>
-<desc id="detail">Four keys represent APE, StockLab, DashDOM and RelDoc. In order, they show a command prompt, a chart, a browser window and a phone with a check mark.</desc>
+<desc id="detail">Four keys represent APE, StockLab, DashDOM and RelDoc. In order, they show a command prompt, a chart, the orange DashDOM swift and a phone with a check mark.</desc>
 <defs>
   <pattern id="dots" patternUnits="userSpaceOnUse" width="20" height="20"><circle cx="10" cy="10" r="1.7" fill="#e1dcea"/></pattern>
   <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#514b60"/><stop offset="1" stop-color="#373148"/></linearGradient>
@@ -64,9 +64,11 @@
       <rect x="-65" y="-65" width="130" height="134" rx="19" fill="#83caff" stroke="#191523" stroke-width="3.5"/>
       <rect x="-59" y="-59" width="118" height="119" rx="15" fill="url(#glint)" stroke="#fff" stroke-opacity=".46" stroke-width="2"/>
       <path d="M-44 63H44" stroke="#1973ce" stroke-width="2" opacity=".4"/>
-      <g stroke="#211b32" stroke-width="6" fill="none">
-        <rect x="-31" y="-26" width="62" height="54" rx="8"/>
-        <path d="M-31-10H31M-20-18h.1M-10-18h.1M-8 1l-9 8 9 8M8 1l9 8-9 8"/>
+      <g transform="translate(-38 -22) scale(1.78)">
+        <path fill="#211b32" stroke="#211b32" stroke-width="3.8" d="M0 1l25 3 9 6 10 0-14 5-20 13 8-13L0 20l15-9Z"/>
+        <path fill="#f27b30" d="M0 1l25 3 9 6 10 0-14 5-20 13 8-13L0 20l15-9Z"/>
+        <path fill="#b94716" d="M0 1l29 11-11 3Z"/>
+        <path fill="#ffb55e" d="M10 28l19-16 5-2Z"/>
       </g>
     </g>
   </g>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 28">
+  <title>DashDOM</title>
+  <desc>An orange paper swift in flight.</desc>
+  <path fill="#f27b30" d="M0 1l25 3 9 6 10 0-14 5-20 13 8-13L0 20l15-9Z"/>
+  <path fill="#b94716" d="M0 1l29 11-11 3Z"/>
+  <path fill="#ffb55e" d="M10 28l19-16 5-2Z"/>
+</svg>

@@ -10,7 +10,7 @@ I build backend services and tools that developers and AI agents can run locally
 **Information Technology Analyst at NTT DATA** · 6+ years in software development<br>
 Python · FastAPI · Rust · C# · .NET · Azure · SQL · PyTorch · Flutter
 
-[**Fix a double-click**](https://dattadhebe.github.io/ape/#practice) · [**Replay a strategy**](https://dattadhebe.github.io/stocklab/) · [**Select two routes**](https://dattadhebe.github.io/dashdom/) · [**Check a release**](https://dattadhebe.github.io/reldoc/challenge/) · [Contribute](#contribute) · [Roadmap](https://github.com/DattaDhebe/DattaDhebe/blob/main/ROADMAP.md)
+[**Fix a double-click**](https://dattadhebe.github.io/ape/#practice) · [**Replay a strategy**](https://dattadhebe.github.io/stocklab/) · [**Compare browser speeds**](https://dattadhebe.github.io/dashdom/browsers.html) · [**Check a release**](https://dattadhebe.github.io/reldoc/challenge/) · [Contribute](#contribute) · [Roadmap](https://github.com/DattaDhebe/DattaDhebe/blob/main/ROADMAP.md)
 
 </div>
 
@@ -42,7 +42,27 @@ Do the top three stocks still beat the full group when trading costs double? Cha
 
 [**Replay the market →**](https://dattadhebe.github.io/stocklab/) · [Español](https://dattadhebe.github.io/stocklab/es/) · [Method](https://github.com/DattaDhebe/stocklab/blob/main/docs/replay.md) · [Connect an agent](https://github.com/DattaDhebe/stocklab/blob/main/docs/agents.md)
 
-## [DashDOM](https://github.com/DattaDhebe/dashdom) · A Rust browser for AI agents
+## [<img src="./assets/dashdom-logo.svg" width="44" height="28" alt=""> DashDOM](https://github.com/DattaDhebe/dashdom) · Headless browser for AI agents
+
+I built DashDOM for AI agents that need fast results without a graphical interface. This Rust browser runs locally. Through MCP, an agent can fill out a form, wait for JavaScript to update the page and read the result as structured data.
+
+DashDOM v0.1.0 took a median of **102.5 ms for 20 local automation tasks**. That’s **13.7× as fast as Chrome for Testing** on this workload.
+
+| Browser | Median per 20 tasks | DashDOM speedup |
+| :--- | ---: | ---: |
+| **DashDOM** | **102.5 ms** | Baseline |
+| Playwright WebKit | 1,202.7 ms | **11.7×** |
+| Chrome for Testing | 1,407.8 ms | **13.7×** |
+| Brave | 1,837.0 ms | **17.9×** |
+| Microsoft Edge | 1,912.3 ms | **18.7×** |
+| Playwright Firefox | 2,505.8 ms | **24.5×** |
+
+Each browser completed **1,600 of 1,600 tasks** correctly across 80 warm rounds on one Windows 11 machine. DashDOM used MCP and the other browsers used Playwright. Timings exclude startup and public network traffic.
+
+[**Connect an agent →**](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Download](https://dattadhebe.github.io/dashdom/install.html) · [Compare task times](https://dattadhebe.github.io/dashdom/browsers.html) · [Method and raw data](https://github.com/DattaDhebe/dashdom/blob/b5ccfee924d00ab7e5690ff67b1839db614e8c2e/docs/BENCHMARKS.md#browser-comparison-on-windows)
+
+<details>
+<summary><strong>Try a selector on a sample timetable</strong></summary>
 
 Can an agent read both route names without picking up the departure times? Choose a CSS selector, inspect the matches, then keep just the first route.
 
@@ -54,7 +74,9 @@ Can an agent read both route names without picking up the departure times? Choos
 </picture>
 </a>
 
-[**Try the selector challenge →**](https://dattadhebe.github.io/dashdom/) · [Español](https://dattadhebe.github.io/dashdom/?lang=es) · [Connect an agent](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Follow a session](https://github.com/DattaDhebe/dashdom#follow-a-session) · [Benchmarks](https://github.com/DattaDhebe/dashdom/blob/main/docs/BENCHMARKS.md)
+[**Try the selector challenge →**](https://dattadhebe.github.io/dashdom/) · [Español](https://dattadhebe.github.io/dashdom/?lang=es) · [Follow a session](https://github.com/DattaDhebe/dashdom#follow-a-session) · [Compare two MCP calls](https://github.com/DattaDhebe/DattaDhebe/blob/main/NOTES.md#dashdom)
+
+</details>
 
 ## [RelDoc](https://github.com/DattaDhebe/reldoc) · Android and Flutter release checks
 
@@ -87,7 +109,7 @@ Select a contributor count to see everyone credited on GitHub. Downloads count r
 
 - **APE** · In [216 local sessions](https://dattadhebe.github.io/ape/grounded/), a shorter rule cost 0.1% more per success in Codex and 5.9% less in Claude Code than the original instructions. [See the cost estimates](https://github.com/DattaDhebe/ape/blob/main/eval/agent/grounded/README.md).
 - **StockLab** · The top three had a lower win rate and a higher net return than the full group in [both simulations](https://github.com/DattaDhebe/DattaDhebe/blob/main/NOTES.md#stocklab).
-- **DashDOM** · The selector decides which elements match. The limit decides how many you get back. [Compare two MCP calls](https://github.com/DattaDhebe/DattaDhebe/blob/main/NOTES.md#dashdom).
+- **DashDOM** · In a [separate Linux VM benchmark](https://github.com/DattaDhebe/dashdom/blob/b5ccfee924d00ab7e5690ff67b1839db614e8c2e/docs/BENCHMARKS.md#linux-measurements-on-2026-12-27), an earlier build ran the local tasks **2.8×** and **2.5×** as fast as Lightpanda 1.0.11 in two trials.
 - **RelDoc** · The bundle contained the library, but one device never received it. [Compare the APKs](https://dattadhebe.github.io/reldoc/).
 
 ## Contribute
