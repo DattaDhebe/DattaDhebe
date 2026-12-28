@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-labelledby="title desc">
+<title id="title">DashDOM — CSS selector exercise</title>
+<desc id="desc">The CSS selector h2 matches Night trains and Ferry routes. It skips the page title, Field notes.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#f2f7ff"/><stop offset="1" stop-color="#edfaff"/></linearGradient>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.25" fill="#7dafe1" opacity=".27"/></pattern>
+  <linearGradient id="lens" x1=".2" x2=".9" y1="0" y2="1"><stop stop-color="#1973ce"/><stop offset="1" stop-color="#104d92"/></linearGradient>
+</defs>
+<style>
+  text{font-family:Arial,"Liberation Sans",sans-serif}
+  .code{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:21px;font-weight:600}
+  @keyframes scan{0%,42%,100%{opacity:.2}8%,20%{opacity:1}}
+  @keyframes travel{0%,8%{stroke-dashoffset:24}45%,100%{stroke-dashoffset:-316}}
+  @keyframes arrive{0%,34%,92%,100%{opacity:.25}42%,72%{opacity:1}}
+  @keyframes focus{0%,13%,40%,70%,100%{opacity:.16}24%,52%{opacity:.6}}
+  @media (prefers-reduced-motion:no-preference){
+    .scan{animation:scan 5.4s ease-in-out infinite}
+    .signal{animation:travel 5.4s linear infinite}
+    .arrive{animation:arrive 5.4s ease-in-out infinite}
+    .second .scan,.second .signal,.second .arrive{animation-delay:1.45s;animation-fill-mode:backwards}
+    .focus{animation:focus 5.4s ease-in-out infinite}
+  }
+</style>
+<rect x="1" y="1" width="958" height="266" rx="20" fill="url(#bg)" stroke="#c9e0f4" stroke-width="2"/>
+<rect x="409" y="66" width="253" height="177" rx="15" fill="url(#grid)"/>
+<g text-anchor="middle" font-size="27" font-weight="700" letter-spacing="-.6" fill="#102e53">
+  <text x="216" y="44">Static HTML</text>
+  <text x="536" y="44">CSS selector</text>
+  <text x="800" y="44">2 matches</text>
+</g>
+<rect x="24" y="68" width="383" height="176" rx="15" fill="#4183bc" opacity=".13"/>
+<rect x="24" y="65" width="383" height="176" rx="15" fill="#ffffff" stroke="#c5dcf0" stroke-width="1.5"/>
+<text x="45" y="105" class="code" fill="#526983">&lt;title&gt;Field notes&lt;/title&gt;</text>
+<g class="first">
+  <g fill="none" stroke-linecap="round">
+    <path d="M407 153H433C465 153 461 134 494 134H581C614 134 611 110 644 110H666" stroke="#9cc4e3" stroke-width="4"/>
+    <path d="M407 153H433C465 153 461 134 494 134H581C614 134 611 110 644 110H666" stroke="#125fae" stroke-width="5" stroke-dasharray="16 380" stroke-dashoffset="-214" class="signal"/>
+  </g>
+  <rect x="34" y="129" width="362" height="48" rx="9" fill="#e9f3ff"/>
+  <rect x="34" y="129" width="362" height="48" rx="9" fill="none" stroke="#125fae" stroke-width="2" opacity=".36" class="scan"/>
+  <text x="45" y="161" class="code" fill="#125fae">&lt;h2&gt;<tspan fill="#102e53">Night trains</tspan>&lt;/h2&gt;</text>
+  <circle cx="407" cy="153" r="6" stroke="#125fae" stroke-width="3" fill="#ffffff"/>
+  <rect x="666" y="77" width="268" height="69" rx="14" fill="#4183bc" opacity=".13"/>
+  <rect x="666" y="75" width="268" height="69" rx="14" fill="#ffffff" stroke="#c5dcf0" stroke-width="1.5"/>
+  <rect x="666" y="75" width="268" height="69" rx="14" fill="none" stroke="#125fae" stroke-width="2.5" opacity=".4" class="arrive"/>
+  <circle cx="666" cy="110" r="6" stroke="#125fae" stroke-width="3" fill="#ffffff"/>
+  <g transform="translate(711 110)">
+    <circle r="26" fill="#e9f3ff"/>
+    <g stroke="#125fae" fill="none" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="-14" y="-17" width="28" height="31" rx="6"/><rect x="-9" y="-11" width="18" height="11" rx="2"/><path d="M-9 14l-4 5M9 14l4 5M-8 7h2M6 7h2"/></g>
+  </g>
+  <text x="751" y="119" fill="#102e53" font-size="27" font-weight="700" letter-spacing="-.6">Night trains</text>
+</g>
+<g class="second">
+  <g fill="none" stroke-linecap="round">
+    <path d="M407 209H433C466 209 461 172 494 172H581C614 172 611 196 644 196H666" stroke="#9cc4e3" stroke-width="4"/>
+    <path d="M407 209H433C466 209 461 172 494 172H581C614 172 611 196 644 196H666" stroke="#00747f" stroke-width="5" stroke-dasharray="16 380" stroke-dashoffset="-214" class="signal"/>
+  </g>
+  <rect x="34" y="185" width="362" height="48" rx="9" fill="#e0f9fa"/>
+  <rect x="34" y="185" width="362" height="48" rx="9" fill="none" stroke="#00747f" stroke-width="2" opacity=".36" class="scan"/>
+  <text x="45" y="217" class="code" fill="#00747f">&lt;h2&gt;<tspan fill="#102e53">Ferry routes</tspan>&lt;/h2&gt;</text>
+  <circle cx="407" cy="209" r="6" stroke="#00747f" stroke-width="3" fill="#ffffff"/>
+  <rect x="666" y="163" width="268" height="69" rx="14" fill="#4183bc" opacity=".13"/>
+  <rect x="666" y="161" width="268" height="69" rx="14" fill="#ffffff" stroke="#c5dcf0" stroke-width="1.5"/>
+  <rect x="666" y="161" width="268" height="69" rx="14" fill="none" stroke="#00747f" stroke-width="2.5" opacity=".4" class="arrive"/>
+  <circle cx="666" cy="196" r="6" stroke="#00747f" stroke-width="3" fill="#ffffff"/>
+  <g transform="translate(711 196)">
+    <circle r="26" fill="#e0f9fa"/>
+    <g stroke="#00747f" fill="none" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M-18 2L0-4l18 6-7 10M-18 2l7 10M0-4v14M-12 0v-10h24V0M-5-10v-6H5v6M-18 16q4 4 9 0 4 4 9 0 5 4 9 0 5 4 9 0"/></g>
+  </g>
+  <text x="751" y="205" fill="#102e53" font-size="27" font-weight="700" letter-spacing="-.6">Ferry routes</text>
+</g>
+<g transform="translate(536 153)">
+  <circle r="63" fill="#acd8ff" opacity=".25" class="focus"/>
+  <circle r="55" fill="#ffffff" stroke="#acd8ff" stroke-width="2"/>
+  <circle r="49" fill="url(#lens)"/>
+  <path d="M-32-27A42 42 0 0 1 22-36" fill="none" stroke="#a7eaff" stroke-linecap="round" stroke-width="3" opacity=".78"/>
+  <text y="12" font-family="Arial,sans-serif" font-weight="700" font-size="41" letter-spacing="-1.1" text-anchor="middle" fill="#fff">h2</text>
+</g>
+</svg>

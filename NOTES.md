@@ -38,6 +38,19 @@ python -m stock_pick_lab backtest --data demo.csv --as-of 2025-12-31 --benchmark
 
 Doubling round-trip costs from 0.20% to 0.40% reduced profitable trades from **57 to 52 out of 96** for the top-three strategy. Compare `picks.wins`, `picks.resolved_trades` and `picks.total_return_pct`. These simulated results illustrate the effect of costs on fictional prices.
 
+## DashDOM
+
+**How does an agent get just the first route name?** In the [selector challenge](https://dattadhebe.github.io/dashdom/), the page has a title, two route headings and two departure times. After navigation, use the same CSS selector in both calls to `dashdom_extract` and change only the limit.
+
+| Arguments | Text returned in document order |
+| :--- | :--- |
+| `{"selector":"h2","text_only":true}` | Night trains, Ferry routes |
+| `{"selector":"h2","text_only":true,"limit":1}` | Night trains |
+
+The selector skips the title and both departure times. The first heading in the HTML wins even though the ferry leaves earlier in the day. The browser challenge simulates the matches locally. To see how DashDOM handles a page that changes after a form submission, [follow the MCP session](https://github.com/DattaDhebe/dashdom#follow-a-session).
+
+[Read the tool reference](https://github.com/DattaDhebe/dashdom/blob/main/docs/SPEC.md) · [Inspect the Rust implementation](https://github.com/DattaDhebe/dashdom/blob/main/src/document.rs)
+
 ## RelDoc
 
 **Why did the ARMv7 download shrink by 446 bytes?** The bundle still contained the audio library. The APKs chosen for ARMv7 lacked `lib/armeabi-v7a/libvoice.so`. All four profiles received the library after the rebuild. This verifies the package contents. Running the app on a device is a separate test.

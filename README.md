@@ -1,16 +1,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/project-keys-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/project-keys-light.svg">
-  <img src="./assets/project-keys-light.svg" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of APE, StockLab and RelDoc">
+  <img src="./assets/project-keys-light.svg" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of APE, StockLab, DashDOM and RelDoc">
 </picture>
 
 <div align="center">
 
 I build backend services and tools that developers and AI agents can run locally.<br>
 **Information Technology Analyst at NTT DATA** · 6+ years in software development<br>
-Python · FastAPI · C# · .NET · Azure · SQL · PyTorch · Flutter
+Python · FastAPI · Rust · C# · .NET · Azure · SQL · PyTorch · Flutter
 
-[**Fix a double-click**](https://dattadhebe.github.io/ape/#practice) · [**Replay a strategy**](https://dattadhebe.github.io/stocklab/) · [**Check a release**](https://dattadhebe.github.io/reldoc/challenge/) · [Contribute](#contribute) · [Roadmap](https://github.com/DattaDhebe/DattaDhebe/blob/main/ROADMAP.md)
+[**Fix a double-click**](https://dattadhebe.github.io/ape/#practice) · [**Replay a strategy**](https://dattadhebe.github.io/stocklab/) · [**Select two routes**](https://dattadhebe.github.io/dashdom/) · [**Check a release**](https://dattadhebe.github.io/reldoc/challenge/) · [Contribute](#contribute) · [Roadmap](https://github.com/DattaDhebe/DattaDhebe/blob/main/ROADMAP.md)
 
 </div>
 
@@ -42,6 +42,20 @@ Do the top three stocks still beat the full group when trading costs double? Cha
 
 [**Replay the market →**](https://dattadhebe.github.io/stocklab/) · [Español](https://dattadhebe.github.io/stocklab/es/) · [Method](https://github.com/DattaDhebe/stocklab/blob/main/docs/replay.md) · [Connect an agent](https://github.com/DattaDhebe/stocklab/blob/main/docs/agents.md)
 
+## [DashDOM](https://github.com/DattaDhebe/dashdom) · A Rust browser for AI agents
+
+Can an agent read both route names without picking up the departure times? Choose a CSS selector, inspect the matches, then keep just the first route.
+
+<a href="https://dattadhebe.github.io/dashdom/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dashdom-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dashdom-light.svg">
+  <img src="./assets/dashdom-light.svg" width="100%" alt="The CSS selector h2 matches Night trains and Ferry routes. It skips the page title, Field notes.">
+</picture>
+</a>
+
+[**Try the selector challenge →**](https://dattadhebe.github.io/dashdom/) · [Español](https://dattadhebe.github.io/dashdom/?lang=es) · [Connect an agent](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Follow a session](https://github.com/DattaDhebe/dashdom#follow-a-session) · [Benchmarks](https://github.com/DattaDhebe/dashdom/blob/main/docs/BENCHMARKS.md)
+
 ## [RelDoc](https://github.com/DattaDhebe/reldoc) · Android and Flutter release checks
 
 Would you ship a build that got 446 bytes smaller? Find the device that lost a library, then check whether the rebuild fixed it. The demo uses recorded builds and needs no uploads.
@@ -62,21 +76,23 @@ Would you ship a build that got 446 bytes smaller? Find the device that lost a l
 | :--- | :--- | :--- |
 | **[APE](https://github.com/DattaDhebe/ape)** | [![APE stars](https://img.shields.io/github/stars/DattaDhebe/ape?style=flat&color=8657cc&label=stars)](https://github.com/DattaDhebe/ape/stargazers) [![APE contributors](https://img.shields.io/github/contributors/DattaDhebe/ape?style=flat&color=8657cc&label=contributors)](https://github.com/DattaDhebe/ape/graphs/contributors) | [![APE release](https://img.shields.io/github/v/release/DattaDhebe/ape?style=flat&color=8657cc&label=release)](https://github.com/DattaDhebe/ape/releases) [![APE downloads](https://img.shields.io/github/downloads/DattaDhebe/ape/total?style=flat&color=8657cc&label=downloads)](https://github.com/DattaDhebe/ape/releases) |
 | **[StockLab](https://github.com/DattaDhebe/stocklab)** | [![StockLab stars](https://img.shields.io/github/stars/DattaDhebe/stocklab?style=flat&color=087f65&label=stars)](https://github.com/DattaDhebe/stocklab/stargazers) [![StockLab contributors](https://img.shields.io/github/contributors/DattaDhebe/stocklab?style=flat&color=087f65&label=contributors)](https://github.com/DattaDhebe/stocklab/graphs/contributors) | [![StockLab release](https://img.shields.io/github/v/release/DattaDhebe/stocklab?style=flat&color=087f65&label=release)](https://github.com/DattaDhebe/stocklab/releases) [![StockLab downloads](https://img.shields.io/github/downloads/DattaDhebe/stocklab/total?style=flat&color=087f65&label=downloads)](https://github.com/DattaDhebe/stocklab/releases) |
+| **[DashDOM](https://github.com/DattaDhebe/dashdom)** | [![DashDOM stars](https://img.shields.io/github/stars/DattaDhebe/dashdom?style=flat&cacheSeconds=300&color=1973ce&label=stars)](https://github.com/DattaDhebe/dashdom/stargazers) [![DashDOM contributors](https://img.shields.io/github/contributors/DattaDhebe/dashdom?style=flat&cacheSeconds=300&color=1973ce&label=contributors)](https://github.com/DattaDhebe/dashdom/graphs/contributors) | [![DashDOM tag](https://img.shields.io/github/v/tag/DattaDhebe/dashdom?style=flat&cacheSeconds=300&color=1973ce&label=tag)](https://github.com/DattaDhebe/dashdom/tags) [![DashDOM downloads](https://img.shields.io/github/downloads/DattaDhebe/dashdom/total?style=flat&cacheSeconds=300&color=1973ce&label=downloads)](https://github.com/DattaDhebe/dashdom/releases) |
 | **[RelDoc](https://github.com/DattaDhebe/reldoc)** | [![RelDoc stars](https://img.shields.io/github/stars/DattaDhebe/reldoc?style=flat&color=bc4574&label=stars)](https://github.com/DattaDhebe/reldoc/stargazers) [![RelDoc contributors](https://img.shields.io/github/contributors/DattaDhebe/reldoc?style=flat&color=bc4574&label=contributors)](https://github.com/DattaDhebe/reldoc/graphs/contributors) | [![RelDoc release](https://img.shields.io/github/v/release/DattaDhebe/reldoc?style=flat&color=bc4574&label=release)](https://github.com/DattaDhebe/reldoc/releases) [![RelDoc downloads](https://img.shields.io/github/downloads/DattaDhebe/reldoc/total?style=flat&color=bc4574&label=downloads)](https://github.com/DattaDhebe/reldoc/releases) |
 
 <a href="https://github.com/DattaDhebe"><img src="https://avatars.githubusercontent.com/u/63235313?s=80" width="36" height="36" align="left" alt="Datta Dhebe"></a>
-**[Datta Dhebe](https://github.com/DattaDhebe)** · Maintainer of all three projects.<br>
+**[Datta Dhebe](https://github.com/DattaDhebe)** · Maintainer of all four projects.<br>
 Select a contributor count to see everyone credited on GitHub. Downloads count release assets, including repeat downloads.
 
 ## Engineering notes
 
 - **APE** · In [216 local sessions](https://dattadhebe.github.io/ape/grounded/), a shorter rule cost 0.1% more per success in Codex and 5.9% less in Claude Code than the original instructions. [See the cost estimates](https://github.com/DattaDhebe/ape/blob/main/eval/agent/grounded/README.md).
 - **StockLab** · The top three had a lower win rate and a higher net return than the full group in [both simulations](https://github.com/DattaDhebe/DattaDhebe/blob/main/NOTES.md#stocklab).
+- **DashDOM** · The selector decides which elements match. The limit decides how many you get back. [Compare two MCP calls](https://github.com/DattaDhebe/DattaDhebe/blob/main/NOTES.md#dashdom).
 - **RelDoc** · The bundle contained the library, but one device never received it. [Compare the APKs](https://dattadhebe.github.io/reldoc/).
 
 ## Contribute
 
-Pick a small task. You can [review one translated ticket](https://github.com/DattaDhebe/ape/issues/2) without coding, [explain a duplicate CSV row](https://github.com/DattaDhebe/stocklab/issues/2) or [clarify a one-byte limit in Spanish](https://github.com/DattaDhebe/reldoc/issues/1).
+Pick a small task. You can [review one translated ticket](https://github.com/DattaDhebe/ape/issues/2) without coding, [explain a duplicate CSV row](https://github.com/DattaDhebe/stocklab/issues/2), [suggest a selector example](https://github.com/DattaDhebe/dashdom/issues/new) or [clarify a one-byte limit in Spanish](https://github.com/DattaDhebe/reldoc/issues/1).
 
 [Try prompts in ten languages](https://dattadhebe.github.io/ape/languages/practice.html) · [See the roadmap](https://github.com/DattaDhebe/DattaDhebe/blob/main/ROADMAP.md) · [Read more experiments](https://github.com/DattaDhebe/DattaDhebe/blob/main/NOTES.md)
 
@@ -104,7 +120,7 @@ Pick a small task. You can [review one translated ticket](https://github.com/Dat
 
 ## Support and connect
 
-[**♡ GitHub Sponsors**](https://github.com/sponsors/DattaDhebe) supports test cases, benchmarks and guides for APE, StockLab and RelDoc.
+[**♡ GitHub Sponsors**](https://github.com/sponsors/DattaDhebe) supports test cases, benchmarks and guides for APE, StockLab, DashDOM and RelDoc.
 
 ### Brave Rewards
 
