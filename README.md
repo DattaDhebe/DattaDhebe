@@ -120,7 +120,7 @@ Pick a small task. You can [review one translated ticket](https://github.com/Dat
 
 ## Support and connect
 
-[**♡ GitHub Sponsors**](https://github.com/sponsors/DattaDhebe) supports test cases, benchmarks and guides for APE, StockLab, DashDOM and RelDoc.
+[**♡ GitHub Sponsors**](https://github.com/sponsors/DattaDhebe) supports test cases, benchmarks and guides for APE, StockLab, DashDOM and RelDoc. [See what each tier supports](https://github.com/DattaDhebe/DattaDhebe/blob/main/SPONSORS.md).
 
 ### Brave Rewards
 
