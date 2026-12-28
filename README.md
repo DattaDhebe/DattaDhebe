@@ -48,6 +48,15 @@ I built DashDOM for AI agents that need fast results without a graphical interfa
 
 DashDOM v0.1.0 took a median of **102.5 ms for 20 local automation tasks**. That’s **13.7× as fast as Chrome for Testing** on this workload.
 
+[![DashDOM speedup on 20 local tasks. 11.7× vs WebKit, 13.7× vs Chrome for Testing, 17.9× vs Brave, 18.7× vs Edge and 24.5× vs Firefox.](https://raw.githubusercontent.com/DattaDhebe/dashdom/b5ccfee924d00ab7e5690ff67b1839db614e8c2e/assets/browser-times.svg)](https://dattadhebe.github.io/dashdom/browsers.html)
+
+Each browser completed **1,600 of 1,600 tasks** correctly across 80 warm rounds on one Windows 11 machine. DashDOM used MCP and the other browsers used Playwright. Timings exclude startup and public network traffic.
+
+[**Connect an agent →**](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Download](https://dattadhebe.github.io/dashdom/install.html) · [Compare task times](https://dattadhebe.github.io/dashdom/browsers.html) · [Method and raw data](https://github.com/DattaDhebe/dashdom/blob/b5ccfee924d00ab7e5690ff67b1839db614e8c2e/docs/BENCHMARKS.md#browser-comparison-on-windows)
+
+<details>
+<summary><strong>View benchmark results as a table</strong></summary>
+
 | Browser | Median per 20 tasks | DashDOM speedup |
 | :--- | ---: | ---: |
 | **DashDOM** | **102.5 ms** | Baseline |
@@ -57,9 +66,7 @@ DashDOM v0.1.0 took a median of **102.5 ms for 20 local automation tasks**. That
 | Microsoft Edge | 1,912.3 ms | **18.7×** |
 | Playwright Firefox | 2,505.8 ms | **24.5×** |
 
-Each browser completed **1,600 of 1,600 tasks** correctly across 80 warm rounds on one Windows 11 machine. DashDOM used MCP and the other browsers used Playwright. Timings exclude startup and public network traffic.
-
-[**Connect an agent →**](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Download](https://dattadhebe.github.io/dashdom/install.html) · [Compare task times](https://dattadhebe.github.io/dashdom/browsers.html) · [Method and raw data](https://github.com/DattaDhebe/dashdom/blob/b5ccfee924d00ab7e5690ff67b1839db614e8c2e/docs/BENCHMARKS.md#browser-comparison-on-windows)
+</details>
 
 <details>
 <summary><strong>Try a selector on a sample timetable</strong></summary>
