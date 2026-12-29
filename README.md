@@ -112,6 +112,11 @@ Would you ship a build that got 446 bytes smaller? Find the device that lost a l
 **[Datta Dhebe](https://github.com/DattaDhebe)** · Maintainer of all four projects.<br>
 Select a contributor count to see everyone credited on GitHub. Downloads count release assets, including repeat downloads.
 
+## Open source contributions
+
+- **SkillTerm** · I [added a validator check](https://github.com/agentskillspro/skillterm-registry/pull/24) that flags reference files with no direct link from `SKILL.md`. The tests cover links to a section and links from another reference file.
+- **APE** · I [contributed Agent Prompt Engineer](https://github.com/kailiu42/awesome-coding-agents/pull/206) to the [Agent Instructions directory](https://github.com/kailiu42/awesome-coding-agents#agent-instructions) in Awesome Coding Agents.
+
 ## Engineering notes
 
 - **APE** · In [216 local sessions](https://dattadhebe.github.io/ape/grounded/), a shorter rule cost 0.1% more per success in Codex and 5.9% less in Claude Code than the original instructions. [See the cost estimates](https://github.com/DattaDhebe/ape/blob/main/eval/agent/grounded/README.md).
@@ -121,7 +126,7 @@ Select a contributor count to see everyone credited on GitHub. Downloads count r
 
 ## Contribute
 
-Pick a small task. You can [review one translated ticket](https://github.com/DattaDhebe/ape/issues/2) without coding, [explain a duplicate CSV row](https://github.com/DattaDhebe/stocklab/issues/2), [suggest a selector example](https://github.com/DattaDhebe/dashdom/issues/new) or [clarify a one-byte limit in Spanish](https://github.com/DattaDhebe/reldoc/issues/1).
+You can [review a translated ticket](https://github.com/DattaDhebe/ape/issues/2) without coding or [suggest a selector example](https://github.com/DattaDhebe/dashdom/issues/new). To try a worked example, [check how StockLab handles duplicate rows](https://github.com/DattaDhebe/stocklab/pull/3/files) or [verify RelDoc’s one-byte limit in Spanish](https://github.com/DattaDhebe/reldoc/pull/2/files).
 
 [Try prompts in ten languages](https://dattadhebe.github.io/ape/languages/practice.html) · [See the roadmap](https://github.com/DattaDhebe/DattaDhebe/blob/main/ROADMAP.md) · [Read more experiments](https://github.com/DattaDhebe/DattaDhebe/blob/main/NOTES.md)
 
@@ -155,4 +160,4 @@ Pick a small task. You can [review one translated ticket](https://github.com/Dat
 
 In Brave, open [my profile](https://github.com/DattaDhebe) and select the BAT icon. If **@DattaDhebe** has a blue checkmark, choose **Contribute**.
 
-**Open to collaboration** on backend services, AI developer tools and applied ML. [Connect on LinkedIn](https://www.linkedin.com/in/dattadhebe/) · [Kaggle](https://www.kaggle.com/dattadhebe) · [All repositories](https://github.com/DattaDhebe?tab=repositories)
+**Open to collaboration** on backend services, AI developer tools and applied ML. [Connect on LinkedIn](https://www.linkedin.com/in/dattadhebe/) · [AgentSkillsPro profile](https://github.com/agentskillspro/talent/blob/main/people/dattadhebe.md) · [Kaggle](https://www.kaggle.com/dattadhebe) · [All repositories](https://github.com/DattaDhebe?tab=repositories)
