@@ -18,9 +18,9 @@ Each challenge includes English and Spanish instructions and a result card you c
 Check the project’s issues for the latest discussion before starting. A short example in your preferred language is welcome.
 
 - **Language review** · [APE #2](https://github.com/DattaDhebe/ape/issues/2) asks whether a shorter instruction makes the priority of a duplicate charge ambiguous. Reply with your reasoning. No coding required.
-- **Python documentation** · [StockLab #2](https://github.com/DattaDhebe/stocklab/issues/2) needs a tiny example showing how to find and correct overlapping CSV rows.
+- **Python documentation** · Try the [two sample CSV files in StockLab #3](https://github.com/DattaDhebe/stocklab/pull/3/files). Can you reproduce the duplicate error and recover three rows without changing either original file?
 - **HTML examples** · [Suggest a DashDOM test case](https://github.com/DattaDhebe/dashdom/issues/new) with a few lines of fictional HTML, a CSS selector and the text it should return.
-- **Spanish documentation** · [RelDoc #1](https://github.com/DattaDhebe/reldoc/issues/1) needs a Spanish explanation of why changing the limit by one byte affects two device profiles.
+- **Spanish documentation** · Compare [RelDoc’s Spanish explanation](https://github.com/DattaDhebe/reldoc/pull/2/files) with the [recorded measurements](https://github.com/DattaDhebe/reldoc/blob/main/docs/evidence/windows-2026-12-27.txt). Does the example make it clear why lowering the limit by one byte affects only the two ARM64 profiles?
 
 ## Ideas for the next round
 
