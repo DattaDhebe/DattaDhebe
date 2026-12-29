@@ -44,27 +44,29 @@ Do the top three stocks still beat the full group when trading costs double? Cha
 
 ## [<img src="./assets/dashdom-logo.svg" width="44" height="28" alt=""> DashDOM](https://github.com/DattaDhebe/dashdom) · Headless browser for AI agents
 
-I built DashDOM for AI agents that need fast results without a graphical interface. This Rust browser runs locally. Through MCP, an agent can fill out a form, wait for JavaScript to update the page and read the result as structured data.
+I built DashDOM for automation, crawling and AI agents. This lightweight Rust browser runs JavaScript without drawing the page. Through MCP, an agent can fill a form, wait for an update and read the result as structured data.
 
-DashDOM v0.1.0 took a median of **102.5 ms for 20 local automation tasks**. That’s **13.7× as fast as Chrome for Testing** on this workload.
+**DashDOM v1.0.0** took a median of **81.1 ms** to complete 20 local automation tasks on Windows 11. Chrome for Testing took **903.6 ms**, giving DashDOM an **11.1× speedup** on this workload.
 
-[![DashDOM speedup on 20 local tasks. 11.7× vs WebKit, 13.7× vs Chrome for Testing, 17.9× vs Brave, 18.7× vs Edge and 24.5× vs Firefox.](https://raw.githubusercontent.com/DattaDhebe/dashdom/b5ccfee924d00ab7e5690ff67b1839db614e8c2e/assets/browser-times.svg)](https://dattadhebe.github.io/dashdom/browsers.html)
+[![Six-browser replay of median times for 20 local tasks. DashDOM was 10.3× as fast as Playwright WebKit, 11.1× as fast as Chrome for Testing, 14.7× as fast as Edge, 14.9× as fast as Brave and 17.2× as fast as Playwright Firefox.](https://raw.githubusercontent.com/DattaDhebe/dashdom/0408315be67d296d53704f8db59f6d30710b9d8b/assets/browser-times.svg)](https://dattadhebe.github.io/dashdom/browsers.html)
 
-Each browser completed **1,600 of 1,600 tasks** correctly across 80 warm rounds on one Windows 11 machine. DashDOM used MCP and the other browsers used Playwright. Timings exclude startup and public network traffic.
+[**▶ Replay the six-browser benchmark**](https://dattadhebe.github.io/dashdom/browsers.html) · [Connect an agent](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Download](https://dattadhebe.github.io/dashdom/install.html) · [Method and raw data](https://github.com/DattaDhebe/dashdom/blob/0408315be67d296d53704f8db59f6d30710b9d8b/docs/BENCHMARKS.md#browser-comparison-on-windows)
 
-[**Connect an agent →**](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Download](https://dattadhebe.github.io/dashdom/install.html) · [Compare task times](https://dattadhebe.github.io/dashdom/browsers.html) · [Method and raw data](https://github.com/DattaDhebe/dashdom/blob/b5ccfee924d00ab7e5690ff67b1839db614e8c2e/docs/BENCHMARKS.md#browser-comparison-on-windows)
+The animation replays separately measured medians at one-fifth speed. Each browser completed **1,600 of 1,600 tasks** correctly across 80 warm rounds. Timings exclude startup and public network traffic.
 
 <details>
 <summary><strong>View benchmark results as a table</strong></summary>
 
-| Browser | Median per 20 tasks | DashDOM speedup |
-| :--- | ---: | ---: |
-| **DashDOM** | **102.5 ms** | Baseline |
-| Playwright WebKit | 1,202.7 ms | **11.7×** |
-| Chrome for Testing | 1,407.8 ms | **13.7×** |
-| Brave | 1,837.0 ms | **17.9×** |
-| Microsoft Edge | 1,912.3 ms | **18.7×** |
-| Playwright Firefox | 2,505.8 ms | **24.5×** |
+| Browser | Median | P95 | DashDOM speedup |
+| :--- | ---: | ---: | ---: |
+| **DashDOM** | **81.1 ms** | **151.7 ms** | Baseline |
+| Playwright WebKit | 837.1 ms | 1,203.1 ms | **10.3×** |
+| Chrome for Testing | 903.6 ms | 1,469.5 ms | **11.1×** |
+| Microsoft Edge | 1,195.0 ms | 1,935.3 ms | **14.7×** |
+| Brave | 1,210.9 ms | 1,938.8 ms | **14.9×** |
+| Playwright Firefox | 1,395.8 ms | 2,679.2 ms | **17.2×** |
+
+Each round covered 20 tasks. P95 is the time by which 95% of rounds finished. Speedups use the unrounded medians. The test used the optimized Windows GNU build of DashDOM over MCP. Playwright drove the other browsers.
 
 </details>
 
