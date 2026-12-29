@@ -16,15 +16,42 @@ Python · FastAPI · Rust · C# · .NET · Azure · SQL · PyTorch · Flutter
 
 ## [<img src="./assets/ape-logo.svg" width="28" height="28" alt=""> APE](https://github.com/DattaDhebe/ape) · Agent Prompt Engineer
 
-Can your coding agent stop a double-click from saving twice and still let you retry after a failure? Give two copies of the same app different instructions and run the same tests.
+[**See how APE works**](https://github.com/DattaDhebe/ape#architecture) · [**▶ Play cost savings**](https://dattadhebe.github.io/ape/benchmarks/?play=1#repeat) · **[▶ Compare five AI models](https://dattadhebe.github.io/ape/benchmarks/?play=1#models)**
 
-<a href="https://dattadhebe.github.io/ape/#practice">
+Set up APE once, then describe the change in your own words. APE adds a short rule to the project instructions your coding agent already reads.
+
+<a href="https://github.com/DattaDhebe/ape#get-started-with-any-coding-agent">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ape-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ape-light.svg">
-  <img src="./assets/ape-light.svg" width="100%" alt="The first click sends one request. A second click during the save sends no extra request. If the save fails, the user can retry.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/architecture-mobile.svg#quiet">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/architecture.svg#quiet">
+  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/architecture-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/architecture.svg" alt="APE adds a coding rule to your existing project guides. Your coding agent loads the rule with your request, edits the files and runs checks.">
 </picture>
 </a>
+
+**How much did a correct answer cost?** The [288-session study](https://github.com/DattaDhebe/ape/tree/main/eval/agent/cache-repeat) compared the original project with APE and an experimental setting that helps reuse cached input on local Qwen3 4B Instruct. Both agents used more tokens. Cheaper cache reads lowered the estimated cost per success. At full price, Claude Code cost more.
+
+<a href="https://dattadhebe.github.io/ape/benchmarks/?play=1#repeat">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/cost-per-success-mobile.svg#quiet">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/cost-per-success.svg#quiet">
+  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/cost-per-success-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/cost-per-success.svg" alt="Estimated cost per success with APE and stable context. At a 10% cache read price, Codex saved 37.29% and Claude Code 42.00%. At full price Codex saved 6.48% and Claude Code cost 4.35% more.">
+</picture>
+</a>
+
+**What changed across five models?** Shorter prompts used fewer tokens on all five. Four models lost previously correct answers. These [640 direct model calls](https://dattadhebe.github.io/ape/languages/models.html) used the same four-language practice set.
+
+<a href="https://dattadhebe.github.io/ape/benchmarks/?play=1#models">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/five-models-mobile.svg#quiet">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/five-models.svg#quiet">
+  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/five-models-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/DattaDhebe/ape/main/assets/five-models.svg" alt="First passes out of 64 with original and shorter prompts. Qwen2.5 Coder 46 to 48, Qwen3 48 to 38, DeepSeek-R1 0 to 0, SmolLM2 9 to 12 and Phi-4 Mini 52 to 34.">
+</picture>
+</a>
+
+Try fixing a double-click that saves twice. Give two copies of the same app different project instructions and run the same tests.
 
 [**Try the Save button →**](https://dattadhebe.github.io/ape/#practice) · [Español](https://dattadhebe.github.io/ape/#practice/es) · [Sample code](https://github.com/DattaDhebe/ape/tree/main/examples/save-button) · [Compare costs](https://dattadhebe.github.io/ape/compare/)
 
