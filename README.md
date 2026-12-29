@@ -73,6 +73,8 @@ Do the top three stocks still beat the full group when trading costs double? Cha
 
 I built DashDOM for automation, crawling and AI agents. This lightweight Rust browser runs JavaScript without drawing the page. Through MCP, an agent can fill a form, wait for an update and read the result as structured data.
 
+[DashDOM v1.1.0](https://github.com/DattaDhebe/dashdom/releases/tag/v1.1.0) is available for Linux, macOS and Windows. Median startup through MCP tool discovery ranged from **3.59 to 11.25 ms** across [six GitHub-hosted runners](https://github.com/DattaDhebe/dashdom/tree/dbcba2ff9fa7bf330501d7220f72eab6a0c085f9/docs/results/v1.1.0).
+
 In the latest Windows 11 test, **DashDOM took 142.9 ms** for a round of 20 local tasks. Chrome took 11.2 times as long, Edge 14.0 times and Firefox 22.7 times. This run used the [development build 5fd2016](https://github.com/DattaDhebe/dashdom/tree/844a3bbc00127656a0607067720e5547e08e866e/docs/results/engine-5fd2016) from the v1.1.0 work.
 
 [![Six-browser replay. The median for 20 local tasks was 142.9 ms in DashDOM, 1,343.1 in WebKit, 1,603.6 in Chrome, 2,006.3 in Edge, 2,087.6 in Brave and 3,237.7 in Firefox.](https://raw.githubusercontent.com/DattaDhebe/dashdom/844a3bbc00127656a0607067720e5547e08e866e/docs/results/engine-5fd2016/browser-times.svg)](https://dattadhebe.github.io/dashdom/browsers.html?build=5fd2016)
