@@ -73,15 +73,15 @@ Do the top three stocks still beat the full group when trading costs double? Cha
 
 I built DashDOM for automation, crawling and AI agents. This lightweight Rust browser runs JavaScript without drawing the page. Through MCP, an agent can fill a form, wait for an update and read the result as structured data.
 
-[DashDOM v1.8.0](https://github.com/DattaDhebe/dashdom/releases/tag/v1.8.0) adds [local inspection](https://github.com/DattaDhebe/dashdom/tree/59537e2abebd55657ab82fce2c89c00dc1f48cc0/integrations/devtools), bounded DOM samples and request timelines. [Benchmark history](https://dattadhebe.github.io/dashdom/history.html) separates local comparisons from hosted startup measurements.
+[DashDOM v1.9.0](https://github.com/DattaDhebe/dashdom/releases/tag/v1.9.0) adds [shutdown controls](https://github.com/DattaDhebe/dashdom/tree/0a45cfa8022f75a91717b90c2c2cc012542af0c5/integrations/clients#closing-a-worker) to the Python and Node clients. The release includes a Rust source inventory. A short local run completed 1,000 sessions with 100 active at a time. The [candidate and release builds](https://github.com/DattaDhebe/dashdom/tree/0a45cfa8022f75a91717b90c2c2cc012542af0c5/docs/results/rebuilds/v1.9.0/) produced matching executable hashes on six platforms.
 
-Median startup through MCP tool discovery ranged from **3.30 to 13.61 ms** on [six GitHub-hosted runners](https://github.com/DattaDhebe/dashdom/tree/59537e2abebd55657ab82fce2c89c00dc1f48cc0/docs/results/v1.8.0). The [Playwright matrix](https://dattadhebe.github.io/dashdom/playwright.html) shows 116 of 117 non-rendering checks passing in both Python and Node.js.
+Median startup through MCP tool discovery ranged from **3.84 to 14.71 ms** on [six GitHub-hosted runners](https://github.com/DattaDhebe/dashdom/tree/0a45cfa8022f75a91717b90c2c2cc012542af0c5/docs/results/v1.9.0). The [Playwright matrix](https://dattadhebe.github.io/dashdom/playwright.html) shows 116 of 117 non-rendering checks passing in both Python and Node.js.
 
-On Windows 11, [development build 113c270](https://github.com/DattaDhebe/dashdom/tree/59537e2abebd55657ab82fce2c89c00dc1f48cc0/docs/results/engine-113c270) took **123.2 ms** for 20 local tasks at the median. Chrome took **9.7×** as long, Edge **13.2×** and Playwright Firefox **16.3×**. The highest sampled private memory in a separate trial was 8.1 MiB for DashDOM and 660.5 MiB for Chrome.
+On Windows 11, [development build 8fd8e8d](https://github.com/DattaDhebe/dashdom/tree/0a45cfa8022f75a91717b90c2c2cc012542af0c5/docs/results/engine-8fd8e8d) took **107.6 ms** for 20 local tasks at the median. Chrome took **9.6×** as long, Edge **13.4×** and Playwright Firefox **16.2×**. The highest sampled private memory in a separate trial was 7.9 MiB for DashDOM and 674.9 MiB for Chrome.
 
-[![Six-browser replay for 20 local tasks. DashDOM's median was 123.2 ms.](https://raw.githubusercontent.com/DattaDhebe/dashdom/59537e2abebd55657ab82fce2c89c00dc1f48cc0/docs/results/engine-113c270/browser-times.svg)](https://dattadhebe.github.io/dashdom/browsers.html?build=113c270)
+[![Six-browser replay for 20 local tasks. DashDOM's median was 107.6 ms.](https://raw.githubusercontent.com/DattaDhebe/dashdom/0a45cfa8022f75a91717b90c2c2cc012542af0c5/docs/results/engine-8fd8e8d/browser-times.svg)](https://dattadhebe.github.io/dashdom/browsers.html?build=8fd8e8d)
 
-[**▶ Replay the six-browser benchmark**](https://dattadhebe.github.io/dashdom/browsers.html?build=113c270) · [Inspect 100 public reads](https://dattadhebe.github.io/dashdom/compatibility.html) · [Connect an agent](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Download](https://dattadhebe.github.io/dashdom/install.html)
+[**▶ Replay the six-browser benchmark**](https://dattadhebe.github.io/dashdom/browsers.html?build=8fd8e8d) · [Inspect 100 public reads](https://dattadhebe.github.io/dashdom/compatibility.html) · [Connect an agent](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Download](https://dattadhebe.github.io/dashdom/install.html)
 
 All six browsers completed **1,600 of 1,600 tasks** correctly across 80 warm rounds. The animation replays the medians at one-fifth speed. Timings exclude startup and public network traffic.
 
@@ -90,14 +90,14 @@ All six browsers completed **1,600 of 1,600 tasks** correctly across 80 warm rou
 
 | Browser | Median | P95 | DashDOM speedup |
 | :--- | ---: | ---: | ---: |
-| **DashDOM** | **123.2 ms** | **179.5 ms** | Baseline |
-| Playwright WebKit | 1,080.4 ms | 1,477.9 ms | **8.8×** |
-| Chrome for Testing | 1,199.1 ms | 1,567.3 ms | **9.7×** |
-| Brave | 1,471.5 ms | 1,933.1 ms | **11.9×** |
-| Microsoft Edge | 1,631.3 ms | 1,962.5 ms | **13.2×** |
-| Playwright Firefox | 2,010.6 ms | 3,235.3 ms | **16.3×** |
+| **DashDOM** | **107.6 ms** | **176.1 ms** | Baseline |
+| Playwright WebKit | 938.0 ms | 1,265.2 ms | **8.7×** |
+| Chrome for Testing | 1,028.9 ms | 1,356.8 ms | **9.6×** |
+| Brave | 1,360.6 ms | 1,731.7 ms | **12.6×** |
+| Microsoft Edge | 1,444.5 ms | 1,948.6 ms | **13.4×** |
+| Playwright Firefox | 1,738.5 ms | 2,446.5 ms | **16.2×** |
 
-P95 is the time by which 95% of rounds finished. Ratios use unrounded medians. An optimized Windows GNU build ran over MCP. Playwright drove the other browsers. This workstation also ran two endurance trials. [Method and raw data](https://github.com/DattaDhebe/dashdom/tree/59537e2abebd55657ab82fce2c89c00dc1f48cc0/docs/results/engine-113c270) · [Earlier v1.0.0 trial](https://dattadhebe.github.io/dashdom/browsers.html)
+P95 is the time by which 95% of rounds finished. Ratios use unrounded medians. An optimized Windows GNU build ran over MCP. Playwright drove the other browsers. This workstation also ran two endurance trials. [Method and raw data](https://github.com/DattaDhebe/dashdom/tree/0a45cfa8022f75a91717b90c2c2cc012542af0c5/docs/results/engine-8fd8e8d) · [Earlier v1.0.0 trial](https://dattadhebe.github.io/dashdom/browsers.html)
 
 </details>
 
