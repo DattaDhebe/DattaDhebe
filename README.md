@@ -73,15 +73,15 @@ Do the top three stocks still beat the full group when trading costs double? Cha
 
 I built DashDOM for automation, crawling and AI agents. This lightweight Rust browser runs JavaScript without drawing the page. Through MCP, an agent can fill a form, wait for an update and read the result as structured data.
 
-[DashDOM v2.1.0](https://github.com/DattaDhebe/dashdom/releases/tag/v2.1.0) lets crawlers [set a script limit per page](https://github.com/DattaDhebe/dashdom/blob/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/CRAWLING.md#script-count-per-page) and recover from some module errors. With 96 script slots and recovery on, the Windows ZIP read four of [five local fixtures](https://github.com/DattaDhebe/dashdom/tree/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/v2.1.0#script-limits-and-module-recovery). One result was partial. Strict JavaScript reads at the default limit returned one expected result. The page with 97 scripts still stopped at the configured limit.
+[DashDOM v2.1.1](https://github.com/DattaDhebe/dashdom/releases/tag/v2.1.1) passed [**64 of 64 MCP reads**](https://dattadhebe.github.io/dashdom/results/mcp-reads/), up from 52 in v2.1.0. It picked up authors inserted by `document.write()` and kept the selected train and platform in Markdown. The Windows ZIP passed 32 Markdown checks and 32 CSS checks across eight URLs in four rounds. It [passed again](https://github.com/DattaDhebe/dashdom/blob/5f3b0dcc94e8de9c13d572c5619a996e5fef0d1e/docs/results/mcp-reads/v2.1.1-updated.json) after the desktop download link changed. Five URLs came from DashDOM’s own documentation.
 
-Startup through MCP tool discovery took **2.57 to 13.49 ms** at the median across [six GitHub-hosted runners](https://github.com/DattaDhebe/dashdom/tree/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/v2.1.0). Both Python and Node.js passed [116 of 117 non-rendering Playwright checks](https://github.com/DattaDhebe/dashdom/blob/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/release-windows/v2.1.0/playwright.json).
+Median startup through MCP tool discovery ranged from **3.82 to 13.28 ms** across [six shared GitHub runners](https://github.com/DattaDhebe/dashdom/tree/5f3b0dcc94e8de9c13d572c5619a996e5fef0d1e/docs/results/v2.1.1/#hosted-process-measurements). Both Python and Node.js passed [116 of 117 non-rendering Playwright checks](https://github.com/DattaDhebe/dashdom/blob/5f3b0dcc94e8de9c13d572c5619a996e5fef0d1e/docs/results/release-windows/v2.1.1/playwright.json).
 
-On Windows 11, the [v2.1.0 executable from the ZIP](https://github.com/DattaDhebe/dashdom/tree/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/release-windows/#v210) took **69.5 ms** for 20 local tasks at the median. Chrome took **9.4×** as long, Edge **12.0×** and Playwright Firefox **12.1×**. The highest sampled private memory in a separate trial was 7.7 MiB for DashDOM and 744.8 MiB for Chrome.
+On Windows 11, the [v2.1.1 executable from the ZIP](https://github.com/DattaDhebe/dashdom/tree/5f3b0dcc94e8de9c13d572c5619a996e5fef0d1e/docs/results/release-windows/#v211) took **68.9 ms** for 20 local tasks at the median. Chrome for Testing took **8.4×** as long, Edge **10.9×** and Playwright Firefox **12.3×**. The highest sampled private memory in a separate trial was 7.6 MiB for DashDOM and 763.2 MiB for Chrome.
 
-[![Six-browser replay for 20 local tasks. DashDOM's median was 69.5 ms.](https://raw.githubusercontent.com/DattaDhebe/dashdom/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/release-windows/v2.1.0/browser-times.svg)](https://dattadhebe.github.io/dashdom/browsers.html?build=v2.1.0)
+[![Six-browser replay for 20 local tasks. DashDOM's median was 68.9 ms.](https://raw.githubusercontent.com/DattaDhebe/dashdom/5f3b0dcc94e8de9c13d572c5619a996e5fef0d1e/docs/results/release-windows/v2.1.1/browser-times.svg)](https://dattadhebe.github.io/dashdom/browsers.html?build=v2.1.1)
 
-[**▶ Replay the six-browser benchmark**](https://dattadhebe.github.io/dashdom/browsers.html?build=v2.1.0) · [Compare six releases](https://github.com/DattaDhebe/dashdom/tree/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/release-windows/) · [Connect an agent](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Download](https://dattadhebe.github.io/dashdom/install.html)
+[**▶ Replay the six-browser benchmark**](https://dattadhebe.github.io/dashdom/browsers.html?build=v2.1.1) · [Compare seven releases](https://github.com/DattaDhebe/dashdom/tree/5f3b0dcc94e8de9c13d572c5619a996e5fef0d1e/docs/results/release-windows/) · [Connect an agent](https://github.com/DattaDhebe/dashdom/blob/main/docs/CLIENTS.md) · [Download](https://dattadhebe.github.io/dashdom/install.html)
 
 All six browsers completed **1,600 of 1,600 tasks** correctly across 80 warm rounds. The chart replays the medians at one-fifth speed. Timings exclude startup and public network traffic.
 
@@ -90,16 +90,20 @@ All six browsers completed **1,600 of 1,600 tasks** correctly across 80 warm rou
 
 | Browser | Median | P95 | DashDOM speedup |
 | :--- | ---: | ---: | ---: |
-| **DashDOM** | **69.5 ms** | **92.1 ms** | Baseline |
-| Playwright WebKit | 513.9 ms | 674.2 ms | **7.4×** |
-| Chrome for Testing | 650.4 ms | 787.1 ms | **9.4×** |
-| Brave | 791.1 ms | 1,027.0 ms | **11.4×** |
-| Microsoft Edge | 834.8 ms | 1,064.1 ms | **12.0×** |
-| Playwright Firefox | 840.2 ms | 1,200.6 ms | **12.1×** |
+| **DashDOM** | **68.9 ms** | **82.4 ms** | Baseline |
+| Playwright WebKit | 457.0 ms | 553.7 ms | **6.6×** |
+| Chrome for Testing | 577.1 ms | 668.6 ms | **8.4×** |
+| Brave | 702.4 ms | 787.2 ms | **10.2×** |
+| Microsoft Edge | 749.5 ms | 849.2 ms | **10.9×** |
+| Playwright Firefox | 844.8 ms | 1,017.4 ms | **12.3×** |
 
-P95 is the time by which 95% of rounds finished. Ratios use unrounded medians. The Windows executable ran over MCP. Playwright drove the other browsers. The workstation also ran background endurance trials. All six browsers had lower medians in the [second 40 rounds](https://github.com/DattaDhebe/dashdom/tree/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/v2.1.0/#variation-between-the-two-schedules). The [matched Windows comparison](https://github.com/DattaDhebe/dashdom/tree/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/v2.1.0/#matched-warm-sessions) found no clear timing advantage over v2.0.2. [Method and raw data](https://github.com/DattaDhebe/dashdom/tree/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/release-windows/#v210) · [Earlier v1.0.0 trial](https://dattadhebe.github.io/dashdom/browsers.html?build=v1.0.0)
+P95 is the time by which 95% of rounds finished. Ratios use unrounded medians. The Windows executable ran over MCP. Playwright drove the other browsers. Package verification overlapped part of the trial. All six browsers had lower medians in the [second 40 rounds](https://github.com/DattaDhebe/dashdom/tree/5f3b0dcc94e8de9c13d572c5619a996e5fef0d1e/docs/results/v2.1.1/#variation-between-the-two-schedules). [Method and raw data](https://github.com/DattaDhebe/dashdom/tree/5f3b0dcc94e8de9c13d572c5619a996e5fef0d1e/docs/results/release-windows/#v211) · [Earlier v1.0.0 trial](https://dattadhebe.github.io/dashdom/browsers.html?build=v1.0.0)
+
+The [earlier matched Windows comparison](https://github.com/DattaDhebe/dashdom/tree/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/v2.1.0/#matched-warm-sessions) found no clear timing advantage for v2.1.0 over v2.0.2.
 
 </details>
+
+[DashDOM v2.1.0](https://github.com/DattaDhebe/dashdom/releases/tag/v2.1.0) lets crawlers [set a script limit per page](https://github.com/DattaDhebe/dashdom/blob/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/CRAWLING.md#script-count-per-page) and recover from some module errors. With 96 script slots and recovery on, the Windows ZIP read four of [five local fixtures](https://github.com/DattaDhebe/dashdom/tree/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/v2.1.0#script-limits-and-module-recovery). One result was partial. Strict JavaScript reads at the default limit returned one expected result. The page with 97 scripts still stopped at the configured limit.
 
 In a separate [v2.0.1 study of 100 public pages](https://dattadhebe.github.io/dashdom/compatibility.html?run=988061b), 16 reads matched cleanly and 48 matched after a script issue. All 64 phrases were already in the HTML. [Check the recovery counters](https://github.com/DattaDhebe/dashdom/blob/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/CRAWLING.md#partial-reads) before relying on partial text. A [v2.1.0 follow-up on three of the sites](https://github.com/DattaDhebe/dashdom/tree/f65029ae232a50c1c907a3bdfe42b6019d0467ff/docs/results/v2.1.0/#three-public-pages) found one partial match and no clean matches at 256 script slots.
 
