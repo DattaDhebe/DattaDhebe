@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="88" viewBox="0 0 560 88" role="img" aria-labelledby="title desc">
+<title id="title">Fix MCP calls</title>
+<desc id="desc">Edit JSON and run local checks on three simulated MCP calls.</desc>
+<defs><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}</style><linearGradient id="strip" x1="0" x2=".95" y1="0" y2="1"><stop stop-color="#183552"/><stop offset="1" stop-color="#0d1b31"/></linearGradient></defs>
+<g stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="2" width="556" height="84" rx="19" fill="url(#strip)" stroke="#90e3f5" stroke-opacity=".6" stroke-width="2"/><rect x="4" y="4" width="552" height="80" rx="17" fill="#90e3f5" opacity=".06"/><g transform="translate(163 44)"><circle cx="0" cy="0" r="18" fill="none" stroke="#90e3f5" stroke-width="3.5"/><path d="M-5 -9 9 0 -5 9Z" fill="#90e3f5" /></g><text x="307" y="55" font-size="34" font-weight="650" fill="#f8faff" text-anchor="middle" letter-spacing="-.7">Fix MCP calls</text></g>
+</svg>

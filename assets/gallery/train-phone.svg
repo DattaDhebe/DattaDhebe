@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="414" viewBox="0 0 400 414" role="img" aria-labelledby="title desc">
+<title id="title">DashDOM · Train search</title>
+<desc id="desc">A three-stop route from North Station to Harbor Pier.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2=".98" y1="0" y2="1"><stop stop-color="#42273a"/><stop offset="1" stop-color="#19172d"/></linearGradient><radialGradient id="halo"><stop stop-color="#ff8749" stop-opacity=".48"/><stop offset="1" stop-color="#ff8749" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.55" fill="#ffbf84" opacity=".24"/></pattern><clipPath id="trim"><rect x="2" y="2" width="396" height="410" rx="22" fill="white" /></clipPath>
+<linearGradient id="metal" x1="0" x2=".26" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#9eb6d4"/></linearGradient><linearGradient id="window" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#557ba1"/><stop offset="1" stop-color="#0d203c"/></linearGradient><linearGradient id="stripe" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ffb568"/><stop offset="1" stop-color="#fb6731"/></linearGradient>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+@media (prefers-reduced-motion:no-preference){
+@keyframes ride{0%,100%{transform:translate(0,0)}40%,52%{transform:translate(8px,-3px)}}
+.ride{animation:ride 8.5s 0s ease-in-out infinite}
+@keyframes travel{0%,12%{transform:translateX(0)}38%,54%{transform:translateX(95px)}80%,94%{transform:translateX(190px)}100%{transform:translateX(190px);opacity:0}}
+.travel{animation:travel 8.5s 0s ease-in-out infinite}
+}
+</style>
+</defs>
+<g clip-path="url(#trim)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="2" y="2" width="396" height="410" rx="22" fill="url(#bg)" stroke="#ffbf84" stroke-opacity=".33" stroke-width="2"/><circle cx="286" cy="223" r="181" fill="url(#halo)" /><rect x="170" y="0" width="300" height="414" rx="0" fill="url(#dot)" />
+<g transform="translate(69 186) scale(.90)"><path d="M43 53H233" fill="none" stroke="#ffbf84" stroke-width="3" stroke-dasharray="5 6"/><circle cx="43" cy="53" r="6" fill="#42273a" stroke="#ffbf84" stroke-width="3"/><circle cx="138" cy="53" r="6" fill="#42273a" stroke="#ffbf84" stroke-width="3"/><circle cx="233" cy="53" r="6" fill="#42273a" stroke="#ffbf84" stroke-width="3"/><g class="travel"><circle cx="43" cy="53" r="14" fill="#ffbf84" opacity=".25"/><circle cx="43" cy="53" r="6" fill="#fff" /></g><path d="M6 234 261 147M18 252 278 163" fill="none" stroke="#e39471" stroke-width="3" opacity=".52"/><g class="ride"><g transform="translate(270 0) scale(-1 1)"><path d="M10 127 111 81Q135 70 160 78Q183 85 212 118L243 151Q262 172 231 185L151 223 10 166Z" fill="url(#metal)" stroke="#fff1df" stroke-width="2" /><path d="M114 102Q122 88 145 90Q160 91 173 104L203 137 147 164 119 132Z" fill="url(#window)" stroke="#e0f4ff" stroke-width="2" /><path d="M139 93Q152 85 172 106L197 135 181 142Z" fill="#a6ccff" opacity=".38"/><g transform="translate(19 133) skewY(-23)"><rect x="0" y="0" width="14" height="18" rx="4" fill="url(#window)" /></g><g transform="translate(41 123) skewY(-23)"><rect x="0" y="0" width="14" height="18" rx="4" fill="url(#window)" /></g><g transform="translate(63 113) skewY(-23)"><rect x="0" y="0" width="14" height="18" rx="4" fill="url(#window)" /></g><g transform="translate(85 103) skewY(-23)"><rect x="0" y="0" width="14" height="18" rx="4" fill="url(#window)" /></g><path d="M11 152 111 174Q158 187 238 145L245 154Q170 203 115 191L11 164Z" fill="url(#stripe)" /><path d="M110 192Q161 205 251 163Q254 177 230 186L151 224 105 206Z" fill="#263952" /><path d="M155 199 173 193 M218 173 234 166" fill="none" stroke="#fff6ae" stroke-width="6" /></g></g><g transform="translate(38 125) scale(0.92)"><path d="M0 -11 Q1 -1 10 0 Q1 1 0 11 Q-1 1 -10 0 Q-1 -1 0 -11Z" fill="#fff" /></g></g>
+<g transform="translate(22 23) translate(0 5) scale(.91)"><path fill="#f27b30" d="M0 1l25 3 9 6 10 0-14 5-20 13 8-13L0 20l15-9Z"/>
+  <path fill="#b94716" d="M0 1l29 11-11 3Z"/>
+  <path fill="#ffb55e" d="M10 28l19-16 5-2Z"/></g><text x="72" y="55" font-size="35" font-weight="700" fill="#ffbf84" letter-spacing="-.7">DashDOM</text><g transform="translate(348 26)"><path d="M0 21 21 0M2 0h19v19" fill="none" stroke="#ffbf84" stroke-width="3.5" /></g><text x="21" y="127" font-size="48" font-weight="700" fill="#fbfcff" letter-spacing="-2">Train</text><text x="21" y="179" font-size="48" font-weight="700" fill="#ffbf84" letter-spacing="-2">search</text>
+</g>
+</svg>

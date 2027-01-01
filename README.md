@@ -10,6 +10,35 @@ I build backend services and tools that developers and AI agents can run locally
 **Information Technology Analyst at NTT DATA** · 6+ years in software development<br>
 Python · FastAPI · Rust · C# · .NET · Azure · SQL · PyTorch · Flutter
 
+</div>
+
+## Interactive demos
+
+Open a card to see the code. Use its play button to try the demo.
+
+<p align="center">
+  <a href="https://github.com/DattaDhebe/dashdom" title="DashDOM source code"><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/race-phone.svg"><img width="49%" src="./assets/gallery/race.svg" alt="DashDOM · Browser race — View source on GitHub"></picture></a>
+  <a href="https://github.com/DattaDhebe/ape" title="APE source code"><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/cost-phone.svg"><img width="49%" src="./assets/gallery/cost.svg" alt="APE · Cost per solve — View source on GitHub"></picture></a><br>
+  <a href="https://dattadhebe.github.io/dashdom/race.html" title="Compare recorded median, P95 and accuracy results for six browsers."><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/race-action-phone.svg"><img width="49%" src="./assets/gallery/race-action.svg" alt="Replay race — Compare recorded median, P95 and accuracy results for six browsers."></picture></a>
+  <a href="https://dattadhebe.github.io/ape/compare/" title="Try the example and change the cost of a correct answer."><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/cost-action-phone.svg"><img width="49%" src="./assets/gallery/cost-action.svg" alt="Compare costs — Try the example and change the cost of a correct answer."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DattaDhebe/stocklab" title="StockLab source code"><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/market-phone.svg"><img width="49%" src="./assets/gallery/market.svg" alt="StockLab · Strategy replay — View source on GitHub"></picture></a>
+  <a href="https://github.com/DattaDhebe/reldoc" title="RelDoc source code"><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/build-phone.svg"><img width="49%" src="./assets/gallery/build.svg" alt="RelDoc · Android release — View source on GitHub"></picture></a><br>
+  <a href="https://dattadhebe.github.io/stocklab/" title="Double the trading cost in a fictional market and compare returns."><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/market-action-phone.svg"><img width="49%" src="./assets/gallery/market-action.svg" alt="Replay market — Double the trading cost in a fictional market and compare returns."></picture></a>
+  <a href="https://dattadhebe.github.io/reldoc/challenge/" title="Use recorded builds to find the device that lost its audio library."><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/build-action-phone.svg"><img width="49%" src="./assets/gallery/build-action.svg" alt="Inspect APKs — Use recorded builds to find the device that lost its audio library."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DattaDhebe/dashdom" title="DashDOM source code"><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/train-phone.svg"><img width="49%" src="./assets/gallery/train.svg" alt="DashDOM · Train search — View source on GitHub"></picture></a>
+  <a href="https://github.com/DattaDhebe/dashdom" title="DashDOM source code"><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/mcp-phone.svg"><img width="49%" src="./assets/gallery/mcp.svg" alt="DashDOM · MCP puzzles — View source on GitHub"></picture></a><br>
+  <a href="https://dattadhebe.github.io/dashdom/routes.html" title="Filter a fictional timetable for bike space and step-free access, then reveal the stops."><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/train-action-phone.svg"><img width="49%" src="./assets/gallery/train-action.svg" alt="Find a train — Filter a fictional timetable for bike space and step-free access, then reveal the stops."></picture></a>
+  <a href="https://dattadhebe.github.io/dashdom/challenges.html" title="Edit JSON and run local checks on three simulated MCP calls."><picture><source media="(max-width: 570px), (min-width: 768px) and (max-width: 895px)" srcset="./assets/gallery/mcp-action-phone.svg"><img width="49%" src="./assets/gallery/mcp-action.svg" alt="Fix MCP calls — Edit JSON and run local checks on three simulated MCP calls."></picture></a>
+</p>
+
+<div align="center">
+
 [**Fix a double-click**](https://dattadhebe.github.io/ape/#practice) · [**Replay a strategy**](https://dattadhebe.github.io/stocklab/) · [**Compare browser speeds**](https://dattadhebe.github.io/dashdom/browsers.html) · [**Check a release**](https://dattadhebe.github.io/reldoc/challenge/) · [Contribute](#contribute) · [Roadmap](https://github.com/DattaDhebe/DattaDhebe/blob/main/ROADMAP.md)
 
 </div>
