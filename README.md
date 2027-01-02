@@ -1,8 +1,12 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-keys-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/project-keys-light.svg">
-  <img src="./assets/project-keys-light.svg" width="100%" alt="Datta Dhebe · Backend engineering and applied AI · Creator of APE, StockLab, DashDOM and RelDoc">
-</picture>
+<p align="center">
+  <a href="https://github.com/DattaDhebe#interactive-demos" title="See my interactive demos"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 1030px)" srcset="./assets/header/datta-dhebe-compact.svg"><img width="100%" src="./assets/header/datta-dhebe.svg" alt="Datta Dhebe · Backend engineering and applied AI · Open my portfolio"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DattaDhebe#interactive-demos" title="Explore my six interactive demos"><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 855px)" srcset="./assets/header/portfolio-compact.svg"><img width="32%" src="./assets/header/portfolio.svg" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/dattadhebe/" title="Connect with Datta Dhebe on LinkedIn"><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 855px)" srcset="./assets/header/linkedin-compact.svg"><img width="32%" src="./assets/header/linkedin.svg" alt="LinkedIn"></picture></a>
+  <a href="mailto:dattadhebe75@gmail.com" title="Email Datta Dhebe"><picture><source media="(max-width: 510px), (min-width: 768px) and (max-width: 855px)" srcset="./assets/header/email-compact.svg"><img width="32%" src="./assets/header/email.svg" alt="Email"></picture></a>
+</p>
 
 <div align="center">
 
